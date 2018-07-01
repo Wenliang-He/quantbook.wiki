@@ -18,7 +18,7 @@
 ## R Programming
 - **Basic Statistics Tutorial** || DataCamp 
   - [DataCamp](https://campus.datacamp.com/courses/basic-statistics)
-  - [DataCamp::practice]https://challenges.datacamp.com/practice/106
+  - [DataCamp::practice](https://challenges.datacamp.com/practice/106)
 
 - **R Programming** || 2/10 in Data Science || Johns Hopkins || Coursera
   - [Coursera](https://www.coursera.org/learn/r-programming/home/info)
