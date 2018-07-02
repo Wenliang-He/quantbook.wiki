@@ -35,6 +35,9 @@
 ## Git & GitHub
 
 ## R Markdown
+- R Markdown || RStudio
+  - [Introduction to RMarkdown](https://rmarkdown.rstudio.com/lesson-1.html)
+  - [Resources](https://rmarkdown.rstudio.com/articles.html)
 
 ## Shiny
 
