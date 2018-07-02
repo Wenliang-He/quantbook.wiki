@@ -1,0 +1,7 @@
+## Install R
+
+## Install R Studio
+
+## Install Git & GitHub
+
+
