@@ -36,8 +36,8 @@
 
 ## Markdown & R Markdown
 ### Markdown
-- StackEdit
-  - [StackEdit](https://stackedit.io): an online Markdown Editor
+- StackEdit: an online Markdown Editor
+  - [StackEdit](https://stackedit.io/app#)
 ### R Markdown
 - R Markdown || RStudio
   - [Introduction to RMarkdown](https://rmarkdown.rstudio.com/lesson-1.html)
