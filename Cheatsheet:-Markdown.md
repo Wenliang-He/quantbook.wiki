@@ -1,27 +1,4 @@
 
-|Text|Effect|notes|
-|:---|:---|---|
-|`# First-level Header`|# First-level Header||
-|`## Second-level Header`|## Second-level Header||
-|`### Third-level Header`|### Third-level Header||
-|`#### Fourth-level Header`|#### Fourth-level Header||
-|`##### Fifth-level Header`|##### Fifth-level Header||
-|`###### Sixth-level Header`|###### Sixth-level Header||
-|`####### Seventh-level Header`|Just regular text!||
-|`_italic_`|_italic_||
-|`*italic*`|*italic*||
-|`__bold__`|__bold__||
-|`**bold**`|**bold**||
-|`X~i~`|X~i~||
-|`$X_i$`|$X_i$|LaTex syntax|
-|`X^2^`|X^2^||
-|`X~i~^2^`|X~i~^2^||
-|`X^2^~i~`|X^2^~i~||
-|`[RStudio](https://www.rstudio.com)`|[RStudio](https://www.rstudio.com)||
-|`<span style="font-variant:small-caps;">Small Caps</span>`|<span style="font-variant:small-caps;">Small Caps</span>||
-|`![Image Name](path/to/image)`|||
-|`^[This is a footnote]`|^[This is a footnote]||
-
 |Code|Effect|
 |-|-|
 |`**bold text**`|**This is bold text**||
@@ -55,15 +32,21 @@
 |`$\exp$`|$\exp$||
 |`$\infty$`|$\infty$||
 |`$\bmod$`|$\bmod$||
+|`$\times$`|$\times$||
+|`$\to$`|$	\to$||
 
-### Power and Indices
+
+### algebraic expression
 |Code|Effect|
 |-|-|
 |`$k_{n+1}$`|$k_{n+1}$||
 |`$n^24$`|$n^2$||
 |`$k_n^2$`|$k_n^2$||
-### Roots
-|Code|Effect|
-|-|-|
 |`$\sqrt{k}$`|$\sqrt{k}$||
 |`$\sqrt[n]{k}$`|$\sqrt[n]{k}$||
+|`$\sum_{i=1}^{10} t_i$`|$\sum_{i=1}^{10} t_i$||
+|`$^3/_7$`|$^3/_7$||	
+|`$\sum_{i=1}^{10} t_i$`|$\sum_{i=1}^{10} t_i$||
+|`$\int\limits_a^b$`|$\int\limits_a^b$||
+|`$\int y \mathrm{d}x$`|$\int y \mathrm{d}x$||
+|`$\overrightarrow{AB}$`|$\overrightarrow{AB}$||
