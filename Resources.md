@@ -34,7 +34,11 @@
 
 ## Git & GitHub
 
-## R Markdown
+## Markdown & R Markdown
+### Markdown
+- StackEdit
+  - [StackEdit](https://stackedit.io): an online Markdown Editor
+### R Markdown
 - R Markdown || RStudio
   - [Introduction to RMarkdown](https://rmarkdown.rstudio.com/lesson-1.html)
   - [Resources](https://rmarkdown.rstudio.com/articles.html)
