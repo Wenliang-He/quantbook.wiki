@@ -2,12 +2,17 @@
 *italics*
 **bold**
 `background highlight`
+
 Let me write some formlas, e.g. $x^2$ or $$x^2$$ and that's it.
+
 
 ```
 The *raw* text **is** like **_this_**. $\frac{x^2}{n-1}$
 ```
+
 The *raw* text **is** like **_this_**. $\frac{x^2}{n-1}$
+
+
 |Text|Effect|
 |:---|:---:|
 |`# First-level Header`|# First-level Header|
@@ -31,6 +36,7 @@ The *raw* text **is** like **_this_**. $\frac{x^2}{n-1}$
 |`![Image Name](path/to/image)`||
 |`^[This is a footnote]`|^[This is a footnote]|
 | | |
+
 
 If you do not want a certain heading to be numbered, add `{-}` after the heading. 
 ```
@@ -90,6 +96,9 @@ plot(pressure)
 ```
 
 Note that the `echo = FALSE` parameter was added to the code chunk to prevent printing of the R code that generated the plot.
+
+
+
 $$ab, a b, a    b, a~b, a~~b, a~~~b$$
 
 |Code|Effect|
