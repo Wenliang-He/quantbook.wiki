@@ -2,6 +2,8 @@
 
 **bold**
 
+*italics*
+
 ## List
 
 ## Table
