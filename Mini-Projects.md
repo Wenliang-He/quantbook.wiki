@@ -1,6 +1,6 @@
-## Task 01
+## GitHub User Names
 - Given a student's first name and last name in Pinyin, produce a candidate pool of (a) professional-looking email addresses and/or (b) GitHub user names. 
-- `Bonus`: Given an existing email address, (a) critique 
+- `Bonus`: Given an existing email address, (a) critique it, and (b) rate its degree of professionalism.
 
 ### References
 - [Good Ways to Choose a Professional Email Address - Quora](https://www.quora.com/What-are-good-ways-to-choose-a-professional-proper-email-name-address)
