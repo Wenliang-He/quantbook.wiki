@@ -1,6 +1,6 @@
 
 |Text|Effect|notes|
-|:---|:---:|---|
+|:---|:---|---|
 |`# First-level Header`|# First-level Header||
 |`## Second-level Header`|## Second-level Header||
 |`### Third-level Header`|### Third-level Header||
