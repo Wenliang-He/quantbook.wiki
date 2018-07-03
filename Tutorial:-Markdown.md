@@ -8,12 +8,64 @@
     Nested Lists  2
     Task lists    2
     
-## Text  processing_
-    Styling text *（Ignoring Markdown formatting，blackboard bold use`\mathbb`4）     2
-    Specific symbol特殊符号$，*($Inline equation:Display equation:)
-    Quoting code *  2
-    Quoting text    2
-    breaks（留白和换行）4
+## Text  processing
+### Styling text 
+
+| style   |  syntax   |  example  |  output  |
+|---|---|---|---|
+| Bold | `** **` or `__ __` | `**This is bold text**` | **This is bold text** |
+| Italic | `* *` or `_ _` | `*This text is italicized*` |*This text is italicized* |
+|strikethrough|`~~ ~~`|`~~This was mistaken text~~`| ~~This was mistaken text~~|
+| Bold and italic | `** **`and `_ _` | ` **This text is _extremely_ important**` |**This text is _extremely_ important**|
+
+### Specific symbol
+
+### Quoting code
+You can call out code or a command within a sentence with single backticks.
+ 
+The text within the backticks will not be formatted.
+
+![](http://m.qpic.cn/psb?/V12o68ZX329jjS/Uke*LW.vnVCXd*IdCCodmNkZx1oK03.MtX.TMEVk.FY!/b/dPMAAAAAAAAA&bo=uAIhAAAAAAADB7k!&rf=viewer_4)
+
+
+**Use `git status` to list all new or modified files that haven't yet been committed**.
+
+
+To format code or text into its own distinct block, use triple backticks.
+
+Some basic Git commands are:
+
+![ ](http://a2.qpic.cn/psb?/V12o68ZX329jjS/4f7OS4aBGUifW9sNT2U.1czbyEpkxTbQced73wxmRaM!/b/dDEBAAAAAAAA&ek=1&kp=1&pt=0&bo=DgFYAAAAAAADF2U!&tl=1&vuin=2252808380&tm=1530597600&sce=60-2-2&rf=viewer_4)
+
+
+**Some basic Git commands are:**
+
+```
+git status
+git add
+git commit
+
+```
+### Quoting text
+
+You can quote text with a >
+
+In the words of Abraham Lincoln:
+
+![ ](http://m.qpic.cn/psb?/V12o68ZX329jjS/Ol.0aCWHexL8Ue5KwA.VYFTuLiT*zCVSPNHV20bRvTg!/b/dEABAAAAAAAA&bo=sQAWAAAAAAADB4U!&rf=viewer_4)
+
+> Pardon my French
+
+**`Tip: When viewing a conversation, you can automatically quote text in a reply by highlighting the text, then typing r. For more information, see "Using keyboard shortcuts."`**
+
+### breaks
+
+To insert a break between paragraphs, include a single completely blank line.
+
+To force a line break, put *two* blank
+spaces at the end of a line.
+
+![](http://m.qpic.cn/psb?/V12o68ZX329jjS/eYaMU*BjJxaFL5RAGST3Cm0KXPU6NeaBfBzjylMdF*c!/b/dDABAAAAAAAA&bo=EQNpAAAAAAADB1k!&rf=viewer_4)
 
 ## Mathematical symbol （全部来自4）
     Algebraic representation*
