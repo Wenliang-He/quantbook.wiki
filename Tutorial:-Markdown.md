@@ -26,6 +26,25 @@ output:
 | Bold and italic | `** **`and `_ _` | ` **This text is _extremely_ important**` |**This text is _extremely_ important**|
 
 ### Specific symbol
+First is about how to deal with the location of text:
+Inline equation:
+```
+$equation$
+```
+Display equation:
+```
+$$ equation $$
+```
+![](http://m.qpic.cn/psb?/V12o68ZX329jjS/3PP4zNelTPQjkIn54idt4lx26IjizuhGr9Ak33r7xBQ!/b/dEUBAAAAAAAA&bo=AgE7AAAAAAADBxo!&rf=viewer_4)
+
+
+Second is how to show  * 
+
+```
+Let's rename \*our-new-project\* to \*our-old-project\*.
+```
+
+Let's rename \*our-new-project\* to \*our-old-project\*.
 
 ### Quoting code
 You can call out code or a command within a sentence with single backticks.
