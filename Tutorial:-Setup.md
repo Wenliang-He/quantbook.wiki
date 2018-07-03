@@ -9,7 +9,7 @@ output: html_document
 
 ### 安装步骤
 1. 通过R的官网,[进入R的下载界面](https://mirrors.shu.edu.cn/CRAN/)
-2. 判断自己的计算机是Windows系统，还是Mac系统(本次下载以Windows系统为例),因此选择**"Download R for Windows"**
+2. 判断自己的计算机是Windows系统，还是Mac系统(本次下载以Windows系统为例),因此选择"Download R for Windows"
 3. 在"Subdirectories"列表中选择"base Binaries for base distribution. This is what you want to **install R for the first time**"选项
 4. 选择最新3.5版本,因此点击["Download R 3.5.0 for Windows"](https://mirrors.shu.edu.cn/CRAN/bin/windows/base/R-3.5.0-win.exe),软件开始下载
 5. 安装时首先选择使用语言：**中文(简体)**,点击确定
@@ -21,7 +21,7 @@ output: html_document
 ## Install R Studio
 ### 安装步骤
 1. 通过RStudio的官网,[进入RStudio的下载界面](https://www.rstudio.com/products/rstudio/download/)
-2. 选择"RStudio Desktop Open Source License"选项下的**"DOWNLOAD"**按钮
+2. 选择"RStudio Desktop Open Source License"选项下的"DOWNLOAD"按钮
 3. 在*"Installers for Supported Platforms"*列表中选择适合本机的系统(本次下载以Windows系统为例),因此选择["RStudio 1.1.453 - Windows Vista/7/8/10"](https://download1.rstudio.org/RStudio-1.1.453.exe)开始下载
 4. 安装路径界面直接选择**默认路径**点击"下一步"
 5. 点击**"确定安装"**加载组件,进度条加载成功后完成安装
