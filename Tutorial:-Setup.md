@@ -29,7 +29,6 @@ output: html_document
 ### 遭遇问题
 1. 如果在运行RStudio时遇到截图所示的错误时需要进行如下修改![ERROR 5](https://github.com/Wenliang-He/quantbook/blob/master/wiki_images/install_RStudio_error5.png)
   + 表示软件操作权限不够,右击rstudio.exe->属性->兼容性->以管理员身份运行
-2. 第一次利用RStudio创建RMarkdown时需要新加载一些程序包,因此遇到下图的选项界面选择"YES"![ERROR 5](question2.png)
+2. 第一次利用RStudio创建RMarkdown时需要新加载一些程序包,因此遇到下图的选项界面选择"YES"![ERROR 5](https://github.com/Wenliang-He/quantbook/blob/master/wiki_images/install_RStudio_choose.png)
 
 
-## Install Git & GitHub
