@@ -27,6 +27,9 @@
   - [GitHub::swirl](https://github.com/swirldev/swirl)
   - [GitHub::swirlify](https://github.com/swirldev/swirlify)
 
+- **Introduction to R for Data Science** || Microsoft || EdX
+  - [EdX Microsoft](https://courses.edx.org/courses/course-v1:Microsoft+DAT204x+2T2018/course/)
+
 - **R Programming Environment** || 1/5 in Mastering Software Development in R || Johns Hopkins || Coursera
   - [Coursera](https://www.coursera.org/learn/r-programming-environment/home/info)
 
