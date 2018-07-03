@@ -45,7 +45,7 @@ And you can display images directly by linking them,like this picture.
 ### Relative links
 You can define relative links and image paths in your rendered files to help readers navigate to other files in your repository.
 ```
-[Contribution guidelines for this project] http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.Rmd
+[guidelines] http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.Rmd
 ```
 **Let's see what happens：**[guidelines]http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.Rmd
 
