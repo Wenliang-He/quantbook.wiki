@@ -74,8 +74,24 @@ spaces at the end of a line.
     Mathematical symbols（如向量箭头等，矢量表示）
 
 ##  Diagramming
-        image   4
-        table   4
+### table
+```
+| style   |  syntax   |  example  |  
+|---|---|---|
+| jinse | yinse | guoji| 
+| Italic | `* *` or `_ _` | `*This text is italicized*` |
+|strikethrough|`~~ ~~`|`~~This was mistaken text~~`| 
+```
+|order|name|producing area|price|
+|---|---|---|---|
+|1|banana|hainan|2￥/kg|
+|2|apple|baishui|4￥/kg|
+|3|mango|zhangzhou|8￥/kg|
+|4|grape|Turpan|10￥/kg|
+|5|watermelon|jinhua|1￥/kg|
+
+### Pictureit
+
         
 ## Links
 ### Web links 
