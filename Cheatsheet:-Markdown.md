@@ -115,9 +115,9 @@ $$ab, a b, a    b, a~b, a~~b, a~~~b$$
 |Code|Effect|
 |-|-|
 |`$\alpha$`|$\alpha$|
-|`A`|A||
+|`$A$`|$A$||
 |`$\beta$`|$\beta|$|
-|`B`|B||
+|`$B$`|$B$||
 |`$\gammma$`|$\gamma$||
 |`$\Gamma$`|$\Gamma$||
 |`$\pi$`|$\pi$||
@@ -135,7 +135,7 @@ $$ab, a b, a    b, a~b, a~~b, a~~~b$$
 |`$\infty$`|$\infty$||
 |`$\bmod$`|$\bmod$||
 |`$\times$`|$\times$||
-|`$\to$`|$	\to$||
+|`$\to$`|$\to$||
 
 
 ### algebraic expression
