@@ -9,14 +9,13 @@
 2. 进入etc文件夹，找到hosts文件，右击打开方式选择记事本，然后选择管理员权限运行或者将hosts文件剪切到桌面进行操作，若不能修改，为了能够修改，你需要先把hosts移动到桌面上.
 3. 选择记事本打开编辑
   将如下代码：
-   #Coursera
- 52.84.246.90    d3c33hcgiwev3.cloudfront.net
- 52.84.246.252    d3c33hcgiwev3.cloudfront.net
- 52.84.246.144    d3c33hcgiwev3.cloudfront.net
- 52.84.246.72    d3c33hcgiwev3.cloudfront.net
- 52.84.246.106    d3c33hcgiwev3.cloudfront.net
- 52.84.246.135    d3c33hcgiwev3.cloudfront.net
- 52.84.246.114    d3c33hcgiwev3.cloudfront.net
- 52.84.246.90    d3c33hcgiwev3.cloudfront.net
+ 52.84.246.90    d3c33hcgiwev3.cloudfront.net或
+ 52.84.246.252    d3c33hcgiwev3.cloudfront.net或
+ 52.84.246.144    d3c33hcgiwev3.cloudfront.net或
+ 52.84.246.72    d3c33hcgiwev3.cloudfront.net或
+ 52.84.246.106    d3c33hcgiwev3.cloudfront.net或
+ 52.84.246.135    d3c33hcgiwev3.cloudfront.net或
+ 52.84.246.114    d3c33hcgiwev3.cloudfront.net或
+ 52.84.246.90    d3c33hcgiwev3.cloudfront.net或
  52.84.246.227    d3c33hcgiwev3.cloudfront.net
-复制粘贴到hosts最后一行。保存关闭以后，这时候你再打开coursera视频，立马就能看了。
+选取其中任意一句复制粘贴到hosts最后一行。保存关闭以后，这时候你再打开coursera视频，立马就能看了。
