@@ -1,7 +1,27 @@
 
 
+## Install R Packages
+### Install from Console
+This is the most commonly used method to install R packages. In the following, we will install the `swirl` package and use it as an example to illustrate the process. In R console, simply type 
+```
+install.packages("swirl")
+```
+Note, the input **must** be a string. One argument that is oftentimes added is `dependencies=TRUE` as in 
+```
+install.packages("swirl", dependencies=TRUE)
+```
+By default, `dependencies=NA` which means `c("Depends", "Imports", "LinkingTo")`. Setting `dependencies=TRUE` adds `"Suggests"` to the previous list, which tells R to install all the packages needed to run a package, their examples, tests and vignettes.
 
-`install.packages("swirl")`
+1. In baidu.com, type `CRAN package swirl`. This should lead you to the swirl package hosted on CRAN.
+2. Under `Downloads`, find `Package source` and download the file ending with `tar.gz`. Save it under a directory you can easily find.
+3. In R console, type the following
+```
+install.packages("path_to_file/swirl_2.4.3.tar.gz", repos = NULL, type="source")
+```
+
+### Install from Source Code
+Occasionally, you might encounter an error message telling you that the package to be installed requires an R version greater than the one you currently have. You can, of course, choose to re-install R, which might necessitate re-installing all the other packages that are previously installed. What a hassle! Alternatively, you can choose to download the source code for the package and install from the source code directly.
+
 
 
 
