@@ -44,4 +44,4 @@ If this is the case, then we've found the problem. When we install **R** and **R
 1. In RStudio, `Tools -> Global Options -> Packages`
 2. Under `CRAN mirror`, click `Change...`
 3. Scroll down the list of CRAN mirrors and select the one mirror in China that is closest to you.
-4. Click `OK` to confirm the changes. 
+4. Click `OK` to confirm the changes. You're done! Try to install the package(s) again. 
