@@ -1,8 +1,10 @@
 
+
+
 `install.packages("swirl")`
 
 
-----
+
 ## Commonly Encountered Problems
 ### Warning in install.packages
 This type of error messages have the following pattern.
