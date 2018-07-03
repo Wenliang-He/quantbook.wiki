@@ -93,11 +93,131 @@ spaces at the end of a line.
 
 ![](http://m.qpic.cn/psb?/V12o68ZX329jjS/eYaMU*BjJxaFL5RAGST3Cm0KXPU6NeaBfBzjylMdF*c!/b/dDABAAAAAAAA&bo=EQNpAAAAAAADB1k!&rf=viewer_4)
 
-## Mathematical symbol （全部来自4）
-    Algebraic representation*
-    Operative symbol 运算符号*(array矩阵表示）
-    Mathematical formula* 数学公式
-    Mathematical symbols（如向量箭头等，矢量表示）
+## Mathematical symbol
+### Algebraic representation*
+|Code|Effect|
+|:---|:---|
+|`$X_i$`|$X_i$|
+|`$X_{i}$`|$X_{i}$|
+|`$x_{i+1}$`|$x_{i+1}$|
+|`$x^2$`|$x^2$|
+|`$x^{2/3}$`|$x^{2/3}$|
+|`$x_i^2$`|$x_i^2$|
+|`$x^2_i$`|$x^2_i$|
+|`$\sqrt{x}$`|$\sqrt{x}$|
+|`$\sqrt[^n]{x}$`|$\sqrt[^n]{x}$|
+|`$\frac{2}{3}$`|$\frac{2}{3}$|
+|`$\frac{y}{x}$`|$\frac{y}{x}$|
+|`$\binom{n}{k}$`|$\binom{n}{k}$|
+|`$\pm$`|$\pm$|
+|`$\mp$`|$\mp$|
+### Operative symbol 运算符号*
+|Code|Effect|
+|:---|:---|
+|`$\times$`|$\times$|
+|`$\div$`|$\div$|
+|`$=$`|$=$|
+|`$\ne$`|$\ne$|
+|`$\le$`|$\le$|
+|`$\ge$`|$\ge$|
+|`$\ll$`|$\ll$|
+|`$\gg$`|$\gg$|
+|`$\approx$`|$\approx$|
+|`$\sim$`|$\sim$|
+|`$\equiv$`|$\equiv$|
+|`$\cong$`|$\cong$|
+|`$\propto$`|$\propto$|
+### Mathematical formula*
+|Code|Effect|
+|:---|:---|
+|`$\cos$`|$\cos$|
+|`$\sin$`|$\sin$|
+|`$\exp(x)$`|$\exp(x)$|
+|`$dx$`|$dx$|
+|`$\lim$`|$\lim$|
+|`$\partial{x}$`|$\partial{x}$|
+|`$\int$`|$\int$|
+|`$\oint$`|$\oint$|
+|`$\iint$`|$\iint$|
+|`$\idotsint$`|$\idotsint$|
+|`$\int\limits_a^b$`|$\int\limits_a^b$|
+|`$\int y\, \mathrm{d}x$`|$\int y\, \mathrm{d}x$|
+|`$\sum$`|$\sum$|
+|`$\prod$`|$\prod$|
+|`$\coprod$`|$\coprod$|
+|`$\bigoplus$`|$\bigoplus$|
+|`$\bigotimes$`|$\bigotimes$|
+|`$\bigodot$`|$\bigodot$|
+|`$\bigotimes$`|$\bigotimes$|
+|`$\nexists$`|$\nexists$|
+|`$\cup$`|$\cup$|
+|`$\cap$`|$\cap$|
+|`$\biguplus$`|$\biguplus$|
+|`$\bigsqcup$`|$\bigsqcup$|
+|`$\bigvee$`|$\bigvee$|
+|`$\bigwedge$`|$\bigwedge$|
+|`$\in$`|$\in$|
+|`$\ni$`|$\ni$|
+|`$\emptyset $`|$\emptyset$|
+### Mathematical symbols
+|Code|Effect|
+|:---|:---|
+|`$\alpha$`|$\alpha$|
+|`$A$`|$A$|
+|`$\beta$`|$\beta$|
+|`$\gamma$`|$\gamma$|
+|`$\Gamma$`|$\Gamma$|
+|`$\pi$`|$\pi$|
+|`$\Pi$`|$\Pi$|
+|`$\phi$`|$\phi$|
+|`$\Phi$`|$\Phi$|
+|`$\varphi$`|$\varphi$|
+|`$\theta$`|$\theta$|
+|`$\forall$`|$\forall$|
+|`$\exists$`|$\exists$|
+|`$\therefore$`|$\therefore$|
+|`$\cdot$`|$\cdot$|
+|`$\cdots$`|$\cdots$|
+|`$\dots$`|$\dots$|
+|`$\ldots$`|$\ldots$|
+|`$\vdots$`|$\vdots$|
+|`$\ddots$`|$\ddots$|
+|`$\bullet$`|$\bullet$|
+|`$\dot A$`|$\dot A$|
+|`$\dot\forall$`|$\dot\forall$|
+|`$\to$`|$\to$|
+|`$\rightarrow$`|$\rightarrow$|
+|`$\gets$`|$\gets$|
+|`$\leftarrow$`|$\leftarrow$|
+|`$\uparrow$`|$\uparrow$|
+|`$\downarrow$`|$\downarrow$|
+|`$\leftrightarrow$`|$\leftrightarrow$|
+|`$\overset{iid}{\sim}$`|$\overset{iid}{\sim}$|
+|`$\underset{(1)}{=}$`|$\underset{(1)}{=}$|
+|`$\underset{\text{below}}{\overset{\text{above}}{=}}$`|$\underset{\text{below}}{\overset{\text{above}}{=}}$|
+|`$\nabla$`|$\nabla$|
+|`$\infty$`|$\infty$|
+|`$\boldsymbol{s}$`|$\boldsymbol{s}$|
+|`$\mathbf{s}$`|$\mathbf{s}$|
+|`$hat{a}$`|$hat{a}$|
+|`$\bar{a}$`|$\bar{a}$|
+|`$\grave{a}$`|$\grave{a}$|
+|`$\acute{a}$`|$\acute{a}$|
+|`$\dot{a}$`|$\dot{a}$|
+|`$\ddot{a}$`|$\ddot{a}$|
+|`$\ddot{a}$`|$\ddot{a}$|
+|`$\mathring{a}$`|$\mathring{a}$|
+|`$\overrightarrow{AB}$`|$\overrightarrow{AB}$|
+|`$\overline{aaa}$`|$\overline{aaa}$|
+|`$\check{a}$`|$\check{a}$|
+|`$\vec{a}$`|$\vec{a}$|
+|`$\underline{a}$`|$\underline{a}$|
+|`$(a)$`|$(a)$|
+|`$[a]$`|$[a]$|
+|`$\langle f \rangle$`|$\langle f \rangle$|
+|`$\lfloor f \rfloor$`|$\lfloor f \rfloor$|
+|`$\lceil f \rceil$`|$\lceil f \rceil$|
+|`$\ulcorner f \urcorner$`|$\ulcorner f \urcorner$|
 
 ##  Diagramming
 ### table
