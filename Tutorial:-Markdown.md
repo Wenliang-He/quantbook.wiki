@@ -1,3 +1,10 @@
+---
+title: Editing Tutorial: Markdown
+output:
+  html_document:
+    toc: true
+---
+
 ## Introduction
 
 ## Headings
