@@ -21,7 +21,7 @@ output: html_document
 ## Install R Studio
 ### 安装步骤
 1. 通过RStudio的官网,[进入RStudio的下载界面](https://www.rstudio.com/products/rstudio/download/)
-2. 选择**"RStudio Desktop Open Source License"**选项下的**"DOWNLOAD"**按钮
+2. 选择"RStudio Desktop Open Source License"选项下的**"DOWNLOAD"**按钮
 3. 在*"Installers for Supported Platforms"*列表中选择适合本机的系统(本次下载以Windows系统为例),因此选择["RStudio 1.1.453 - Windows Vista/7/8/10"](https://download1.rstudio.org/RStudio-1.1.453.exe)开始下载
 4. 安装路径界面直接选择**默认路径**点击"下一步"
 5. 点击**"确定安装"**加载组件,进度条加载成功后完成安装
