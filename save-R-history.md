@@ -27,7 +27,7 @@ $ cd "C:/Users/9/Documents"
 ```
 $ ls
 ```
-6. 依次删除 *rm .Rhistory* 和 *rm .RData* 删除后缀是`.Rhistory`和`.RData`的文件
+6. 依次删除`.Rhistory`和`.RData`这两个隐藏文件
 ```
 $ rm .Rhistory
 $ rm .RData
