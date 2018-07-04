@@ -1,10 +1,11 @@
 ## Step1 - 问题诊断
-1. 关闭并重启RStudio（非常必要）。
-2. 重启RStudio后，右上角的 **Environment** 应当是空的，里面没有任何的objects（数据或方程等）`TODO: add a graph`。如果 **Environment** 为空，请直接跳转至 **Step3**。
-- 如果 **Environment** 不为空，在 **R Console** 里，你应该可以看到下面这样的文字。这说明你在前面退出RStudio的时候，曾经不小心保存过R的workspace里面的内容，因此产生了`.RData`和`.Rhistory`两个隐藏文件。请继续**Step2**，删除这两个不应该保存的隐藏文件。
+1. 关闭并重启RStudio（必须首先关闭RStudio）。
+2. 重启RStudio后，检查右上角的 **Environment**。如果这里是空的（没有存储任何的数据或方程等）`TODO: add a graph`，则通过了这一步的检查。如果 **Environment** 不为空，在 **R Console** 里，你应该还可以看到下面这样的文字。这说明你以前在退出RStudio的时候，曾经不小心保存过R的workspace里面的内容，因此在R的默认目录下产生了`.RData`这个隐藏文件。
 ```
 [Workspace loaded from ~/.RData]
 ```
+3. 在左下角的 **R Console** 里面输入 `1+1`。然后点击键盘上的向上键查看历史记录。如果这里你看不到除`1+1`以外从前使用过的命令，则通过了这一步的检查。否则说明你曾经不小心保存过R的workspace里面的内容，因此在R的默认目录下产生了`.Rhistory`这个隐藏文件。
+4. 如果1.2与1.3两步都通过了，请直接跳转至 **Step3**，否则请进入**Step2**。如果你不确信是否通过，也请进入**Step2**。
 
 ## Step2
 1. 在 **R Console** 里输入`getwd()`获取R当前的默认路径。记住这个路径。
