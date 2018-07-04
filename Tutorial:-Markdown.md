@@ -1,9 +1,3 @@
----
-title: Editing Tutorial: Markdown
-output:
-  html_document:
-    toc: true
----
 
 ##heading
 To create a heading, add one to six # symbols before your heading text. The number of # you use will determine the size of the heading.
@@ -56,9 +50,7 @@ To create a nested list using the web editor on GitHub or a text editor that use
 1. First list item
     - First nested list item
     - Second nested list item
-
-
-     
+    
 ### Bullet Lists
 
 * This is a list marked where items are marked with bullet points.
