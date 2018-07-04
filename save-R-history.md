@@ -1,38 +1,42 @@
-## Step1
-- 打开Rstudio如果在右上角的Environment中看到已有objects，则说明之前已把这些objects存在workspace里。你需要进行以下操作把它删除。
-- 输入 **getwd()** 获取文件所在的路径
+## Step1 - 问题诊断
+- 关闭RStuido（非常重要，必须关闭并重启RStudio）。
+- 重新打开RStudio。右上角的 **Environment** 应当是空的，里面没有任何objects`TODO: add a graph`。如果为空，请直接跳转至 **Step3**。
+- 如果 **Environment** 不为空，在 **R Console** 里，你应该可以看到下面这样的文字。这说明你在前面曾经不小心保存过R的workspace里面的内容。
 ```
 [Workspace loaded from ~/.RData]
->getwd()
-[1] "C:/Users/9/Documents"
+```
 
-```
 ## Step2
-* 在windows系统中 **window+R** 键打开cmd命令面板，在面板中输入 **PowerShell** 点击确认。
-* 在PowerShell面板中输入 **pwd** 再回车,则会显示系统路径 (Note: "pwd" means print working direction)
+1. 在 **R Console** 里输入`getwd()`获取R当前的默认路径。记住这个路径。
 ```
-PS C:\User\9>pwd
-Path
-----
-PS C:\User\9
+> getwd()
+[1] "C:/Users/9/Documents"
 ```
-* 在PowerShell面板中输入 **cd "C:/Users/9/Documents"** 回车则会更改至指定路径。""中的路径填你们自己getwd()得到的路径。
-（Note："cd" means change direction)
+2. 在Windows系统中，使用 **window+R** 快捷键打开cmd命令面板。
+3. 在cmd命令面板中输入 **PowerShell** 打开Shell。
+3. 在Shell中输入`pwd`找出Windows系统当前的默认路径 (Note: `pwd` means print working direction)。
 ```
-PS C:\User\9> cd "C:/Users/9/Documents"
+$ pwd
+C:\User\9
 ```
-* 在PowerShell面板中输入 **ls** 回车则会显现该路径下的所有文件夹。(Note:"ls" means list)
+4. 使用`cd`命令把Windows默认路径更改至R的默认路径。`cd`后面所的路径就是2.1中`getwd()`所得到的路径。（Note："cd" means change direction)
 ```
-PS C:/Users/9/Documents>ls
+$ cd "C:/Users/9/Documents"
+```
+5. 在Shell中输入`ls`显现该路径下的所有文件夹。(Note:"ls" means list)
+```
+$ ls
 ```
 * 依次输入 *rm .Rhistory* 和 *rm .RData* 删除后缀是.Rhistory和.RData的文件
 ```
-PS C:/Users/9/Documents>rm .Rhistory
-PS C:/Users/9/Documents>rm .RData
+$ rm .Rhistory
+$ rm .RData
 ```
-* 再次输入 **ls** 回车显示该路径下的所有文件确认后缀是.Rhistory和.RData的文件是否删除
+6. 再次输入 **ls** 回车显示该路径下的所有文件确认后缀是.Rhistory和.RData的文件是否删除
 ```
-PS C:/Users/9/Documents>ls
+$ ls
 ```
 ## Step3 
-* 回到Rstudio查看右上角的Environment中是否还有objects。
+* 重新打开Rstudio，右上角的**Environment**中现在应为空，如果不为空，重复**Step2**。
+
+
