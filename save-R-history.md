@@ -7,4 +7,6 @@
 
 ```
 ## Step2
-* 在windows系统中*window+R*键打开cmd命令面板，在面板中输入*PowerShell*点击确认。
+* 在windows系统中 **window+R** 键打开cmd命令面板，在面板中输入 **PowerShell** 点击确认。
+* 在PowerShell面板中输入 **pwd** 再回车 (Note: "pwd" means print working direction)
+```
