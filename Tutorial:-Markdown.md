@@ -5,15 +5,77 @@ output:
     toc: true
 ---
 
-## Introduction
+##heading
+To create a heading, add one to six # symbols before your heading text. The number of # you use will determine the size of the heading.
 
-## Headings
-    headings*   2
-    
-##  List  
-    Bullet or numbered(4) lists*  2 
-    Nested Lists  2
-    Task lists    2
+```
+# The largest heading
+## The second largest heading
+###### The smallest heading
+
+```
+
+# The largest heading
+## The second largest heading
+###### The smallest heading
+
+## Italics, Boldface
+
+Text to be _italicized_ goes inside _a single set of underscores_ or
+*asterisks*.  Text to be **boldfaced** goes inside a __double set of
+underscores__ or **asterisks**.
+
+```
+Text to be _italicized_ goes inside _a single set of underscores_ or *asterisks*.  Text to be **boldfaced** goes inside a __double set of underscores__  or **asterisks**.
+```
+## Quotations
+
+Set-off quoted paragraphs are indicated by an initial `>`:
+
+> In fact, all epistemological value of the theory of probability is based on this: that large-scale random phenomena in their collective action create strict, nonrandom regularity.  [Gnedenko and Kolmogorov, _Limit Distributions for Sums of Independent Random Variables_, p. 1]
+
+```
+> In fact, all epistemological value of the theory of probability is based on this: that large-scale random phenomena in their collective action create strict, nonrandom regularity.  [Gnedenko and Kolmogorov, _Limit Distributions for Sums of Independent Random Variables_, p. 1]
+```
+
+## Lists
+
+You can make an unordered list by preceding one or more lines of text with  `-`  or  `*`.
+
+###Nested Lists
+
+You can create a nested list by indenting one or more list items below another item.
+
+To create a nested list using the web editor on GitHub or a text editor that uses a monospaced font, like  [Atom](https://atom.io/), you can align your list visually. Type space characters in front of your nested list item, until the list marker character (`-`  or  `*`) lies directly below the first character of the text in the item above it.
+
+```
+1. First list item
+     - First nested list item
+     - Second nested list item
+```
+1. First list item
+    - First nested list item
+    - Second nested list item
+
+
+     
+### Bullet Lists
+
+* This is a list marked where items are marked with bullet points.
+* Each item in the list should start with a `*` (asterisk) character, or a single dash (`-`).
+* Each item should also be on a new line.
+    + Indent lines and begin them with `+` for sub-bullets.
+    + Sub-sub-bullet aren't really a thing in R Markdown.
+
+### Numbered lists
+
+1. Lines which begin with a numeral (0--9), followed by a period, will usually be interpreted as items in a numbered list.
+2. R Markdown handles the numbering in what it renders automatically.
+2. This can be handy when you lose count or don't update the numbers yourself when editing.  (Look carefully at the .Rmd file for this item.)
+    a. Sub-lists of numbered lists, with letters for sub-items, are a thing.
+    b. They are however a fragile thing, which you'd better not push too hard.
+
+
     
 ## Text  processing
 ### Styling text 
