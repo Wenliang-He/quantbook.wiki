@@ -1,7 +1,4 @@
----
-title: "sandbox"
-output: html_document
----
+
 ## Install R
 ### 前期准备
 1. 判断自己的计算机是32位还是64位系统,具体操作如下：
