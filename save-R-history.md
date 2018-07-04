@@ -8,7 +8,7 @@
 4. 如果1.2与1.3两步都通过了，请直接跳转至 **Step3**，否则请进入**Step2**。如果你不确信是否通过，也请进入**Step2**。
 
 ## Step2
-1. 在 **R Console** 里输入`getwd()`获取R当前的默认路径。记住这个路径。
+1. 在 **R Console** 里输入`getwd()`获取R当前的默认路径。记录下这个路径。然后退出RStudio（必须退出RStudio）。
 ```
 > getwd()
 [1] "C:/Users/9/Documents"
