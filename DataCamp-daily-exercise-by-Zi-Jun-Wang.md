@@ -8,7 +8,7 @@ c(3, 1, 2, 1) * c(1, 2, 1, 1)
 ·[1] 12
 ·[1] 3 2 2 1
 
-Answer:[1]3 2 2 1
+KEY:[1]3 2 2 1
 ```
 ```
 2.Which of the following is a categorical variable?
@@ -18,7 +18,7 @@ Answer:[1]3 2 2 1
 ·Volume
 ·Weekday
 
-Answer:Weekday
+KEY:Weekday
 ```
 ```
 3.Following is a preview of the matrices mat_1 and mat_2:
@@ -42,7 +42,7 @@ OUTPUT:
 ·mat_1 + mat_2
 ·mat_1 * mat_2
 
-Answer：mat_1 * mat_2
+KEY：mat_1 * mat_2
 ```
 ```
 4.Select the script that produces the output shown.
@@ -56,7 +56,7 @@ class(x)
 ·x <- c(FALSE, TRUE)
 class(x)
 
-Answer：x <- c(5, 1)
+KEY：x <- c(5, 1)
 class(x)
 ```
 ```
@@ -70,7 +70,7 @@ q <- c("Dec", "May", "Jan", "Feb")
 names(______) <- q
 y
 
-Answer:y
+KEY:y
 ```
 ```
 6.Select the output produced by the script.
@@ -82,5 +82,5 @@ x == 8
 ·[1] FALSE FALSE FALSE  TRUE  TRUE
 ·[1] FALSE  TRUE FALSE  TRUE  TRUE
 
-Answer：[1] FALSE  TRUE FALSE FALSE FALSE
+KEY：[1] FALSE  TRUE FALSE FALSE FALSE
 ```
