@@ -49,7 +49,9 @@
 - **StackEdit**: an online Markdown Editor
   - [StackEdit](https://stackedit.io/app#)
 
-
+- **Markdown Guide**: a really good markdown tutorial
+  - [Basic Syntax](https://www.markdownguide.org/basic-syntax)
+  - [Extended Syntax](https://www.markdownguide.org/extended-syntax)
 
 - **Tutorial**: an interactive tutorial
   - [Personal Blog](http://eherrera.net/markdowntutorial/)
