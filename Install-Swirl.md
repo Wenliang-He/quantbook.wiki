@@ -99,5 +99,5 @@ Selection: 2
 Now, you are asked to choose another lesson or you can type 0 to swirl.
 If you want to save the history , type `savehistory("Jingtao_Wu_01.Rhistory")` in the console. The operating record will be saved in the specific fold. Remember that the file name you put in the `savehistory()` must have the suffix `.Rhistory`
 
-## Step 4 Have fun!
+## Step 5: Have fun!
 Study hard and get  :100: !
