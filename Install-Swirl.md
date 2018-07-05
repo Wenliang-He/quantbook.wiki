@@ -96,8 +96,6 @@ Would you like to receive credit for completing this course on Coursera.org?
 
 Selection: 2
 ```
-If you want to save the history , type `savehistory("Jingtao_Wu_01.Rhistory")` in the console. R will save the history
-
+If you want to save the history , type `savehistory("Jingtao_Wu_01.Rhistory")` in the console. 
 Now, you are asked to choose another lesson or you can type 0 to swirl.
 
-## Step 5: Have fun!
