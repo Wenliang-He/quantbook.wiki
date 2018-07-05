@@ -42,6 +42,10 @@
   - [An Introduction to R - pdf download](https://cran.r-project.org/doc/manuals/r-release/R-intro.pdf)
   - `TODO: need to confirm that the two are identical in content`
 
+- **Cookbook for R**
+  - [Winston Chang](http://www.cookbook-r.com/)
+
+
 ## Git & GitHub
 
 ## Markdown & R Markdown
