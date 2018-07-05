@@ -1,7 +1,4 @@
 
-<script src="https://gist.github.com/rxaviers/7360908.js"></script>
-
-
 ## Statistics 
 - **Basic Statistics** << 3/5 in Methods and Statistics in Social Sciences << University of Amsterdam << Coursera `TODO: change << to ||`
   - [Coursera](https://www.coursera.org/learn/basic-statistics/home/info): `TODO: add a concise description`
