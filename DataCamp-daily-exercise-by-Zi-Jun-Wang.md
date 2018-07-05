@@ -63,3 +63,13 @@ names(______) <- q
 y
 Answer:y
 ```
+```
+6.Select the output produced by the script.
+CODE:
+x <- c(10, 8, 14, 5, 2)
+x == 8
+·[1] FALSE  TRUE FALSE FALSE FALSE
+·[1] FALSE FALSE FALSE  TRUE  TRUE
+·[1] FALSE  TRUE FALSE  TRUE  TRUE
+Answer：[1] FALSE  TRUE FALSE FALSE FALSE
+```
