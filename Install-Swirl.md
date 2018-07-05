@@ -1,28 +1,22 @@
 ## Step 1：Set working directions
-When you open RStudio, the first thing you need do is to `set working directory`, so that you can quickly find where you store your data. Use `setwd()` to set the direction. Type the following into the `R Script`
+When you open RStudio and create an R script, the first thing you need do is to set the **working directory**, where you will read in or store your data. Use `setwd()` to set the directory by typing the following into your R Script.
 ```
-setwd("E:/R/history")
-```
-## Step 2: Install swirl
-This is the most commonly used method to install R packages. In the following, we will install the `swirl` package. In R console, simply type：
-```
-> install.packages("swirl")
+> setwd("E:/R/history")
 ```
 Note that the `>`symbol at the beginning of the line is R's prompt for you type something into the console. We include it here so you know that this command is to be typed into the console and not elsewhere. The part you type begins after` >`.
 
-Note, the input **must** be a string. One argument that is oftentimes added is `dependencies=TRUE` as in
+## Step 2: Install swirl
+The most commonly used method is to install an R package using the `install.package()` function. In your R console, simply type：
 ```
-install.packages("swirl", dependencies=TRUE)
+> install.packages("swirl")
 ```
-By default, `dependencies=NA` which means `c("Depends", "Imports", "LinkingTo")`. Setting `dependencies=TRUE` adds `"Suggests"` to the previous list, which tells R to install all the packages needed to run a package, their examples, tests and vignettes.
 
 ## Step 3: Start swirl
 
-This is the only step that you will repeat every time you want to run swirl. After you load the package using the `library() `function. Then you will call the function that starts the magic! Type the following, pressing Enter after each line:
+This is the only step that you will repeat every time you want to run swirl. After you load the package using the `library()` function. Then you will call the function that starts the magic! 
 ```
 > library("swirl")
 > swirl()
-
 ```
 Note: If you encounter problems during you proceeding Step2 or Step3, click [here](https://github.com/Wenliang-He/quantbook/wiki/Tutorial:-install-packages) for solutions.
 
@@ -32,7 +26,7 @@ The first time you start swirl, you'll be prompted to install a course. You can 
 
 In the following, we will install the R Programming course and use it as an example to illustrate the process. 
 
-When you run ` swirl()`, R will ask you to enter a name and just type your name after the sentence. Then press **Enter**.
+When you run `swirl()`, R will ask you to enter a name and just type your name after the sentence. Then press **Enter**.
 ```
 What shall I call you? Jingtao
 ```
