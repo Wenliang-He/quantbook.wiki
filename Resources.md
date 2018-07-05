@@ -10,8 +10,11 @@
 - **Statistical Reasoning** << Stanford University << Stanford Online
   - [Stanford Lagunita](https://lagunita.stanford.edu/courses/OLI/StatReasoning/Open/about)
 
-- **Udacity A/B Testing** << Udacity
-  - [Udacity](https://classroom.udacity.com/courses/ud257)
+- **A/B Testing** || Google || Udacity
+  - [Google](https://classroom.udacity.com/courses/ud257)
+
+- **Exploratory Data Analysis** || Facebook || Udacity
+  - [Facebook](https://classroom.udacity.com/courses/ud651)
 
 - **Statistics and Probability** << Khan Academy
   - [Khan Academy](https://www.khanacademy.org/math/statistics-probability)
