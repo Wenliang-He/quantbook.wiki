@@ -1,5 +1,6 @@
-People
+Source: [Rafael Xavier de Souza](https://gist.github.com/rxaviers)
 
+People
 | :bowtie: `:bowtie:` | :smile: `:smile:` | :laughing: `:laughing:` |
 |---|---|---|
 | :blush: `:blush:` | :smiley: `:smiley:` | :relaxed: `:relaxed:` |
