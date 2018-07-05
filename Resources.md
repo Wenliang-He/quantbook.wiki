@@ -47,6 +47,11 @@
 
 
 ## Git & GitHub
+- **Git/GitHub Guide - a Minimal Tutorial**
+  - [Personal Blog](http://kbroman.org/github_tutorial/)
+
+- **GitHub Cheatsheet**
+  - [Cheatsheet.pdf](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 
 ## Markdown & R Markdown
 
