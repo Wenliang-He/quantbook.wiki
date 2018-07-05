@@ -86,11 +86,18 @@ You will see a progress bar and tutorial during your processing.
 | In this lesson, we will explore some basic building blocks of the R programming language.
 ```
 You can press enter to continue.
-If a question is difficult for you you, you can type `skip()` in the console. we mention it before when we learn its tips. And if you feel tired and want to have a break, type `play()`. You can find this detiled tips by typing `info()`.
+If a question is difficult for you you, you can type `skip()` in the console. We mention it before when we learn its tips. And if you feel tired and want to have a break, type `play()`. You can find this detiled tips by typing `info()`.
 When the progress bar reaches 100%, that means you have finished learning this lesson. R will ask if you like to receive credit. Choose No.
+```
+Would you like to receive credit for completing this course on Coursera.org?
 
+1: Yes
+2: No
 
-If you'd like to install a course that is not part of our course repository, type `?InstallCourses` at the R prompt for a list of functions that will help you do so.
+Selection: 2
+```
+If you want to save the history , type `savehistory("Jingtao_Wu_01.Rhistory")` in the console. R will save the history
 
-## Step 6: Have fun!
-Please visit our [Help page](https://swirlstats.com/help.html) if you have trouble completing any of these steps.
+Now, you are asked to choose another lesson or you can type 0 to swirl.
+
+## Step 5: Have fun!
