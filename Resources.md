@@ -46,7 +46,8 @@
 
 ## Markdown & R Markdown
 
-- **StackEdit**: an online Markdown Editor
+- **Markdown Editor**
+  - [Pandao](https://pandao.github.io/editor.md/en.html): tutorial + Markdown editor + 中文版
   - [StackEdit](https://stackedit.io/app#)
 
 - **Markdown Guide**: a really good markdown tutorial
@@ -62,6 +63,7 @@
 - **Markdown Basics**
   - [Tutorial - RStudio](https://rmarkdown.rstudio.com/authoring_basics.html)
   - [Tutorial - GitHub](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+  - [Tutorial - GitHub](https://guides.github.com/features/mastering-markdown/)
   - [Tutorial - James Steiger](http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.html)
     - [Source Code - Rmd](http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.Rmd)
   - [Tutorial - Cosma Shalizi](http://www.stat.cmu.edu/~cshalizi/rmarkdown/)
