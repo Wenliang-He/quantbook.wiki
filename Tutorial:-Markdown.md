@@ -1,5 +1,18 @@
+Before we proceed to learn the Markdown or R Markdown language. Let us install the [editR](https://github.com/swarm-lab/editR) package first. editR is a R Markdown editor with instant previewing capacity such that you do not have to repeatedly `knit` it to see the outcome. In your R console, type
+```
+if (!require("devtools")) install.packages("devtools")
+devtools::install_github("trestletech/shinyAce")
+devtools::install_github("swarm-lab/editR")
+```
 
-##heading
+After the package is properly installed, load it in R and run it. 
+```
+library(editR)
+editR()
+```
+An interactive prompt will come up and you can use it to open your R Markdown script. Enjoy the instant previewing! 😄
+
+## heading
 To create a heading, add one to six # symbols before your heading text. The number of # you use will determine the size of the heading.
 
 ```
