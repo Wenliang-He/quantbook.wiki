@@ -56,7 +56,8 @@ class(x)
 ·x <- c(FALSE, TRUE)
 class(x)
 
-KEY：x <- c(5, 1)
+KEY：
+x <- c(5, 1)
 class(x)
 ```
 ```
