@@ -1,8 +1,9 @@
 2018/7/5
 
 **1.What is the result of the following code?**
-**c(3, 1, 2, 1) * c(1, 2, 1, 1)**
 ```
+c(3, 1, 2, 1) * c(1, 2, 1, 1)
+
 ·[1] NA
 ·An error
 ·[1] 12
