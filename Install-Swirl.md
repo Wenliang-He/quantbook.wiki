@@ -1,33 +1,94 @@
-
-## Step 1: Get R
-In order to run swirl, you must have R 3.1.0 or later installed on your computer. If you are on a Linux operating system, please visit our [Installing swirl](https://github.com/swirldev/swirl/wiki/Installing-swirl-on-Linux) on Linux page.
-
-If you need to install R, you can do so [here](https://cran.rstudio.com/).
-
-## Step 2 (recommended): Get RStudio
-In addition to R, it’s highly recommended that you install RStudio, which will make your experience with R much more enjoyable.
-
-If you need to install RStudio, you can do so [here](https://www.rstudio.com/products/rstudio/download/). Select the appropriate installer for your operating system.
-
-## Step 3: Install swirl
-Open RStudio (or just plain R if you don't have RStudio) and type the following into the 
-console:
+## Step 1：Set working directions
+When you open RStudio, the first thing you need do is to `set working directions`, so that you can quickly find where you store your data. Use `setwd()` to set the direction. Type the following into the `R Script`
+```
+setwd("E:/R/history")
+```
+## Step 2: Install swirl
+This is the most commonly used method to install R packages. In the following, we will install the `swirl` package. In R console, simply type：
 ```
 > install.packages("swirl")
 ```
 Note that the `>`symbol at the beginning of the line is R's prompt for you type something into the console. We include it here so you know that this command is to be typed into the console and not elsewhere. The part you type begins after` >`.
 
-## Step 4: Start swirl
+Note, the input *must* be a string. One argument that is oftentimes added is `dependencies=TRUE` as in
+```
+install.packages("swirl", dependencies=TRUE)
+```
+By default, `dependencies=NA` which means `c("Depends", "Imports", "LinkingTo")`. Setting `dependencies=TRUE` adds `"Suggests"` to the previous list, which tells R to install all the packages needed to run a package, their examples, tests and vignettes.
 
-This is the only step that you will repeat every time you want to run swirl. First, you will load the package using the `library() `function. Then you will call the function that starts the magic! Type the following, pressing Enter after each line:
+## Step 3: Start swirl
+
+This is the only step that you will repeat every time you want to run swirl. After you load the package using the `library() `function. Then you will call the function that starts the magic! Type the following, pressing Enter after each line:
 ```
 > library("swirl")
 > swirl()
 
 ```
-## Step 5: Install an interactive course
+Note: If you encounter problems during you proceeding Step2 or Step3, click [here](https://github.com/Wenliang-He/quantbook/wiki/Tutorial:-install-packages) for solution.
 
-The first time you start swirl, you'll be prompted to install a course. You can either install one of the recommended courses or visit our [course repository](https://github.com/swirldev/swirl_courses#swirl-courses) for more options. There are even more courses available from the [Swirl Course Network](http://swirlstats.com/scn/).
+## Step 4: Install an interactive course
+
+The first time you start swirl, you'll be prompted to install a course. You can either install one of the recommended courses or visit  [course repository](https://github.com/swirldev/swirl_courses#swirl-courses) for more options. There are even more courses available from the [Swirl Course Network](http://swirlstats.com/scn/).
+
+In the following, we will install the R Programming course and use it as an example to illustrate the process. 
+
+When you run ` swirl()`, R will ask you to enter a name and just type your name after the sentence. Then press **Enter**.
+```
+What shall I call you? Jingtao
+```
+When you see "..." in the R console, Press **Enter** to continue the processing.
+```
+...  <-- That's your cue to press Enter to continue
+```
+R will continue asking you to make a selection. Choose whatever you like, cause they lead to the same direction. Don't forget to press **Enter** key after you made you choice.
+
+```
+Select 1, 2, or 3 and press Enter 
+
+1: Continue.
+2: Proceed.
+3: Let's get going!
+
+Selection:1
+```
+You will see some tips R provided. take a look at this tips. The following are some of importaance.
+``` 
+-- Typing skip() allows you to skip the current question.
+-- Typing play() lets you experiment with R on your own; swirl will ignore what you do...
+-- UNTIL you type nxt() which will regain swirl's attention.
+-- Typing bye() causes swirl to exit. Your progress will be saved.
+-- Typing main() returns you to swirl's main menu.
+-- Typing info() displays these options again.
+```
+Press **Enter** when you see ellipsis "..." And then press 1 to choose a course.
+```
+1: R Programming
+2: Take me to the swirl course repository!
+
+Selection: 1
+```
+After you choose R Programming course, you will be asked to select a lesson. Input the course number in the console and now you can start to learn that lesson. For exmaple, now I want to learn lesson 1:  Basic Building Blocks
+```
+ Please choose a lesson, or type 0 to return to course menu.
+
+ 1: Basic Building Blocks      2: Workspace and Files        3: Sequences of Numbers    
+ 4: Vectors                    5: Missing Values             6: Subsetting Vectors      
+ 7: Matrices and Data Frames   8: Logic                      9: Functions               
+10: lapply and sapply         11: vapply and tapply         12: Looking at Data         
+13: Simulation                14: Dates and Times           15: Base Graphics   
+
+Selection: 1
+```
+You will see a progress bar and tutorial during your processing.
+```
+ |                                                                                  |   0%
+
+| In this lesson, we will explore some basic building blocks of the R programming language.
+```
+You can press enter to continue.
+If a question is difficult for you you, you can type `skip()` in the console. we mention it before when we learn its tips. And if you feel tired and want to have a break, type `play()`. You can find this detiled tips by typing `info()`.
+When the progress bar reaches 100%, that means you have finished learning this lesson. R will ask if you like to receive credit. Choose No.
+
 
 If you'd like to install a course that is not part of our course repository, type `?InstallCourses` at the R prompt for a list of functions that will help you do so.
 
