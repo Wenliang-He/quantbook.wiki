@@ -1,5 +1,5 @@
 
-## Statistics 
+## 1. Statistics 
 - **Basic Statistics** << 3/5 in Methods and Statistics in Social Sciences << University of Amsterdam << Coursera `TODO: change << to ||`
   - [Coursera](https://www.coursera.org/learn/basic-statistics/home/info): `TODO: add a concise description`
   - [DataCamp](https://campus.datacamp.com/courses/basic-statistics)
@@ -16,7 +16,7 @@
 - **Statistics and Probability** << Khan Academy
   - [Khan Academy](https://www.khanacademy.org/math/statistics-probability)
 
-## R Programming
+## 2. R Programming
 - **Basic Statistics Tutorial** || DataCamp 
   - [Tutorial: Introduction to R](https://campus.datacamp.com/courses/basic-statistics)
   - [Practice: Introduction to R](https://challenges.datacamp.com/practice/106)
@@ -46,7 +46,7 @@
   - [Winston Chang](http://www.cookbook-r.com/)
 
 
-## Git & GitHub
+## 3. Git & GitHub
 - **Git/GitHub Guide - a Minimal Tutorial**
   - [Personal Blog](http://kbroman.org/github_tutorial/)
 
@@ -56,7 +56,7 @@
 - **GitHub Cheatsheet**
   - [Cheatsheet.pdf](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 
-## Markdown & R Markdown
+## 4. Markdown & R Markdown
 
 - **Markdown Editor**
   - [Pandao](https://pandao.github.io/editor.md/en.html): tutorial + Markdown editor + 中文版
@@ -91,6 +91,6 @@
 - **R Markdown - The Definitive Guide** || Yihui Xie et al || RStudio
   - [Book - R Markdown](https://bookdown.org/yihui/rmarkdown/): a comprehensive and in-depth treatment of the subject
 
-## Shiny
+## 5. Shiny
 
 
