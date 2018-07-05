@@ -48,8 +48,13 @@
 - **StackEdit**: an online Markdown Editor
   - [StackEdit](https://stackedit.io/app#)
 
+
+
 - **Tutorial**: an interactive tutorial
   - [Personal Blog](http://eherrera.net/markdowntutorial/)
+
+- **Tutorial**: another interactive tutorial
+  - [Personal Blog](https://www.markdowntutorial.com/)
 
 - **Markdown Basics**
   - [Tutorial - RStudio](https://rmarkdown.rstudio.com/authoring_basics.html)
