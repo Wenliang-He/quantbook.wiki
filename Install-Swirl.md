@@ -80,7 +80,9 @@ You will see a progress bar and tutorial during your processing.
 | In this lesson, we will explore some basic building blocks of the R programming language.
 ```
 You can press enter to continue.
-If a question is difficult for you you, you can type `skip()` in the console. We mention it before when we learn its tips. And if you feel tired and want to have a break, type `play()`. You can find this detiled tips by typing `info()`.
+
+If you get stuck and would like to skip the question, type `skip()` in the R console. Alternatively if you get tired and want to take a break, type `play()` and later use `nxt()` to come back to the section where you left off (In case you are wondering, yes `nxt` is _next_). You can find this detailed tips by typing `info()`.
+
 When the progress bar reaches 100%, that means you have finished learning this lesson. R will ask if you like to receive credit. Choose No.
 ```
 Would you like to receive credit for completing this course on Coursera.org?
@@ -90,8 +92,8 @@ Would you like to receive credit for completing this course on Coursera.org?
 
 Selection: 2
 ```
-Now, you are asked to choose another lesson or you can type 0 to swirl.
-If you want to save the history , type `savehistory("Jingtao_Wu_01.Rhistory")` in the console. The operating record will be saved in the specific fold. Remember that the file name you put in the `savehistory()` must have the suffix `.Rhistory`
+Now, you are asked to choose another lesson or you can type 0 to quit swirl.
+If you want to save the history , type `savehistory("Jingtao_Wu_01.Rhistory")` in the console. The operating record will be saved in the working directory you specified in Step 1. Remember that the file name you put in the `savehistory()` must have the suffix `.Rhistory`. 
 
 ## Step 5: Have fun!
 Study hard and get  :100: !
