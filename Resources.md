@@ -48,6 +48,9 @@
 - **StackEdit**: an online Markdown Editor
   - [StackEdit](https://stackedit.io/app#)
 
+- **Tutorial**: an interactive tutorial
+  - [Personal Blog](http://eherrera.net/markdowntutorial/)
+
 - **Markdown Basics**
   - [Tutorial - RStudio](https://rmarkdown.rstudio.com/authoring_basics.html)
   - [Tutorial - GitHub](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
