@@ -23,17 +23,18 @@ KEY:Weekday
 ```
 3.Following is a preview of the matrices mat_1 and mat_2:
 
-> mat_1
+ mat_1
      [,1] [,2]
 [1,]    4    4
 [2,]    2    2
 
-> mat_2
+ mat_2
      [,1] [,2]
 [1,]    2    2
 [2,]    1    1
 
 OUTPUT:
+
      [,1] [,2]
 [1,]    8    8
 [2,]    2    2
@@ -46,6 +47,7 @@ KEY：mat_1 * mat_2
 ```
 ```
 4.Select the script that produces the output shown.
+
 OUTPUT:
 [1] "numeric"
 
@@ -62,9 +64,11 @@ class(x)
 ```
 ```
 5.Complete the script to produce the output shown.
+
 OUTPUT：
 Dec May Jan Feb 
  80  12  31  90 
+
 SCRIPT：
 y <- c(80, 12, 31, 90)
 q <- c("Dec", "May", "Jan", "Feb")
@@ -75,6 +79,7 @@ KEY:y
 ```
 ```
 6.Select the output produced by the script.
+
 CODE:
 x <- c(10, 8, 14, 5, 2)
 x == 8
