@@ -10,7 +10,7 @@ This is the most commonly used method to install R packages. In the following, w
 ```
 Note that the `>`symbol at the beginning of the line is R's prompt for you type something into the console. We include it here so you know that this command is to be typed into the console and not elsewhere. The part you type begins after` >`.
 
-Note, the input *must* be a string. One argument that is oftentimes added is `dependencies=TRUE` as in
+Note, the input **must** be a string. One argument that is oftentimes added is `dependencies=TRUE` as in
 ```
 install.packages("swirl", dependencies=TRUE)
 ```
