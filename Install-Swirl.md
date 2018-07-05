@@ -1,4 +1,4 @@
-## Step 1：Set working directions
+## Step 1：Set working directory
 When you open RStudio and create an R script, the first thing you need to do is to set the **working directory**, where you will read in and store your data and code. Use `setwd()` to set the working directory by typing the following into your R script and running it.
 ```
 > setwd("E:/R/history")
