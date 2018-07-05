@@ -96,6 +96,8 @@ Would you like to receive credit for completing this course on Coursera.org?
 
 Selection: 2
 ```
-If you want to save the history , type `savehistory("Jingtao_Wu_01.Rhistory")` in the console. 
 Now, you are asked to choose another lesson or you can type 0 to swirl.
+If you want to save the history , type `savehistory("Jingtao_Wu_01.Rhistory")` in the console. The operating record will be saved in the specific fold. Remember that the file name you put in the `savehistory()` must have the suffix `.Rhistory`
 
+## Step 4 Have fun!
+Study hard and get :100: !
