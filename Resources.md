@@ -50,6 +50,9 @@
 - **Git/GitHub Guide - a Minimal Tutorial**
   - [Personal Blog](http://kbroman.org/github_tutorial/)
 
+- **Git/GitHub Tutorial** || Software Carpentry Foundation
+  - [Software Carpentry](http://swcarpentry.github.io/git-novice/01-basics/index.html)
+
 - **GitHub Cheatsheet**
   - [Cheatsheet.pdf](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 
