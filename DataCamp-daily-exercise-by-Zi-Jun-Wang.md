@@ -182,6 +182,7 @@ KEY:c("r", "q", "p")
 KEY：Vectors, matrices, data frames, and lists
 ```
 2018/7/7
+
 **1.Complete the script to produce the output shown.**
 ```
 OUTPUT:
