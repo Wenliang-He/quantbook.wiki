@@ -181,3 +181,86 @@ KEY:c("r", "q", "p")
 
 KEY：Vectors, matrices, data frames, and lists
 ```
+2018/7/7
+**1.Complete the script to produce the output shown.**
+```
+OUTPUT:
+[1] -8 -4  2
+
+SCRIPT:
+z <- ______(-8, -4, 2)
+z
+
+KEY:c
+```
+**2.Select the script that produces the output shown.**
+```
+Following is a preview of the matrix x:
+     [,1] [,2] [,3] [,4]
+[1,]    1    5    9   13
+[2,]    2    6   10   14
+[3,]    3    7   11   15
+[4,]    4    8   12   16
+
+OUTPUT:
+[1] 9
+
+·x[4, 2]
+·x[1, 3]
+·x[, 1]
+
+KEY:x[1, 3]
+```
+**3.Select the script that produces the output shown.**
+```
+Following is a preview of the matrix mat:
+     [,1] [,2] [,3] [,4]
+[1,]   21   25   29   33
+[2,]   22   26   30   34
+[3,]   23   27   31   35
+[4,]   24   28   32   36
+
+OUTPUT:
+     [,1] [,2]
+[1,]   22   30
+[2,]   24   32
+
+·mat[1:3, c(2, 4)]
+·mat[c(1, 2), c(2, 4)]
+·mat[c(2, 4), c(1, 3)]
+
+KEY:mat[c(2, 4), c(1, 3)]
+```
+**4.Select the output produced by the script.**
+```
+CODE：
+fri <- c(9, 36, 2, 29, 44, 33)
+fri[6]
+
+·[1] 2
+·[1] 36
+·[1] 33
+
+KEY:[1] 33
+```
+**5.What is the output of the following code?Select the correct option.**
+```
+x <- c(15, 10, 12)
+order(x)
+
+·[1] 2 1 3
+·[1] 15 12 10
+·[1] 10 12 15
+·[1] 2 3 1
+
+KEY:[1] 2 3 1
+```
+**6.Which of the following is a categorical variable?Select the correct option.**
+```
+·Height
+·Area
+·Distance
+·Continent
+
+KEY:Continent
+```
