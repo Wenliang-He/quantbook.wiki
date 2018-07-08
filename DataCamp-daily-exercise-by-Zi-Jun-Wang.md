@@ -265,3 +265,98 @@ KEY:[1] 2 3 1
 
 KEY:Continent
 ```
+2018/7/8
+
+**1.Complete the script to produce the output shown.**
+```
+OUTPUT:
+  p q
+x 5 6
+y 7 8
+
+SCRIPT:
+matrix(
+    5:8, nrow = 2, byrow = TRUE,
+    dimnames = list(______, c("p", "q"))
+)
+
+KEY:c("x", "y")
+```
+**2.Complete the script to produce the output shown.**
+```
+OUTPUT:
+[1] happy   happy   unhappy
+Levels: unhappy < happy
+
+SCRIPT:
+mood <- c("happy", "happy", "unhappy")
+factor(______, levels = c("unhappy", "happy"), ordered = TRUE)
+
+KEY:mood
+```
+**3.Complete the script to produce the output shown.**
+```
+OUTPUT:
+   q  r
+x 13 14
+y 15 16
+
+SCRIPT:
+matrix(
+    13:16, nrow = 2, byrow = TRUE,
+    dimnames = ______(c("x", "y"), c("q", "r"))
+)
+
+KEY:list
+```
+**4.Complete the script to produce the output shown.**
+```
+OUTPUT:
+     [,1] [,2]
+[1,]    2    5
+[2,]    1    8
+[3,]    3    6
+
+SCRIPT:
+cbind(______, c(5, 8, 6))
+
+KEY:c(2,1,3)
+```
+**5.Complete the script to produce the output shown.**
+```
+OUTPUT:
+[1] 12
+
+SCRIPT:
+x <- c(6, 5, 1)
+# Add all the elements in x
+_____(x)
+
+KEY:sum
+```
+**6.Select the output produced by the script.**
+```
+CODE:
+x <- c(28, 13, 37)
+
+·[1] 3 1 2
+·[1] 13 28 37
+·[1] 2 1 3
+
+KEY:[1] 2 1 3
+```
+**7.Complete the script to produce the output shown.**
+```
+OUTPUT:
+[1] 1
+
+SCRIPT:
+x <- c(1, 1, 1)
+# Find the average of x
+mean____
+
+KEY:(x)
+```
+
+
+
