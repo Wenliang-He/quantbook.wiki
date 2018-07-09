@@ -357,6 +357,111 @@ mean____
 
 KEY:(x)
 ```
+2018/7/9
 
+**1.Complete the script to produce the output shown.**
+```
+OUTPUT:
+[1] 47 18
 
+SCRIPT:
+p <- c(47, 24, 18, 33, 31, 15)
+p[_____]
 
+KEY:c(1, 3)
+```
+**2.Select the output produced by the script.**
+```
+Following is a preview of the dataframe df:
+  x   y    z
+1 H May 2010
+2 N Oct 2015
+3 T Mar 2018
+4 W Aug 2017
+5 V Feb 2019
+
+CODE:
+df[1:3, "z"]
+
+·[1] 2010 2015 2018
+·[1] 2010
+·[1] 2015 2018 2019
+
+KEY:[1] 2010 2015 2018
+```
+**3.Complete the script to produce the output shown.**
+```
+Following is a preview of the dataframe df:
+   x y  z
+1 47 A 34
+2 13 B 50
+3  5 C 22
+4 46 D 42
+
+OUTPUT:
+   x y  z
+3  5 C 22
+1 47 A 34
+4 46 D 42
+2 13 B 50
+
+SCRIPT:
+idx <- order(df$z, decreasing = ______) 
+df[idx, ]
+
+KEY:FALSE
+```
+**4.Complete the script to produce the output shown.**
+```
+OUTPUT:
+     [,1] [,2]
+[1,]    3    5
+[2,]    4    8
+[3,]    2    6
+
+SCRIPT:
+(c(3, 4, 2), c(5, 8, 6))
+
+KEY:cbind
+```
+**5.Select the script that produces the output shown.**
+```
+Following is a preview of the matrix x:
+     [,1] [,2] [,3] [,4]
+[1,]    1    5    9   13
+[2,]    2    6   10   14
+[3,]    3    7   11   15
+[4,]    4    8   12   16
+
+OUTPUT:
+[1]  4  8 12 16
+
+·x[, 4]
+·x[4, ]
+·x[2, 4]
+
+KEY:x[4, ]
+```
+**6.Complete the script to produce the output shown.**
+```
+OUTPUT：
+     [,1] [,2]
+[1,]    1    6
+[2,]    2    7
+[3,]    4    8
+
+SCRIPT：
+cbind(c(1, 2, 4), （6,7,8）)
+cbind(c(1, 2, 4),_________ )
+
+KEY:c(6, 7, 8)
+```
+**6.Which of the following is the recommended method of assigning a value to a variable?Select the correct option.**
+```
+·z -> 3
+·z gets 3
+·z == 3
+·z <- 3
+
+KEY:z <- 3
+```
