@@ -456,7 +456,7 @@ cbind(c(1, 2, 4),_________ )
 
 KEY:c(6, 7, 8)
 ```
-**6.Which of the following is the recommended method of assigning a value to a variable?Select the correct option.**
+**7.Which of the following is the recommended method of assigning a value to a variable?Select the correct option.**
 ```
 ·z -> 3
 ·z gets 3
