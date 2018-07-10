@@ -456,7 +456,61 @@ cbind(c(1, 2, 4),_________ )
 
 KEY:c(6, 7, 8)
 ```
-**7.Which of the following is the recommended method of assigning a value to a variable?Select the correct option.**
+2018/7/10
+
+**1.Select the script that produces the output shown.**
+```
+Following is a preview of the matrix x:
+     [,1] [,2]
+[1,]    2    4
+[2,]    4    8
+[3,]    8    4
+
+OUTPUT：
+     [,1] [,2]
+[1,]    1    3
+[2,]    3    7
+[3,]    7    3
+
+·x - 1
+·x + 1
+·x + 4
+
+KEY:x - 1
+```
+
+**2.Complete the script to produce the output shown.**
+```
+OUTPUT：
+[1] 20 12
+
+SCRIPT：
+store <- list(prod = c("A", "B"), cost = c(20, 12))
+store_____
+
+KEY:$cost
+```
+**3.Complete the script to produce the output shown.**
+```
+Following is a preview of the dataframe products:
+  item cost profit sold_out
+1    A   50     15    FALSE
+2    B   46      5     TRUE
+3    B   28     10    FALSE
+4    A   38     12    FALSE
+5    B   20      5     TRUE
+
+OUTPUT:
+  item cost profit sold_out
+2    B   46      5     TRUE
+5    B   20      5     TRUE
+
+SCRIPT:
+subset(_____, sold_out)
+
+KEY:products
+```
+**4.Which of the following is the recommended method of assigning a value to a variable?Select the correct option.**
 ```
 ·z -> 3
 ·z gets 3
@@ -465,3 +519,4 @@ KEY:c(6, 7, 8)
 
 KEY:z <- 3
 ```
+
