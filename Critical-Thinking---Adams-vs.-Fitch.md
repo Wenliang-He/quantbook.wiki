@@ -60,12 +60,12 @@
 
 ## Jingtao_Wu
 - Argument:” ten years ago …; last year…..”
-The demand for accommodation last year is different from its ten years ago. So you can’t compare that and drive the conclusion.
+  +The demand for accommodation last year is different from its ten years ago. So you can’t compare that and drive the conclusion.
 - Argument:” Adams has 40 real estate agents; in contrast, Fitch has 25…”
-You should judge whether the number of its agents is in direct proportion to the real estate firm’s quality. If it is, the number of agents can be an evidence of a good firm
+  +You should judge whether the number of its agents is in direct proportion to the real estate firm’s quality. If it is, the number of agents can be an evidence of a good firm
 - Argument：”if you want to sell your home quickly and at a good price, you should ..."
-Two firms both sold the houses, although the Adams sells quickly. The statement don’t elaborate the price they sold. You can say “Adams sell your home quickly”, but there is no evidence shows it sell ”at a good price”
+  +Two firms both sold the houses, although the Adams sells quickly. The statement don’t elaborate the price they sold. You can say “Adams sell your home quickly”, but there is no evidence shows it sell ”at a good price”
 - Argument:” averaged$168, 000, compared to Fitch's$144,000”
-They may not compare their business in the same market. What if one is in countryside and the other is in the city.
+  +They may not compare their business in the same market. What if one is in countryside and the other is in the city.
 
 
