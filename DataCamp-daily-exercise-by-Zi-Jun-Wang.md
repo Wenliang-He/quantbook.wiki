@@ -519,4 +519,29 @@ KEY:products
 
 KEY:z <- 3
 ```
+2018/7/11
 
+**1.Select the script that produces the output shown.**
+```
+Following is a preview of the matrices mat_1 and mat_2:
+> mat_1
+     [,1] [,2]
+[1,]    4    4
+[2,]    2    2
+
+> mat_2
+     [,1] [,2]
+[1,]    2    2
+[2,]    1    1
+
+OUTPUT:
+     [,1] [,2]
+[1,]    2    2
+[2,]    2    2
+
+- mat_1 * mat_2
+- mat_1 / mat_2
+- mat_1 - mat_2
+
+KEY:mat_1 / mat_2
+```
