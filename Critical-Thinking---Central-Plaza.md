@@ -42,3 +42,9 @@
 - 滑板运动与游客数量没有关系。
 - M公园没有解释滑板与游客数量的关系，不足说明滑板影响着游客数量。
 - 重新焕发生机是要追求游客数量多还是滑板重回公园。
+
+## Jingtao_Wu
+- Maybe other reasons cause those problems like lack of managements.
+- We aim to restore Central Plaza to its former glory and we can offer some other entertainments.
+- We should judge whether the third party cause the problems.
+- Skateboarding is prohibiting,but the problems are still there. So their statement of lift its prohibition is reasonable.
