@@ -56,3 +56,15 @@
   - Adams去年的收入是Fitch的两倍，Adams有40名房地产经纪人，Fitch 25人且很多是兼职的。个人认为：Fitch绩效更高。
   - 平均房价不足以说明问题，选同一间公寓比较两家公司的房价、销售时间。
   - 十年前，Fitch四个多月卖出去，去年Adams一个月售出，人们在不同时段对房子的需求不同，且房子所处地段未知。
+
+## Jingtao_Wu
+- Argument:” ten years ago …; last year…..”
+The demand for accommodation last year is different from its ten years ago. So you can’t compare that and drive the conclusion.
+- Argument:” Adams has 40 real estate agents; in contrast, Fitch has 25…”
+You should judge whether the number of its agents is in direct proportion to the real estate firm’s quality. If it is, the number of agents can be an evidence of a good firm
+- Argument：”if you want to sell your home quickly and at a good price, you should ..."
+Two firms both sold the houses, although the Adams sells quickly. The statement don’t elaborate the price they sold. You can say “Adams sell your home quickly”, but there is no evidence shows it sell ”at a good price”
+- Argument:” averaged$168, 000, compared to Fitch's$144,000”
+They may not compare their business in the same market. What if one is in countryside and the other is in the city.
+
+
