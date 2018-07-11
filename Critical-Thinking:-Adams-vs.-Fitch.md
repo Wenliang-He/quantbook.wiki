@@ -79,6 +79,17 @@
   - Argument:” Homes listed with Adams sell faster as well”
     - You can’t depend on one case to draw the conclusion because it has too many chances.
   - The reasons it stated have no specific evidence that directly shows Adams is better.
+### weihua-kou
+  - 房产经纪人比另一家公司的多并不代表这家公司更优秀
+    + 成员数量多不一定能够产生公司优秀的结果，公司成员的质量问题等等方面同时影响结果
+
+  - 去年的收入以及平均的房价高于另一家公司不能够产生这家公司更为优秀的结果
+    + 收入和房价的结果不是由公司的业务能力单方面决定的，可能会受到所买楼盘的本身价值以及数量等方面的影响。
+    + 收入以及平均房价容易受到极值的影响，可能在某一家公司的销售情况里出现了极值的情况影响结果
+
+  - 房产销售所用的时间不能作为导致结果的理由
+    + 房产出售的时间背景不同，十年前的房产和去年的房产时间背景不同，无法做比较
+    + 房产本身不是同一套房产，客观条件不同所得出的结果无法进行比较
 
 ## 以前的答案（请不要删改下面的内容）
 
