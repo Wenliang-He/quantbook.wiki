@@ -1,11 +1,10 @@
 
-## GitHub Username
+
+## 更新的答案（GitHub用户名前请使用三级目录`###`）
+### GitHub Username
   - problem 1
   - problem 2
   - problem 3
-
-## 更新的答案
-
 
 
 ## 以前的答案（请不要删改下面的内容）
