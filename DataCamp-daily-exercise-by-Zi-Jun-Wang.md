@@ -643,28 +643,3 @@ P Q
 
 KEY:colSums(x)
 ```
-**7.Complete the script to produce the output shown.**
-```
-Following is a preview of the data frame df:
-OUTPUT：
-   x  y
-1 79 TX
-2 47 MA
-3 51 IL
-4 45 NH
-5 23 ND
-6 50 NY
-
-SCRIPT：
-_____(df)
-
-·first_n
-·first
-·head
-·top_n
-·top
-
-KEY:
-```
-
-
