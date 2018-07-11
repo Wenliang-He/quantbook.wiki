@@ -537,9 +537,133 @@ OUTPUT:
 [1,]    2    2
 [2,]    2    2
 
-  - mat_1 * mat_2
-  - mat_1 / mat_2
-  - mat_1 - mat_2
+·mat_1 * mat_2
+·mat_1 / mat_2
+·mat_1 - mat_2
 
 KEY:mat_1 / mat_2
 ```
+2018/7/11
+**1.Select the output produced by the script.**
+```
+CODE：
+mon <- c(9, 36, 2, 29, 44, 33)
+mon[1]
+
+·[1] 9
+·[1] 44
+·[1] 2
+
+KEY:[1] 9
+```
+**2.Complete the script to produce the output shown.**
+```
+OUTPUT：
+     [,1] [,2]
+[1,]   21   22
+[2,]   23   24
+[3,]    1    2
+[4,]    3    4
+
+SCRIPT：
+y <- 1:4
+z <- 21:24
+matrix(______, nrow = 4, byrow = TRUE)
+
+·c(z,y)
+·"z","y"
+·y,z
+·c(y,z)
+·z,y
+·c("y","z")
+
+KEY:c(z, y)
+```
+**3.Which of the following selects the first element of the vector y?Select the correct option.**
+```
+·y[0]
+·y["0"]
+·y[1, 1]
+·y[1]
+
+KEY:y[1]
+```
+**4.Complete the script to produce the output shown.**
+```
+OUTPUT：
+     [,1] [,2] [,3] [,4]
+[1,]    5    7   13   15
+[2,]    6    8   14   16
+
+SCRIPT：
+x <- 5:8
+y <- 13:16
+______(c(x, y), nrow = 2, byrow = FALSE)
+
+KEY:matrix
+```
+**5.Complete the script to produce the output shown.**
+```
+Following is a preview of the data frame df:
+OUTPUT:
+    x  y
+3  51 IL
+4  45 NH
+5  23 ND
+6  50 NY
+7  28 NM
+8 100 AZ
+
+SCRIPT:
+_______(df)
+
+·final
+·tail_n
+·last
+·last_n
+·tail
+
+KEY:tail
+```
+**6.Select the script that produces the output shown.**
+```
+Following is a preview of the matrix x:
+  P Q
+A 1 2
+B 3 4
+
+OUTPUT:
+P Q 
+4 6 
+
+·rowSums(x)
+·colSums(x)
+·rowMeans(x)
+
+KEY:colSums(x)
+```
+**7.Complete the script to produce the output shown.**
+```
+Following is a preview of the data frame df:
+OUTPUT：
+   x  y
+1 79 TX
+2 47 MA
+3 51 IL
+4 45 NH
+5 23 ND
+6 50 NY
+
+SCRIPT：
+_____(df)
+
+·first_n
+·first
+·head
+·top_n
+·top
+
+KEY:
+```
+
+
