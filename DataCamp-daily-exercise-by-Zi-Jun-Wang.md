@@ -519,9 +519,7 @@ KEY:products
 
 KEY:z <- 3
 ```
-2018/7/11
-
-**1.Select the script that produces the output shown.**
+**5.Select the script that produces the output shown.**
 ```
 Following is a preview of the matrices mat_1 and mat_2:
 > mat_1
@@ -539,9 +537,9 @@ OUTPUT:
 [1,]    2    2
 [2,]    2    2
 
-- mat_1 * mat_2
-- mat_1 / mat_2
-- mat_1 - mat_2
+  - mat_1 * mat_2
+  - mat_1 / mat_2
+  - mat_1 - mat_2
 
 KEY:mat_1 / mat_2
 ```
