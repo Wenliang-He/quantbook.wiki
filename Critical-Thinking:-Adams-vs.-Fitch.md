@@ -69,6 +69,17 @@
   - 两次卖房事件中，前后相差九年，房地产的销售环境发生了巨大的变化，近年火热的售房期间更容易卖房，所以售房的时机也会影响卖房。
   - 去年那套房产卖的快，Amdas公司负责销售有一定的原因，但这套房产也可能环境好、交通便利、装潢不错等自身原因带来了销售的契机。
 
+### Jingtao_wu
+  - Argument:” ten years ago …; last year…..”
+    - The demand for accommodation last year is different from its ten years ago. So you can’t compare that and drive the conclusion.
+  - Argument:” Adams has 40 real estate agents; in contrast, Fitch has 25…”
+    - You should judge whether the number of its agents is in direct proportion to the real estate firm’s quality. If it is, the number of agents can be an evidence of a good firm
+  - Argument：”if you want to sell your home quickly and at a good price, you should ..."
+    - Two firms both sold the houses, although the Adams sells quickly. The statement don’t elaborate the price they sold. You can say “Adams sell your home quickly”, but there is no evidence shows it sells ”at a good price”
+  - Argument:” Homes listed with Adams sell faster as well”
+    - You can’t depend on one case to draw the conclusion because it has too many chances.
+  - The reasons it stated have no specific evidence that directly shows Adams is better.
+
 ## 以前的答案（请不要删改下面的内容）
 
 ### Zhu-Qiuxia
