@@ -643,3 +643,114 @@ P Q
 
 KEY:colSums(x)
 ```
+2018/7/12
+
+**1.Select the script that produces the output shown.**
+```
+Following is a preview of the dataframe df:
+  x   y    z
+1 H May 2010
+2 N Oct 2015
+3 T Mar 2018
+4 W Aug 2017
+5 V Feb 2019
+
+OUTPUT:
+[1] Oct Aug
+Levels: Aug Feb Mar May Oct
+
+·df[c(1, 4), "y"]
+·df[c(2, 4), "y"]
+·df[c(2, 3, 5), "y"]
+
+KEY:df[c(2, 4), "y"]
+```
+**2.Complete the script to produce the output shown.**
+```
+OUTPUT：
+  p r
+x 1 2
+y 3 4
+
+SCRIPT：
+matrix(
+    1:4, nrow = 2, byrow = TRUE,
+    dimnames = ______(c("x", "y"), c("p", "r"))
+)
+
+KEY:list
+```
+**3.Select the script that produces the output shown.**
+```
+Following is a preview of the matrix mat:
+     [,1] [,2] [,3] [,4]
+[1,]   21   25   29   33
+[2,]   22   26   30   34
+[3,]   23   27   31   35
+[4,]   24   28   32   36
+
+OUTPUT:
+     [,1] [,2]
+[1,]   31   23
+[2,]   32   24
+
+·mat[3:4, c(3, 1)]
+·mat[c(2, 4), c(1, 2)]
+·mat[c(1, 2), c(3, 1)]
+
+KEY:mat[3:4, c(3, 1)]
+```
+**4.Complete the script to produce the output shown.**
+```
+OUTPUT：
+   p  q
+x  9 10
+z 11 12
+
+SCRIPT：
+matrix(
+    9:12, nrow = 2, byrow = TRUE,
+    dimnames = list(c("x", "z"), _____)
+)
+
+KEY:c("p", "q")
+```
+**5.Select the output produced by the script.**
+```
+CODE:
+x <- c(5, 1)
+class(x)
+
+·[1] "character"
+·[1] "logical"
+·[1] "numeric"
+
+KEY:[1] "numeric"
+```
+**6.Complete the script to produce the output shown.**
+```
+Following is a preview of the dataframe products:
+  item cost profit sold_out
+1    A   50     15    FALSE
+2    B   46      5     TRUE
+3    B   28     10    FALSE
+4    A   38     12    FALSE
+5    B   20      5     TRUE
+
+OUTPUT:
+  item cost profit sold_out
+1    A   50     15    FALSE
+4    A   38     12    FALSE
+
+SCRIPT:
+subset(products, ______)
+
+·profit>11
+·profit<=18
+·profit(12,15)
+·profit %in% 12,15
+·"profit<=11"
+·profit=>11
+
+KEY:profit>11
+```
