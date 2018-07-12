@@ -8,7 +8,7 @@
 
 ### Steps
 1. read the **References** first
-2. lay down some hard rules about do's and don'ts
+2. write down some hard rules about do's and don'ts
 3. code your function
 4. suggest potential ways for further improvement 
 
