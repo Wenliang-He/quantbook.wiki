@@ -22,7 +22,7 @@ If files need to be run in sequence, prefix them with numbers:
 + `DONOT`: If files need to be run in sequence, prefix them with numbers
 
 
-## Identifiers
+## Object names
 Variable and function names should be lowercase. Use an underscore (_) to separate words within a name. Generally, variable names should be nouns and function names should be verbs. Strive for names that are concise and meaningful (this is not easy!).
 
 **Good:** 
