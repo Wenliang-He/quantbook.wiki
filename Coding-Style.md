@@ -17,47 +17,37 @@ If files need to be run in sequence, prefix them with numbers:
 `2-explore.R`
 
 ### Summary
-+ Can use "-" or "_" to match.
-+ Be more specific.
-- If files need to be run in sequence, prefix them with numbers
++ `DO`: Can use "-" or "_" to match.
++ `DO`: Be more specific.
++ `DONOT`: If files need to be run in sequence, prefix them with numbers
+
 
 ## Identifiers
-Don't use underscores ( _ ) or hyphens ( - ) in identifiers. Identifiers should be named according to the following conventions. The preferred form for variable names is all lower case letters and words separated with dots (variable.name), but variableName is also accepted; function names have initial capital letters and no dots (FunctionName); constants are named like functions but with an initial k.
-
- - variable.name is preferred, variableName is accepted 
+Variable and function names should be lowercase. Use an underscore (_) to separate words within a name. Generally, variable names should be nouns and function names should be verbs. Strive for names that are concise and meaningful (this is not easy!).
 
 **Good:** 
-`avg.clicks` 
-
-**OK:** 
-`avgClicks`
+`day_one`
+`day_1` 
 
 **Bad:** 
-`avg_Clicks`
+`first_day_of_the_month`
+`DayOne`
+`dayone`
+`djm1`
 
- - FunctionName 
-
-**Good:** 
-`CalculateAvgClicks`
+Where possible, avoid using names of existing functions and variables. Doing so will cause confusion for the readers of your code.
 
 **Bad:** 
-`calculate_avg_clicks`, `calculateAvgClicks` 
-
-Make function names verbs. 
-
-**Exception:** 
-When creating a classed object, the function name (constructor) and class should match (e.g., lm).
-
- - kConstantName
+`T <- FALSE`
+`c <- 10`
+`mean <- function(x) sum(x)`
 
 ### Summary
- - Don't use underscores ( _ ) or hyphens ( - ) in identifiers.
- - Use lower case letters and words separated with dots (variable.name).
- - Function names have initial capital letters and no dots (FunctionName)
- - Constants are named like functions but with an initial k.
- - Generally, variable names should be nouns and function names should be verbs.(WH)
- - Strive for names that are concise and meaningful.(WH)
- - Avoid using names of existing functions and variables. (WH)
+ - `DO`: Variable and function names should be lowercase.
+ - `DO`: Use an underscore (_) to separate words within a name.
+ - `DO`: Generally, variable names should be nouns and function names should be verbs. 
+ - `DO`: Strive for names that are concise and meaningful (this is not easy!).
+ - `DONOT`: Avoid using names of existing functions and variables. 
 
 ## Line Length
 The **maximum** line length is 80 characters.
