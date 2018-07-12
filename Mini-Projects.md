@@ -16,3 +16,25 @@
 - You can make some assumptions and use them as default arguments in your R function. For example, it's OK to assume that the student is from the same university, school, and department as you do. 
 - You can also query the user for some additional information if you feel like doing so.
 - If you are stuck and find it difficult to come up with some good names, do some online searching with [Baidu](www.baidu.com) or [Bing](www.bing.com) for inspiration.
+
+### R Markdown 
+#### What rules are included in your R function
+Features for Good Names
+1. 
+2. 
+3. 
+
+Features for Bad Names
+1. 
+2. 
+3.
+
+#### Your R function and sample tests
+
+
+#### Recommendations for further improvement
+1.
+2.
+3.
+
+
