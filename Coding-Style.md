@@ -58,13 +58,28 @@ mean <- function(x) sum(x)
  - `DONOT`: Avoid using names of existing functions and variables. 
 
 ## Line Length
+Strive to limit your code to 80 characters per line. This fits comfortably on a printed page with a reasonably sized font. If you find yourself running out of room, this is a good indication that you should encapsulate some of the work in a separate function.
+
+### Summary
  - `DO`: The **maximum** line length is 80 characters.
+ - `Do`:  If running out of room,to encapsulate some of the work in a separate function.
+
 
 ## Indentation
+When indenting your code, use two spaces. Never use tabs or mix tabs and spaces.
+
+The only exception is if a function definition runs over multiple lines. In that case, indent the second line to where the definition starts:
+```
+long_function_name <- function(a = "a long argument", 
+                               b = "another argument",
+                               c = "another long argument") {
+        # As usual code is indented by two spaces.
+}
+```
+### Summary
  - `DO`: When indenting your code, use two spaces.
  - `DONOT`: Never use tabs or mix tabs and spaces. 
  - `Exception`: When a line break occurs inside parentheses, align the wrapped line with the first character inside the parenthesis.
-
 ## Spacing
 Place spaces around all infix operators (`=`,` +`, `-`, `<-`, etc.). The same rule applies when using = in function calls. Always put a space after a comma, and never before (just like in regular English).
 
@@ -140,12 +155,21 @@ x[1 ,]                 # Space goes after comma not before
  - `DONOT`: Do not place spaces around code in parentheses or square brackets (unless there’s a comma, in which case see above).
 
 ## Curly Braces
-An opening curly brace should never go on its own line and should always be followed by a new line. A closing curly brace should always go on its own line, unless it’s followed by else.
-
-Always indent the code inside curly braces.
-
-
-
+An opening curly brace should never go on its own line; a closing curly brace should always go on its own line. You may omit curly braces when a block consists of a single statement; however, you must consistently either use or not use curly braces for single statement blocks.
+```
+if (is.null(ylim)) {
+  ylim <- c(0, 0.06)
+}
+```
+xor (but not both)
+```
+if (is.null(ylim))
+  ylim <- c(0, 0.06)
+```
+Always begin the body of a block on a new line.
+BAD: 
+if (is.null(ylim)) ylim <- c(0, 0.06) 
+if (is.null(ylim)) {ylim <- c(0, 0.06)}
 
 
 
