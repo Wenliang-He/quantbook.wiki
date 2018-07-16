@@ -1,34 +1,10 @@
 
-original version:
-
-在本市的两家最大的房地产经纪公司--Adams Realty和Fitch Realty--之中，Adams显然更优秀一些。Adams有40名房地产经纪人，而Fitch只有25个，且很多是兼职工作。而且，Adams去年的收入是Fitch的两倍，其平均房价为$168000，而Fitch仅为$144000。在Adams销售的房屋卖得也更快：十年前，我把我的房产交给Fitch，它用了四个多月才卖出去；去年，我在Adams卖了另一处房产，仅用一个月就售出了。因此，要想让你的房产卖的更快价格更高，你应该选择Adams。
-
-revised version:
-
-在本市的两家最大的房地产经纪公司Adams Realty和Fitch Realty之中，Adams显然更有实力：第一，Adams有40名房地产经纪人，而Fitch只有22个经纪人；第二，Adams的经纪人全部为全职员工，而Fitch的半数经纪人是兼职工作；第三，Adams去年的销售额是Fitch的两倍。由于Adams公司更有实力，Adams公司的经纪人销售能力也更强，这表现在房产的平均售价与出售速度。Adams公司售出的房产的其平均房价为$168000，而Fitch仅为$154000。此外，Adams销售的房屋卖得也更快：三年前，我把我的房产交给Fitch，它用了四个多月才卖出去；今年，我在Adams卖了另一处房产，仅用一个月就售出了。因此，如果你有房想要出售，你就应该选择Adams。
-
-```
-A + B + C -> D -> E -> F + G -> H
-
-A - 40个经纪人 vs. 22个经纪人
-B - 全部全职 vs. 半数全职
-C - 2倍销售额
-D - Adams更有实力
-E - Adams经纪人销售能力强
-F - Adams卖得平均房价高
-G - Adams卖得快
-H - 选择Adams
-
-```
-
-
 
 ## 更新的答案（GitHub用户名前请使用三级目录`###`）
 ### GitHub Username
   - problem 1
   - problem 2
   - problem 3
-
 ### Siyuan-Cheng
   - 没有数据证明兼职工作较全职会使房屋售卖的更快更好。
     + 没有数据证明兼职工作较全职有很大差距，兼职或许存在更渠道进行售卖。
