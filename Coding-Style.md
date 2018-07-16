@@ -3,18 +3,22 @@
 File names should be meaningful and end in .R.
 
 **Good：**
-`fit-models.R`
-`utility-functions.R`
-
+```
+fit-models.R
+utility-functions.R
+```
 **Bad：**
-`foo.r`
-`stuff.r`
+```
+foo.r
+stuff.r
+```
 
 If files need to be run in sequence, prefix them with numbers:
-
-`0-download.R`
-`1-parse.R`
-`2-explore.R`
+```
+0-download.R
+1-parse.R
+2-explore.R
+```
 
 ### Summary
 + `DO`: Can use "-" or "_" to match.
@@ -26,21 +30,25 @@ If files need to be run in sequence, prefix them with numbers:
 Variable and function names should be lowercase. Use an underscore (_) to separate words within a name. Generally, variable names should be nouns and function names should be verbs. Strive for names that are concise and meaningful (this is not easy!).
 
 **Good:** 
-`day_one`
-`day_1` 
-
+```
+day_one
+day_1
+```
 **Bad:** 
-`first_day_of_the_month`
-`DayOne`
-`dayone`
-`djm1`
-
+```
+first_day_of_the_month
+DayOne
+dayone
+djm1
+```
 Where possible, avoid using names of existing functions and variables. Doing so will cause confusion for the readers of your code.
 
 **Bad:** 
-`T <- FALSE`
-`c <- 10`
-`mean <- function(x) sum(x)`
+```
+T <- FALSE
+c <- 10
+mean <- function(x) sum(x)
+```
 
 ### Summary
  - `DO`: Variable and function names should be lowercase.
@@ -50,7 +58,99 @@ Where possible, avoid using names of existing functions and variables. Doing so 
  - `DONOT`: Avoid using names of existing functions and variables. 
 
 ## Line Length
-The **maximum** line length is 80 characters.
+ - `DO`: The **maximum** line length is 80 characters.
+
+## Indentation
+ - `DO`: When indenting your code, use two spaces.
+ - `DONOT`: Never use tabs or mix tabs and spaces. 
+ - `Exception`: When a line break occurs inside parentheses, align the wrapped line with the first character inside the parenthesis.
+
+## Spacing
+Place spaces around all infix operators (`=`,` +`, `-`, `<-`, etc.). The same rule applies when using = in function calls. Always put a space after a comma, and never before (just like in regular English).
+
+**Good:** 
+```
+tab.prior <- table(df[df$days.from.opt < 0, "campaign.id"])
+total <- sum(x[, 1])
+total <- sum(x[1, ])
+```
+**Bad:** 
+```
+tab.prior <- table(df[df$days.from.opt<0, "campaign.id"])   # Needs spaces around '<'
+tab.prior <- table(df[df$days.from.opt < 0,"campaign.id"])  # Needs a space after the comma
+tab.prior<- table(df[df$days.from.opt < 0, "campaign.id"])  # Needs a space before <-
+tab.prior<-table(df[df$days.from.opt < 0, "campaign.id"])   # Needs spaces around <-
+total <- sum(x[,1])                                         # Needs a space after the comma
+total <- sum(x[ ,1])                                        # Needs a space after the comma, not before
+```
+There’s a small exception to this rule: `:`, `::` and `::: don’t need spaces around them.
+
+**Good:** 
+```
+x <- 1:10
+base::get
+```
+**Bad:** 
+```
+x <- 1 : 10
+base :: get
+```
+
+Place a space before left parentheses, except in a function call.
+
+**Good:** 
+```
+if (debug) do(x) 
+plot(x, y)
+```
+
+**Bad:** 
+```
+if(debug)do(x)
+plot (x, y)
+```
+
+Extra spacing (i.e., more than one space in a row) is ok if it improves alignment of equal signs or assignments (`<-`).
+```
+list(
+  total = a + b + c, 
+  mean  = (a + b + c) / n
+)
+```
+Do not place spaces around code in parentheses or square brackets (unless there’s a comma, in which case see above).
+
+**Good:**
+```
+if (debug) do(x)
+diamonds[5, ]
+```
+**Bad:**
+```
+if ( debug ) do(x)     # No spaces around debug
+x[1,]                  # Needs a space after the comma
+x[1 ,]                 # Space goes after comma not before
+``` 
+### Summary
+ - `DO`: Place spaces around all infix operators (`=`, `+`, `-`, `<-`, etc.).
+ - `DO`: The same rule applies when using `= `in function calls. 
+ - `DO`: Always put a space after a comma, and never before (just like in regular English).
+ - `DONOT`: `:`, `::` and `:::` don’t need spaces around them.
+ - `DO`: Place a space before left parentheses, except in a function call.
+ - `DO`: Extra spacing (i.e., more than one space in a row) is ok if it improves alignment of equal signs or assignments (`<-`).
+ - `DONOT`: Do not place spaces around code in parentheses or square brackets (unless there’s a comma, in which case see above).
+
+## Curly Braces
+An opening curly brace should never go on its own line and should always be followed by a new line. A closing curly brace should always go on its own line, unless it’s followed by else.
+
+Always indent the code inside curly braces.
+
+
+
+
+
+
+
+
 
 
 
