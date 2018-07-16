@@ -1,4 +1,4 @@
-
+## Notation and naming
 ## File Name
 File names should be meaningful and end in .R.
 
@@ -80,6 +80,7 @@ long_function_name <- function(a = "a long argument",
  - `DO`: When indenting your code, use two spaces.
  - `DONOT`: Never use tabs or mix tabs and spaces. 
  - `Exception`: When a line break occurs inside parentheses, align the wrapped line with the first character inside the parenthesis.
+## Syntax
 ## Spacing
 Place spaces around all infix operators (`=`,` +`, `-`, `<-`, etc.). The same rule applies when using = in function calls. Always put a space after a comma, and never before (just like in regular English).
 
@@ -155,28 +156,158 @@ x[1 ,]                 # Space goes after comma not before
  - `DONOT`: Do not place spaces around code in parentheses or square brackets (unless there’s a comma, in which case see above).
 
 ## Curly Braces
-An opening curly brace should never go on its own line; a closing curly brace should always go on its own line. You may omit curly braces when a block consists of a single statement; however, you must consistently either use or not use curly braces for single statement blocks.
+An opening curly brace should never go on its own line and should always be followed by a new line. A closing curly brace should always go on its own line, unless it’s followed by `else`.
+
+Always indent the code inside curly braces.
+
+**Good:**
 ```
-if (is.null(ylim)) {
-  ylim <- c(0, 0.06)
+if (y < 0 && debug) {
+  message("Y is negative")
+}
+
+if (y == 0) {
+  log(x)
+} else {
+  y ^ x
 }
 ```
-xor (but not both)
+**Bad:**
 ```
-if (is.null(ylim))
-  ylim <- c(0, 0.06)
+if (y < 0 && debug)
+message("Y is negative")
+
+if (y == 0) {
+  log(x)
+} 
+else {
+  y ^ x
+}
 ```
-Always begin the body of a block on a new line.
-BAD: 
-if (is.null(ylim)) ylim <- c(0, 0.06) 
-if (is.null(ylim)) {ylim <- c(0, 0.06)}
 
+It’s ok to leave very short statements on the same line:
+```
+if (y < 0 && debug) message("Y is negative")
+```
+### Summary
+ - `DONOT`: An opening curly brace should never go on its own line and should always be followed by a new line.
+ - `DO`: A closing curly brace should always go on its own line, unless it’s followed by else.
+ - `DO`: Always indent the code inside curly braces.
+ - `DO`: It’s ok to leave very short statements on the same line.
 
+## Assignment
+Use `<-`, not `=`, for assignment.
 
+**Good:**
+```
+x <- 5
+```
+**Bad:**
+```
+x = 5
+```
+### Summary
+ - `DO`: Use `<-`.
+ - `DONOT`: Not use `=`.
 
+## Semicolons
+ - `DONOT`: Do not terminate your lines with semicolons or use semicolons to put more than one command on the same line. (Semicolons are not necessary)
 
+## Organization
+## General Layout and Ordering
+ - `DO`: Use the same general ordering:
+   - 1.Copyright statement comment
+   - 2.Author comment
+   - 3.File description comment, including purpose of program, inputs, and outputs
+   - 4.`source()` and `library()` statements
+   - 5.Function definitions
+   - 6.Executed statements, if applicable (e.g., print, plot)
+ - `DO`: Unit tests should go in a separate file named `originalfilename_test.R`.
 
+## Commenting Guidelines
+Comment your code. Each line of a comment should begin with the comment symbol and a single space: #. Comments should explain the why, not the what.
+```
+# Create histogram of frequency of campaigns by pct budget spent.
+hist(df$pct.spent,
+     breaks = "scott",  # method for choosing number of buckets
+     main   = "Histogram: fraction budget spent by campaignid",
+     xlab   = "Fraction of budget spent",
+     ylab   = "Frequency (count of campaignids)")
+```
+Use commented lines of - and = to break up your file into easily readable chunks.
+```
+# Load data ---------------------------
 
+# Plot data ---------------------------
+```
+### Summary
+ - `DO`: Each line of a comment should begin with the comment symbol and a single space: `#`.
+ - `DO`: Comments should explain the why, not the what.
+ - `DO`: Use commented lines of `-` and `=` to break up your file into easily readable chunks.
+
+## Function Definitions and Calls
+Function definitions should first list arguments without default values, followed by those with default values.
+
+In both function definitions and function calls, multiple arguments per line are allowed; line breaks are only allowed between assignments. 
+
+**Good:**
+```
+PredictCTR <- function(query, property, num.days,
+                       show.plot = TRUE)
+```
+**Bad:**
+```
+PredictCTR <- function(query, property, num.days, show.plot =
+                       TRUE)
+```
+Ideally, unit tests should serve as sample function calls (for shared library routines).
+
+### Summary
+ - `DO`: Function definitions should first list arguments without default values, followed by those with default values.
+ - `DO`: In both function definitions and function calls, multiple arguments per line are allowed.
+ - `DONOT`: Do not allowed line breaks except between assignments. 
+ - `DO`: Unit tests should serve as sample function calls (for shared library routines).
+
+## Function Documentation
+ - `DO`: Functions should contain a comments section immediately below the function definition line.
+ - `DO`: Comments should consist of a one-sentence description of the function.
+ - `DO`: A list of the function's arguments, denoted by `Args:`, with a description of each (including the data type).
+ - `DO`: A description of the return value, denoted by `Returns:`. 
+ - `DO`: The comments should be descriptive enough that a caller can use the function without reading any of the function's code.
+
+## Example Function
+```
+CalculateSampleCovariance <- function(x, y, verbose = TRUE) {
+  # Computes the sample covariance between two vectors.
+  #
+  # Args:
+  #   x: One of two vectors whose sample covariance is to be calculated.
+  #   y: The other vector. x and y must have the same length, greater than one,
+  #      with no missing values.
+  #   verbose: If TRUE, prints sample covariance; if not, not. Default is TRUE.
+  #
+  # Returns:
+  #   The sample covariance between x and y.
+  n <- length(x)
+  # Error handling
+  if (n <= 1 || n != length(y)) {
+    stop("Arguments x and y have different lengths: ",
+         length(x), " and ", length(y), ".")
+  }
+  if (TRUE %in% is.na(x) || TRUE %in% is.na(y)) {
+    stop(" Arguments x and y must not have missing values.")
+  }
+  covariance <- var(x, y)
+  if (verbose)
+    cat("Covariance = ", round(covariance, 4), ".\n", sep = "")
+  return(covariance)
+}
+```
+## TODO Style
+Use a consistent style for TODOs throughout your code. 
+```
+TODO(username): Explicit description of action to be taken
+```
 
 ## References
   - [Tutorial - Google](https://google.github.io/styleguide/Rguide.xml)
