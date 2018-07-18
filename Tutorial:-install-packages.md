@@ -23,6 +23,21 @@ Occasionally, you might encounter an error message telling you that the package 
 ```
 install.packages("path_to_file/swirl_2.4.3.tar.gz", repos = NULL, type="source")
 ```
+4. If the following information appears in the system
+
+    ERROR: dependency 'lpSolve' is not available for package 'irr'
+* removing 'D:/Rstudio/R-3.4.3/library/irr'
+In R CMD INSTALL
+Warning in install.packages :
+  running command '"D:/Rstudio/R-3.4.3/bin/x64/R" CMD INSTALL -l "D:\Rstudio\R-3.4.3\library" "irr_0.84.tar.gz"' had status 1
+Warning in install.packages :
+  installation of package ‘irr_0.84.tar.gz’ had non-zero exit status
+
+In R console, type the following
+```
+install.packages("lpSolve")
+```
+
 
 
 ## Commonly Encountered Problems
