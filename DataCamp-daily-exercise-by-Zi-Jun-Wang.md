@@ -754,3 +754,104 @@ subset(products, ______)
 
 KEY:profit>11
 ```
+2018/7/18
+
+**1.Complete the script to produce the output shown.**
+```
+Following is a preview of the matrix `x:
+     [,1] [,2] [,3]
+[1,]    1    3    5
+[2,]    2    4    6
+
+OUTPUT:
+     [,1] [,2] [,3]
+[1,]    1    3    5
+[2,]    2    4    6
+[3,]   10   12   14
+
+SCRIPT:
+_______(x, c(10, 12, 14))
+
+KEY: rbind
+```
+**2.The length of all the columns in a data frame is equal.Select the correct option.**
+```
+·False
+·True
+·Not necessarily true for all data frames.
+
+KEY:True
+```
+**3.Complete the script to produce the output shown.**
+```
+OUTPUT：
+[1] 12
+
+SCRIPT：
+x <- c(1, 5, 6)
+# Add all the elements in x
+________(x)
+
+KEY:sum
+```
+**4.Select the output produced by the script.**
+```
+CODE:
+x <- c(26, 18, 35)
+x[order(x, decreasing = TRUE)]
+
+·[1] 3 1 2
+·[1] 35 26 18
+·[1] 2 1 3
+
+KEY:[1] 35 26 18
+```
+**5.Complete the script to produce the output shown.**
+```
+OUTPUT：
+[1] 6
+
+SCRIPT：
+x <- c(1, 3, 2)
+# Add all the elements in x
+sum_______
+
+KEY:(x)
+```
+**5.Select the script that produces the output shown.**
+```
+OUTPUT:
+[1] 15 27 39
+
+·x <- c(27, 15, 39)
+order(x, decreasing = TRUE)
+·x <- c(27, 15, 39)
+x[order(x)]
+·x <- c(27, 15, 39)
+x[order(x, decreasing = TRUE)]
+
+KEY:
+x <- c(27, 15, 39)
+x[order(x)]
+```
+**6.Select the output produced by the script.**
+```
+Following is a preview of the matrix x:
+  P Q
+A 1 2
+B 3 4
+
+CODE:
+rowMeans(x)
+
+·  A   B 
+1.5 3.5 
+·A B 
+3 7 
+·P Q 
+4 6 
+
+KEY:
+ A   B 
+1.5 3.5 
+```
