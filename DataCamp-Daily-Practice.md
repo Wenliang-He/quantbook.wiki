@@ -1,5 +1,3 @@
-==highlight==
-
 
 |Dlevel|meaning|
 |---|---|
@@ -148,11 +146,3 @@ as.integer("two")
 
 - which of 
 
-
-## Mengying-Zhan
-
-## Siyuan-Cheng
-
-## Zihao-Pan
-
-## Zi-Jun-Wang
