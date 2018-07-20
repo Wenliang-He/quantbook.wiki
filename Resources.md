@@ -20,9 +20,9 @@
   - [Khan Academy](https://www.khanacademy.org/math/statistics-probability)
 
 ## 2. R Programming
-- **Basic Statistics Tutorial** || DataCamp 
-  - [Tutorial: Introduction to R](https://campus.datacamp.com/courses/basic-statistics)
-  - [Practice: Introduction to R](https://challenges.datacamp.com/practice/106)
+
+- **Introduction to R for Data Science** || Microsoft || EdX
+  - [EdX Microsoft](https://courses.edx.org/courses/course-v1:Microsoft+DAT204x+2T2018/course/)
 
 - **R Programming** || 2/10 in Data Science || Johns Hopkins || Coursera
   - [Coursera](https://www.coursera.org/learn/r-programming/home/info)
@@ -31,8 +31,9 @@
   - [GitHub::swirl](https://github.com/swirldev/swirl)
   - [GitHub::swirlify](https://github.com/swirldev/swirlify)
 
-- **Introduction to R for Data Science** || Microsoft || EdX
-  - [EdX Microsoft](https://courses.edx.org/courses/course-v1:Microsoft+DAT204x+2T2018/course/)
+- **Basic Statistics Tutorial** || DataCamp 
+  - [Tutorial: Introduction to R](https://campus.datacamp.com/courses/basic-statistics)
+  - [Practice: Introduction to R](https://challenges.datacamp.com/practice/106)
 
 - **R Programming Environment** || 1/5 in Mastering Software Development in R || Johns Hopkins || Coursera
   - [Coursera](https://www.coursera.org/learn/r-programming-environment/home/info)
