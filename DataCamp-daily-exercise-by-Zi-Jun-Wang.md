@@ -855,3 +855,181 @@ KEY:
  A   B 
 1.5 3.5 
 ```
+2018/7/19
+
+**1.Complete the script to produce the output shown**
+```
+OUTPUT:
+[1] unhappy unhappy happy  
+Levels: unhappy < happy
+
+SCRIPT:
+mood <- c("unhappy", "unhappy", "happy")
+factor(_____, levels = c("unhappy", "happy"), ordered = TRUE)
+
+KEY:mood
+```
+**2.What is the data type of the variable y_1?Select the correct option.**
+```
+> str(df2)
+'data.frame':    5 obs. of  5 variables:
+ $ y_1: int  4 34 7 40 11
+ $ y_2: num  30 34 8 15 24
+ $ y_3: chr  "G" "I" "U" "Z" ...
+ $ y_4: Factor w/ 5 levels "August","December",..: 4 1 2 3 5
+ $ y_5: logi  TRUE FALSE TRUE TRUE TRUE
+
+·character
+·factor
+·logical
+·integer
+
+KEY:integer
+```
+**3.Complete the script to produce the output shown.**
+```
+OUTPUT：
+[1] bad  bad  good good
+Levels: bad < good
+
+SCRIPT：
+review <- c("bad", "bad", "good", "good")
+factor(review, levels = _____, ordered = TRUE)
+
+KEY:"bad", "good"
+```
+**4.What is the data type of the variable s_2?Select the correct option.**
+```
+> str(df1)
+'data.frame':    5 obs. of  5 variables:
+ $ s_1: int  18 5 47 32 6
+ $ s_2: num  44 28 23 15 48
+ $ s_3: chr  "N" "B" "Z" "S" ...
+ $ s_4: Factor w/ 5 levels "April","August",..: 1 4 3 2 5
+ $ s_5: logi  FALSE TRUE TRUE TRUE FALSE
+
+·logical
+·factor
+·integer
+·numeric
+
+KEY:numeric
+```
+**5.Complete the script to produce the output shown.**
+```
+OUTPUT：
+     [,1] [,2]
+[1,]    5    6
+[2,]    7    8
+[3,]   21   22
+[4,]   23   24
+
+SCRIPT：
+x <- 5:8
+y <- 21:24
+matrix(______, nrow = 4, byrow = TRUE)
+
+KEY:(x, y)
+```
+2018/7/20
+
+**1.Complete the script to produce the output shown.**
+```
+OUTPUT:
+$y1
+[1] 5 6
+$y2
+[1] "A" "B"
+$y3
+[1] 10 11 12
+
+SCRIPT:
+lst <- list(5:6, c("A", "B"), 10:12)
+names(lst) <- _____
+lst
+
+KEY:c("y1", "y2", "y3")
+```
+**2.Complete the script to produce the output shown.**
+```
+OUTPUT:
+     [,1] [,2]
+[1,]   17   18
+[2,]   19   20
+[3,]    1    2
+[4,]    3    4
+
+SCRIPT:
+x <- 1:4
+y <- 17:20
+_____(c(y, x), nrow = 4, byrow = TRUE)
+
+KEY:matrix
+```
+**3.Complete the script to produce the output shown.**
+```
+OUTPUT:
+$p
+[1] 5 6
+$q
+[1] "A" "B"
+$r
+[1] 10 11 12
+
+SCRIPT:
+lst <- list(5:6, c("A", "B"), 10:12)
+names(______) <- c("p", "q", "r")
+lst
+
+KEY:lst
+```
+**4.Complete the script to produce the output shown.**
+```
+OUTPUT:
+     [,1] [,2]
+[1,]    3    5
+[2,]    4    7
+[3,]    2    8
+
+SCRIPT:
+______(c(3, 4, 2), c(5, 7, 8))
+
+KEY:cbind
+```
+**5.Complete the script to produce the output shown.**
+```
+Following is a preview of the dataframe products:
+  item cost profit sold_out
+1    A   50     15    FALSE
+2    B   46      5     TRUE
+3    B   28     10    FALSE
+4    A   38     12    FALSE
+5    B   20      5     TRUE
+
+OUTPUT:
+  item cost profit sold_out
+2    B   46      5     TRUE
+3    B   28     10    FALSE
+5    B   20      5     TRUE
+
+SCRIPT:
+subset(products,_____ )
+
+KEY:item != "A"
+```
+**6.Select the correct option.**
+```
+What is the output of the following code?
+
+vals <- c("medium", "low", "high", "low")
+vals_fct <- factor(vals, levels = c("low", "medium", "high"), ordered = TRUE)
+vals_fct[3] < vals_fct[4]
+
+·TRUE
+·FALSE
+·NA (with a warning)
+·An error
+
+KEY:FALSE
+```
+
