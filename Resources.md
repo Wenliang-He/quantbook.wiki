@@ -1,10 +1,7 @@
 
 ```mermaid
-graph TD
-    A-->B
-    A-->C
-    B-->D
-    C-->D
+graph LT
+A(A) --> B(B)
 ```
 
 
