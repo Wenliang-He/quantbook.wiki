@@ -1,6 +1,3 @@
-
-```mermaid
-
 <style>
     .cssClass > rect{
         fill:#FF0000;
@@ -8,6 +5,8 @@
         stroke-width:4px;
     }
 </style>
+
+```mermaid
 
 graph LR
 A[Square Rect] --> B(Circle)
