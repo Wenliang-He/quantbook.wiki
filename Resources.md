@@ -11,13 +11,6 @@ linkStyle default fill:none,stroke:black,stroke-width:1px
 
 
 
-![Picture](../../../../../wiki_images/rmarkdown_head.png)
-
-Test 
-
-![Picture](https://github.com/Wenliang-He/quantbook/blob/master/wiki_images/rmarkdown_head.png)
-
-
 ## 1. Statistics 
 - **Basic Statistics** << 3/5 in Methods and Statistics in Social Sciences << University of Amsterdam << Coursera `TODO: change << to ||`
   - [Coursera](https://www.coursera.org/learn/basic-statistics/home/info): `TODO: add a concise description`
