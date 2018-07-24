@@ -5,8 +5,8 @@ A --> C(Round Rect)
 B --> D(Rhombus)
 C --> D
 
-classDef default fill:lightgray,stroke:black,stroke-width:1px,color:red
-linkStyle default stroke:black,stroke-width:1px,fill:none
+classDef default fill:lightgray,stroke:black,stroke-width:1px
+linkStyle default fill:none,stroke:black,stroke-width:1px
 ```
 
 
