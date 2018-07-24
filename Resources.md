@@ -6,8 +6,7 @@ B --> D(Rhombus)
 C --> D
 
 classDef default fill:#f9f,stroke:#333,stroke-width:4px;
-linkStyle default stroke:#060606,stroke-width:1px
-
+linkStyle default stroke:black,stroke-width:2px,fill:none
 ```
 
 
