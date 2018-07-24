@@ -2,11 +2,11 @@
 graph LR
 A[Square Rect] --> B(Circle)
 A --> C(Round Rect)
-B --> D{Rhombus}
+B --> D(Rhombus)
 C --> D
 
 classDef default fill:#f9f,stroke:#333,stroke-width:4px;
-linkStyle 3 stroke:#ff3
+linkStyle 3 stroke:#gg3
 
 ```
 
