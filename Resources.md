@@ -1,21 +1,11 @@
-<style>
-    .cssClass > rect{
-        fill:#FF0000;
-        stroke:#FFFF00;
-        stroke-width:4px;
-    }
-</style>
-
 ```mermaid
-
 graph LR
 A[Square Rect] --> B(Circle)
 A --> C(Round Rect)
 B --> D{Rhombus}
 C --> D
 
-class B cssClass
-
+classDef default fill:#f9f,stroke:#333,stroke-width:4px;
 linkStyle 3 stroke:#ff3
 style A fill:#ccf
 
