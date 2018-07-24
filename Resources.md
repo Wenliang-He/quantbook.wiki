@@ -7,7 +7,6 @@ C --> D
 
 classDef default fill:#f9f,stroke:#333,stroke-width:4px;
 linkStyle 3 stroke:#ff3
-style A fill:#ccf
 
 ```
 
