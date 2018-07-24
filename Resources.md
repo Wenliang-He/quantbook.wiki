@@ -4,6 +4,9 @@ A[Square Rect] --> B(Circle)
 A --> C(Round Rect)
 B --> D(Rhombus)
 C --> D
+
+classDef default fill:lightgray,stroke:red,stroke-width:1px;
+linkStyle default stroke:black,stroke-width:2px,fill:none
 ```
 
 
