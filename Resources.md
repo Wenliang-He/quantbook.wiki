@@ -5,7 +5,7 @@ A --> C(Round Rect)
 B --> D(Rhombus)
 C --> D
 
-classDef default fill:lightgray,stroke:black,stroke-width:1px,color:#ebd4cb
+classDef default fill:lightgray,stroke:black,stroke-width:1px,color:#000000
 linkStyle default stroke:black,stroke-width:1px,fill:none
 ```
 
