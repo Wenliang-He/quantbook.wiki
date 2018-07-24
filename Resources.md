@@ -5,6 +5,9 @@ A[Square Rect] --> B(Circle)
 A --> C(Round Rect)
 B --> D{Rhombus}
 C --> D
+
+style A fill:#ccf
+
 ```
 
 
