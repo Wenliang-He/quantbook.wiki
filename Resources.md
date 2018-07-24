@@ -6,7 +6,7 @@ A --> C(Round Rect)
 B --> D{Rhombus}
 C --> D
 
-linkStyle 3 stroke:#ff3,stroke-width:4px
+linkStyle 3 stroke:#ff3
 style A fill:#ccf
 
 ```
