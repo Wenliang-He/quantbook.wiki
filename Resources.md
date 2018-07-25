@@ -1,3 +1,13 @@
+```mermaid
+graph LR
+A[Square Rect] --> B(Circle)
+A --> C(Round Rect)
+B --> D(Rhombus)
+C --> D
+
+classDef default fill:lightgray,stroke:black,stroke-width:1px
+linkStyle default fill:none,stroke:black,stroke-width:1px
+```
 
 ## 1. Statistics 
 - **Basic Statistics** << 3/5 in Methods and Statistics in Social Sciences << University of Amsterdam << Coursera `TODO: change << to ||`
