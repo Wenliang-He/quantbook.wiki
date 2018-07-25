@@ -60,6 +60,13 @@
 - **GitHub Cheatsheet**
   - [Cheatsheet.pdf](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
 
+- **Git Credential Manager for Windows Users**
+  - If you encountered any of the following errors, go to [this link](https://github.com/Microsoft/Git-Credential-Manager-for-Windows/releases/tag/v1.14.0). Download and install **GCMW-1.14.0.ext**. 
+```
+fatal: HttpRequestException encountered
+fatal: TaskCanceledException encountered
+```
+
 ## 4. Markdown & R Markdown
 
 - **Markdown Editor**
