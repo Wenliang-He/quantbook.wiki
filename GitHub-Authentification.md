@@ -111,7 +111,8 @@ nano .git/config
 ```
 
 ## References
-[Stack Overflow - post1](https://stackoverflow.com/questions/5343068/is-there-a-way-to-skip-password-typing-when-using-https-on-github)
-[Stack Overflow - post2](https://stackoverflow.com/questions/11693074/git-credential-cache-is-not-a-git-command)
-[Bitbucket Support](https://confluence.atlassian.com/bitbucketserver/permanently-authenticating-with-git-repositories-776639846.html)
+
+- [Stack Overflow - post1](https://stackoverflow.com/questions/5343068/is-there-a-way-to-skip-password-typing-when-using-https-on-github)
+- [Stack Overflow - post2](https://stackoverflow.com/questions/11693074/git-credential-cache-is-not-a-git-command)
+- [Bitbucket Support](https://confluence.atlassian.com/bitbucketserver/permanently-authenticating-with-git-repositories-776639846.html)
 
