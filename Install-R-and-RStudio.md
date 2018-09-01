@@ -1,3 +1,4 @@
+already included in the quantbook, except for 遭遇问题 (2)
 
 ## Install R
 ### 前期准备
