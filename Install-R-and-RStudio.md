@@ -24,9 +24,9 @@
 5. 点击**"确定安装"**加载组件,进度条加载成功后完成安装
 
 ### 遭遇问题
-1. 如果在运行RStudio时遇到截图所示的错误时需要进行如下修改![ERROR 5](https://github.com/Wenliang-He/quantbook/blob/master/wiki_images/install_RStudio_error5.png)
+1. 如果在运行RStudio时遇到截图所示的错误时需要进行如下修改![ERROR 5](wiki_images/install_RStudio_error5.png)
   + 表示软件操作权限不够,右击rstudio.exe->属性->兼容性->以管理员身份运行
 2. 第一次利用RStudio创建RMarkdown时需要新加载一些程序包,遇到下图界面选择"YES"
-![ERROR 5](https://github.com/Wenliang-He/quantbook/blob/master/wiki_images/install_RStudio_choose.png)
+![ERROR 5](wiki_images/install_RStudio_choose.png)
 
 
