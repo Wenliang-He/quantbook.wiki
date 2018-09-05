@@ -1,34 +1,41 @@
-SSCI - Coding Style
+### SSCI - Coding Style
 
-go through tidyverse Style Guide
-go through students' R code
-pick about 5 common types of mistakes
-choose a good package to use
-has separate functions to identify mistakes and format R code
-usability
+ - go through tidyverse Style Guide
+ - go through students' R code
+ - pick about 5 common types of mistakes
+ - choose a good package to use
+    - has separate functions to identify mistakes and format R code
+    - usability
 
-Non-invasive Source Code Formatting
-https://github.com/rstats-gsoc/gsoc2017/wiki/Noninvasive-source-code-formatting
-https://ai.google/research/pubs/pub44667
+#### Non-invasive Source Code Formatting
 
-Style Guides
-Google R Style Guide
-https://google.github.io/styleguide/Rguide.xml
-Advanced R Style Guide
-http://adv-r.had.co.nz/Style.html
-tidyverse Style Guide
-http://style.tidyverse.org/
+[https://github.com/rstats-gsoc/gsoc2017/wiki/Noninvasive-source-code-formatting](https://github.com/rstats-gsoc/gsoc2017/wiki/Noninvasive-source-code-formatting)
 
-Packages
-rfmt << Google R Style Guide
-https://github.com/google/rfmt
-lintr << Advanced R Style Guide
-https://github.com/jimhester/lintr
-styler << tidyverse Style Guide
-http://styler.r-lib.org/
-formatR
-https://yihui.name/formatr/
-https://github.com/yihui/formatR
+[https://ai.google/research/pubs/pub44667](https://ai.google/research/pubs/pub44667)
+
+
+#### Style Guides
+
+[Google R Style Guide](https://google.github.io/styleguide/Rguide.xml)
+
+[Advanced R Style Guide](http://adv-r.had.co.nz/Style.html)
+
+[tidyverse Style Guide](http://style.tidyverse.org/)
+
+#### Packages
+
+[rfmt << Google R Style Guide](https://github.com/google/rfmt)
+
+[lintr << Advanced R Style Guide](https://github.com/jimhester/lintr)
+
+[styler << tidyverse Style Guide](http://styler.r-lib.org/)
+
+#### formatR
+
+[https://yihui.name/formatr/](https://yihui.name/formatr/)
+
+[https://github.com/yihui/formatR](https://github.com/yihui/formatR)
+
 
 
 
