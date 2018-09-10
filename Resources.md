@@ -83,34 +83,21 @@ fatal: TaskCanceledException encountered
   - [Pandao](https://pandao.github.io/editor.md/en.html): tutorial + Markdown editor + 中文版
   - [StackEdit](https://stackedit.io/app#)
 
-- **Markdown Guide**: a really good markdown tutorial
-  - [Basic Syntax](https://www.markdownguide.org/basic-syntax)
-  - [Extended Syntax](https://www.markdownguide.org/extended-syntax)
-
-- **Tutorial**: an interactive tutorial
-  - [Personal Blog](http://eherrera.net/markdowntutorial/)
-
 - **Tutorial**: another interactive tutorial
   - [Personal Blog](https://www.markdowntutorial.com/)
 
 - **Markdown Basics**
-  - [Tutorial - RStudio](https://rmarkdown.rstudio.com/authoring_basics.html)
-  - [Tutorial - GitHub](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
-  - [Tutorial - GitHub](https://guides.github.com/features/mastering-markdown/)
-  - [Tutorial - James Steiger](http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.html)
+  - [Markdown - RStudio](https://rmarkdown.rstudio.com/authoring_basics.html)
+  - [Markdown - GitHub](https://guides.github.com/features/mastering-markdown/)
+  - [GitHub Markdown - GitHub](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
+  - [R Markdown - James Steiger](http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.html)
     - [Source Code - Rmd](http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.Rmd)
-  - [Tutorial - Cosma Shalizi](http://www.stat.cmu.edu/~cshalizi/rmarkdown/)
+  - [R Markdown - Cosma Shalizi](http://www.stat.cmu.edu/~cshalizi/rmarkdown/)
     - [Source Code - Rmd](http://www.stat.cmu.edu/~cshalizi/rmarkdown/rmarkdown.Rmd)
-  - [Tutorial - Math Formula](http://csrgxtu.github.io/2015/03/20/Writing-Mathematic-Fomulars-in-Markdown/)
 
 - **R Markdown Basics**
-  - [Tutorial - Jacolien van Rij](http://www.jacolienvanrij.com/Tutorials/tutorialMarkdown.html)
   - [Tutorial - RStudio](https://rmarkdown.rstudio.com/articles_intro.html)
-  - [Introduction to RMarkdown - RStudio](https://rmarkdown.rstudio.com/lesson-1.html): a simple introduction without many details
-  - [Resources - RStudio](https://rmarkdown.rstudio.com/articles.html)
 
-- **R Markdown - The Definitive Guide** || Yihui Xie et al || RStudio
-  - [Book - R Markdown](https://bookdown.org/yihui/rmarkdown/): a comprehensive and in-depth treatment of the subject
 
 ## 5. Shiny
 
