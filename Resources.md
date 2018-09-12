@@ -87,7 +87,6 @@ fatal: TaskCanceledException encountered
   - [Personal Blog](https://www.markdowntutorial.com/)
 
 - **Markdown Basics**
-  - [Markdown - RStudio](https://rmarkdown.rstudio.com/authoring_basics.html)
   - [Markdown - GitHub](https://guides.github.com/features/mastering-markdown/)
   - [GitHub Markdown - GitHub](https://help.github.com/articles/basic-writing-and-formatting-syntax/)
   - [R Markdown - James Steiger](http://www.statpower.net/Content/310/R%20Stuff/SampleMarkdown.html)
