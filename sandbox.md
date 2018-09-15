@@ -14,9 +14,13 @@ pic3
 ![](../images/intro_IQR.png)
 
 
-pic3
+pic4
 
 ![](images/intro_IQR.png)
+
+pic5
+
+![](https://github.com/Wenliang-He/quantbook/images/intro_IQR.png)
 
 
 
