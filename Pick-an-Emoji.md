@@ -9,7 +9,7 @@ Follow the instructions below to find 5 good emojis. We will pick one to represe
   - go to [this sandbox](https://github.com/Wenliang-He/quantbook/wiki/sandbox) on GitHub  
   - press `Edit` next to `New Page` on the left of the title  
   - type in the emoji of your choice, e.g. `:smile:`, and see if it appears  
-  - either `Save Page` or close the page directly without saving it  
+  - leave or close the page directly without saving it  (you do NOT need to press `Save Page`)
 
 4. Test if R Markdown accepts it. 
 
