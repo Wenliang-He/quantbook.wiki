@@ -4,26 +4,24 @@ Follow the instructions below to find 5 good emojis. We will pick one to represe
 
 2. Pick one emoji, e.g. `:smile:`
 
-3. Test if GitHub accepts it. 
+3. Test if GitHub accepts it
 
-    (a) go to [this sandbox](https://github.com/Wenliang-He/quantbook/wiki/sandbox) on GitHub
-    (b) press `Edit` next to `New Page` on the left of the title 
-    (c) type in the emoji of your choice, e.g. `:smile:`, and see if it appears
-    (d) either `Save Page` or close the page directly without saving it
+  - go to [this sandbox](https://github.com/Wenliang-He/quantbook/wiki/sandbox) on GitHub  
+  - press `Edit` next to `New Page` on the left of the title  
+  - type in the emoji of your choice, e.g. `:smile:`, and see if it appears  
+  - either `Save Page` or close the page directly without saving it  
 
 4. Test if R Markdown accepts it. 
 
-    (a) open your RStudio
-    (b) install and load the `emo` package by typing the following two lines of code shown below into your R console
-    (c) type in R console `emo::ji("smile")` andd see if it appears
-
+  - open your RStudio  
+  - install and load the `emo` package by typing the following two lines of code shown below into your R console  
 ```
 # you only need to run the following code once
 devtools::install_github("hadley/emo")  # install the "emo" package
 library(emo)  # load the "emo" package so you can use it
-
 ```
+  - type in R console `emo::ji("smile")` and see if it appears
 
 5. If both GitHub and R Markdown show the same emoji, you get one good choice. 
 
-6. Repeat the previous process until you find 5 good choices. 
+6. Repeat the previous process until you find 5 good ones. 
