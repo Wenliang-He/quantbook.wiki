@@ -1,1 +1,5 @@
-:umbrella:
+:smile:
+:sunny:
+:rabbit:
+:joy:
+:star:
