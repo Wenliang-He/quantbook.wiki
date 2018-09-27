@@ -1,5 +1,0 @@
-:sunny:
-
-:cloud:
-:snowman:
-:snowflake:
