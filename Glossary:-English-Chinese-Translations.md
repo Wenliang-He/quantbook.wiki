@@ -22,3 +22,12 @@
 |deviate|脱离，脱轨||:cherries:|
 |succinctly|简洁的，简便的||:cherries:|
 |violate|违法||:cherries:|
+|emerge|浮现，摆脱，暴露||:cherries:|
+|sample|（名词）例子，样品；（动词）取样||:cherries:|
+|hence|因此，今后||:cherries:|
+|semester|学期||:cherries:|
+|theorem|定理，理论||:cherries:|
+|singularly|异常的，非常的，令人无法理解的||:cherries:|
+|perpetual|永久的，不断地||:cherries:|
+|intuitive |直觉的，凭直觉获知的||:cherries:|
+
