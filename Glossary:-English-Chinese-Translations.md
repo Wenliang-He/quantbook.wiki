@@ -8,3 +8,7 @@
 |prerequisite|先决条件||:cherries:|
 |practicum|实习课，实习科目||:cherries:|
 |internships|实习，见习|`单数`: internship||:cherries:|
+|exorcism|驱魔，驱邪||:cherries:|
+|hypothesize|假设，假定||:cherries:|
+|predominant|主要的，卓越的||:cherries:|
+|tabular|扁平的，列成表格的||:cherries:|
