@@ -19,3 +19,6 @@
 |subtract|减去，扣掉||:cherries:|
 |magnitude|大小；量级；(地震）震级||:cherries:|
 |infinite|无限的||:cherries:|
+|deviate|脱离，脱轨||:cherries:|
+|succinctly|简洁的，简便的||:cherries:|
+|violate|违法||:cherries:|
