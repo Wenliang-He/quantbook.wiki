@@ -30,4 +30,4 @@
 |singularly|异常的，非常的，令人无法理解的||:cherries:|
 |perpetual|永久的，不断地||:cherries:|
 |intuitive |直觉的，凭直觉获知的||:cherries:|
-|atomic|原子性的，是指在系统中要么是完全执行，要么就全部不执行||：cat2：|
+|atomic|原子性的，是指在系统中要么是完全执行，要么就全部不执行||:cat2:|
