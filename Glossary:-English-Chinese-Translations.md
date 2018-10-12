@@ -30,4 +30,3 @@
 |singularly|异常的，非常的，令人无法理解的||:cherries:|
 |perpetual|永久的，不断地||:cherries:|
 |intuitive |直觉的，凭直觉获知的||:cherries:|
-
