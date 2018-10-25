@@ -42,3 +42,4 @@
 |explicitly|adv.明白地，明确地||:girl:|
 |commonly|adv.通常地;一般地;平凡地;粗俗地||:girl:|
 |portfolio|n.证券投资组合;公文包;代表作品集;部长[大臣]的职位||:girl:|
+|incorporate|vt.包含;组成公司;使混合;使具体化vi.合并;包含;吸收;混合|既是及物动词也是不及物动词||:girl:|
