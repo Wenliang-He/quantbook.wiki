@@ -1,1 +1,0 @@
-straightforward|adj.直截了当的; 坦率的; 明确的|adj!|:girl:
