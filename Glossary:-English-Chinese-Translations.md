@@ -57,3 +57,12 @@
 |critically|adv.批判性地;苛求地;危急地;严重地||:high_brightness:|
 |equation|n.方程式;等式;相等;[化学] 反应式||:high_brightness:|
 |concrete|adj.具体的，有形的，实在的，实际的;固结成的，混凝土制的;图案诗歌的||:high_brightness:|
+|scale|标度||:cloud:|
+|coord|坐标系||:cloud:|
+|dodge|闪躲|并排方式|:cloud:|
+|unimodel|单峰||:cloud:|
+|multimodel|多峰||:cloud:|
+|repository|仓库;贮藏室;博物馆;亲信||:cloud:|
+|Coefficients|系数||:cloud:|
+|Intercept|截距||:cloud:|
+|precedence|优先||:cloud:|
