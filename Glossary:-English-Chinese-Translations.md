@@ -37,3 +37,4 @@
 |straightforward|adj.直截了当的; 坦率的; 明确的|adj!|:girl:|
 |statistician|n.统计学家，统计员|n!|:girl:|
 |installation|n.安装; 装置; 永久性军事基地; 就职|n!|:girl:|
+|demonstrate|vt.论证; 证明，证实; 显示，展示; 演示，说明;vi.示威游行;|v!|:girl:|
