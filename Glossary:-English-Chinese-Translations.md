@@ -45,3 +45,4 @@
 |incorporate|vt.包含;组成公司;使混合;使具体化vi.合并;包含;吸收;混合|既是及物动词也是不及物动词|:girl:|
 |residence|n.住处，住宅;居住时间，居住;公馆;驻地||:girl:|
 |mapping|v.测绘;映射，绘制…的地图，计划;测图||:cloud:|
+|coefficient|n.系数( coefficient的名词复数 );（测定某种质量或变化过程的）率;程度||:high_brightness:|
