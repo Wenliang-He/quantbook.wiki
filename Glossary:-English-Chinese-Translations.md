@@ -32,4 +32,5 @@
 |intuitive |直觉的，凭直觉获知的||:cherries:|
 |atomic|原子性的，是指在系统中要么是完全执行，要么就全部不执行||:cat2:|
 |CamelCase|骆驼拼写法|指在英语中，依靠单词的大小写拼写复合词的做法|:crown:|
+|histogram|直方图||:crown:|
 |philosophy|哲学，哲理，人生观||:candy:|
