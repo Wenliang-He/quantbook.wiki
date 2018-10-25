@@ -48,3 +48,5 @@
 |coefficient|n.系数( coefficient的名词复数 );（测定某种质量或变化过程的）率;程度||:high_brightness:|
 |moderate|vt.使和缓;主持;节制||:high_brightness:|
 |residuals|剩余误差||:high_brightness:|
+|scale|标度||:cloud:|
+|coord|坐标系||:cloud:|
