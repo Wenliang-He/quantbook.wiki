@@ -40,3 +40,4 @@
 |demonstrate|vt.论证; 证明，证实; 显示，展示; 演示，说明;vi.示威游行;|v!|:girl:|
 |Shortcuts|n.捷径( shortcut的名词复数 );近路;快捷办法;被切短的东西（尤指烟草）||:girl:|
 |explicitly|adv.明白地，明确地||:girl:|
+|commonly|adv.通常地;一般地;平凡地;粗俗地||:girl:|
