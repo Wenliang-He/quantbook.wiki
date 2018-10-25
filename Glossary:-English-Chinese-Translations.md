@@ -34,3 +34,4 @@
 |CamelCase|骆驼拼写法|指在英语中，依靠单词的大小写拼写复合词的做法|:crown:|
 |histogram|直方图||:crown:|
 |philosophy|哲学，哲理，人生观||:candy:|
+|straightforward|adj.直截了当的; 坦率的; 明确的|adj!|:girl:|
