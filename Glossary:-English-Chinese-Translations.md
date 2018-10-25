@@ -50,3 +50,11 @@
 |residuals|剩余误差||:high_brightness:|
 |scale|标度||:cloud:|
 |coord|坐标系||:cloud:|
+|residuals|剩余误差||:high_brightness:|
+|formula|n.公式，准则;客套话;方案;婴儿食品||:high_brightness:|
+|linear|adj.直线的，线形的;长度的;<数>一次的，线性的;通过单独的若干阶段来发展||:high_brightness:|
+|visualize|vt.设想;形成思维图像;使可见vi.形成思维图像||:high_brightness:|
+|Multiple|adj.多重的;多个的;复杂的;多功能的||:high_brightness:|
+|critically|adv.批判性地;苛求地;危急地;严重地||:high_brightness:|
+|equation|n.方程式;等式;相等;[化学] 反应式||:high_brightness:|
+|concrete|adj.具体的，有形的，实在的，实际的;固结成的，混凝土制的;图案诗歌的||:high_brightness:|
