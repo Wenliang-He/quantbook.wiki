@@ -35,3 +35,4 @@
 |histogram|直方图||:crown:|
 |philosophy|哲学，哲理，人生观||:candy:|
 |straightforward|adj.直截了当的; 坦率的; 明确的|adj!|:girl:|
+|statistician|n.统计学家，统计员|n!|:girl:|
