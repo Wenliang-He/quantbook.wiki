@@ -82,7 +82,7 @@
 |mapping|映射||:snowflake:|
 |binwidth|组距|bin可翻译为“直条”，bins=10,有10个柱|:snowflake:|
 |histogram|直方图|连续变量·柱连在一起|:snowflake:|
-|fill|fill|填充|填充柱里面的颜色，color填充的是边框颜色|:snowflake:|
+|fill|填充|填充柱里面的颜色，color填充的是边框颜色|:snowflake:|
 |alpha|透明度||:snowflake:|
 |density|类似概率函数·在density内部设置density|:snowflake:|
 |linetype|线型||:snowflake:|
