@@ -109,3 +109,6 @@
 |rationalize|理顺、合理化、关停并转||:laughing:|
 |gigantic|巨大的、不可思议的||:laughing:|
 |scenario|场景、方案、设想||:laughing:|
+|cutoff|截断、断绝、切断||:laughing:|
+|parameters|参数、参数设置、性能参数||:laughing:|
+|substitute|替补、替代、取代度||:laughing:|
