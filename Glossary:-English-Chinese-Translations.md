@@ -79,3 +79,4 @@
 |identical|相同的||:smirk:|
 |cbind|根据列进行合并|合并的前提是所有数据行数相等|:snowflake:|
 |rbind|根据行进行合并|自动往下面顺延,要求所有数据列数相同|:snowflake:|
+|mapping|映射|:snowflake:|
