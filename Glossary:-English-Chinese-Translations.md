@@ -48,7 +48,7 @@
 |coefficient|n.系数( coefficient的名词复数 );（测定某种质量或变化过程的）率;程度||:high_brightness:|
 |moderate|vt.使和缓;主持;节制||:high_brightness:|
 |residuals|剩余误差||:high_brightness:|
-|scale|标度||:cloud:|
+|scale|标度|R：有关美学细节|:cloud: :bow:|
 |coord|坐标系||:cloud:|
 |formula|n.公式，准则;客套话;方案;婴儿食品||:high_brightness:|
 |linear|adj.直线的，线形的;长度的;<数>一次的，线性的;通过单独的若干阶段来发展||:high_brightness:|
@@ -90,4 +90,14 @@
 |position|方位|图形位置调整|:snowflake:|
 |scale|标度|控制了数学空间到图形元素空间的映射|:snowflake:|
 |theme_bw||背景颜色为白色|:snowflake:|
-Coordinate|坐标系统|坐标轴可以进行变换以满足不同的需要|:snowflake:|
+|Coordinate|坐标系统|坐标轴可以进行变换以满足不同的需要|:snowflake:|
+|vector|n.矢量，向量||:bow:|
+|extract|v.采掘||:bow:|
+|Cartesian|n.笛卡尔|R：笛卡尔坐标系|:bow:|
+|flip|v.掷，翻转|R:翻转坐标系|:bow:|
+|Polyhedron|n.多面体||:bow:|
+|jitter|n.振动v.感到紧张；振动||:bow:|
+
+
+
+
