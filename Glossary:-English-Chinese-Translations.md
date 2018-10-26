@@ -97,7 +97,7 @@
 |flip|v.掷，翻转|R:翻转坐标系|:bow:|
 |polyhedron|n.多面体||:bow:|
 |jitter|n.振动v.感到紧张；振动||:bow:|
-|skewness|n.skewness||:bow:|
+|skewness|n.歪斜||:bow:|
 |concaterating|串联|R:方程c()|:bow:|
 |index|n. 索引||:bow:|
 |linear algebra|线性代数||:bow:|
