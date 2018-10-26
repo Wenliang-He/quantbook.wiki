@@ -101,7 +101,7 @@
 |concaterating|串联|R:方程c()|:bow:|
 |index|n. 索引||:bow:|
 |linear algebra|线性代数||:bow:|
-
+|distribution|n.分布、分配、供应||:laughing:|
 
 
 
