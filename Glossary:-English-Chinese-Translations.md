@@ -105,3 +105,7 @@
 |disturbances|扰动、干扰、||:laughing:|
 |hypothesis|假设、推定、假说||:laughing:|
 |gleefully|愉快地、充满欢乐的||:laughing:|
+|diamond|方块、钻石、金刚石||:laughing:|
+|rationalize|理顺、合理化、关停并转||:laughing:|
+|gigantic|巨大的、不可思议的||:laughing:|
+|scenario|场景、方案、设想||:laughing:|
