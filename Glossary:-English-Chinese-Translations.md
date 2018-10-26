@@ -88,4 +88,4 @@
 |linetype|线型||:snowflake:|
 |aes|美学aesthetics的缩写||:snowflake:|
 |position|方位|图形位置调整|:snowflake:|
-|density|密度||:bow:|
+
