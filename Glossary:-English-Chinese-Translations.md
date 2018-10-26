@@ -86,6 +86,8 @@
 |alpha|透明度||:snowflake:|
 |density||类似概率函数·在density内部设置density|:snowflake:|
 |linetype|线型||:snowflake:|
-|aes|美学aesthetics的缩写||:snowflake:|
+|aes|美学aesthetics的缩写|aes(x=XX),XX不接受string,aes_string()只接受string|:snowflake:|
 |position|方位|图形位置调整|:snowflake:|
-
+|scale|标度|控制了数学空间到图形元素空间的映射|:snowflake:|
+|theme_bw||背景颜色为白色|:snowflake:|
+Coordinate|坐标系统|坐标轴可以进行变换以满足不同的需要|:snowflake:|
