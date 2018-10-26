@@ -76,3 +76,4 @@
 |discipline|训导;管教;学科|既是名词又是动词|:v:|
 |disregard|忽视;不理;漠视;不顾|既是名词又是动词|:v:|
 |simultaneously|同时地||:v:|
+|identical|相同的||:smirk:|
