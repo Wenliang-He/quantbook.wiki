@@ -84,6 +84,6 @@
 |histogram|直方图|连续变量·柱连在一起|:snowflake:|
 |fill|填充|填充柱里面的颜色，color填充的是边框颜色|:snowflake:|
 |alpha|透明度||:snowflake:|
-|density|类似概率函数·在density内部设置density|:snowflake:|
+|density||类似概率函数·在density内部设置density|:snowflake:|
 |linetype|线型||:snowflake:|
 |aes|美学aesthetics的缩写||:snowflake:|
