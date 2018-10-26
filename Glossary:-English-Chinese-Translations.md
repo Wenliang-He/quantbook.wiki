@@ -102,6 +102,5 @@
 |index|n. 索引||:bow:|
 |linear algebra|线性代数||:bow:|
 |distribution|n.分布、分配、供应||:laughing:|
-
-
+|disturbances|扰动、干扰、||:laughing:|
 
