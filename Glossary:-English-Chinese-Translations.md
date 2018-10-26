@@ -87,3 +87,4 @@
 |density||类似概率函数·在density内部设置density|:snowflake:|
 |linetype|线型||:snowflake:|
 |aes|美学aesthetics的缩写||:snowflake:|
+|position|方位|图形位置调整|:snowflake:|
