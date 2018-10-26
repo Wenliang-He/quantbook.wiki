@@ -93,10 +93,14 @@
 |Coordinate|坐标系统|坐标轴可以进行变换以满足不同的需要|:snowflake:|
 |vector|n.矢量，向量||:bow:|
 |extract|v.采掘||:bow:|
-|Cartesian|n.笛卡尔|R：笛卡尔坐标系|:bow:|
+|Cartesian|n.笛卡尔|R:笛卡尔坐标系|:bow:|
 |flip|v.掷，翻转|R:翻转坐标系|:bow:|
 |Polyhedron|n.多面体||:bow:|
 |jitter|n.振动v.感到紧张；振动||:bow:|
+|skewness|n.skewness||:bow:|
+|concaterating|串联|R:方程c()|:bow:|
+|index|n. 索引||:bow:|
+|Linear algebra|线性代数||:bow:|
 
 
 
