@@ -5,7 +5,7 @@
 |stochastic|随机性的|`同义词`: random||
 |variance|方差|||
 |standard deviation|标准差|||
-|prerequisite|先决条件||:cherries:|
+|prerequisite|n.先决条件adj.必须先具备的，必要的:v:||:cherries:|
 |practicum|实习课，实习科目||:cherries:|
 |internships|实习，见习|`单数`: internship||:cherries:|
 |exorcism|驱魔，驱邪||:cherries:|
@@ -15,13 +15,13 @@
 |by convention|按照惯例||:cherries:|
 |seesaw|跷跷板||:cherries:|
 |apt|恰当的，有...倾向的，灵敏的||:cherries:|
-|interchangably|可交换的||:cherries:|
+|interchangably也可拼为interchangably:v:|可交换的||:cherries:|
 |subtract|减去，扣掉||:cherries:|
 |magnitude|大小；量级；(地震）震级||:cherries:|
-|infinite|无限的||:cherries:|
-|deviate|脱离，脱轨||:cherries:|
+|infinite|adj.无限的n.无限; [数] 无穷大; <宗>造物主，神; 无限的事物:v:||:cherries:|
+|deviate|v.脱离，脱轨n.脱离常轨的人;adj.脱离常轨的:v:||:cherries:|
 |succinctly|简洁的，简便的||:cherries:|
-|violate|违法||:cherries:|
+|violate|违法;亵渎,强奸:v:||:cherries:|
 |emerge|浮现，摆脱，暴露||:cherries:|
 |sample|（名词）例子，样品；（动词）取样||:cherries:|
 |hence|因此，今后||:cherries:|
@@ -29,7 +29,7 @@
 |theorem|定理，理论||:cherries:|
 |singularly|异常的，非常的，令人无法理解的||:cherries:|
 |perpetual|永久的，不断地||:cherries:|
-|intuitive |直觉的，凭直觉获知的||:cherries:|
+|intuitive|直觉的，凭直觉获知的||:cherries:|
 |atomic|原子性的，是指在系统中要么是完全执行，要么就全部不执行||:cat2:|
 |CamelCase|骆驼拼写法|指在英语中，依靠单词的大小写拼写复合词的做法|:crown:|
 |histogram|直方图||:crown:|
