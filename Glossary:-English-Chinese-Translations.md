@@ -72,7 +72,7 @@
 |methodology|方法学，方法论||:v:|
 |hypothesize|假设,假定|既是及物也是不及物动词|:v:|
 |begetting|<文>为…之生父; 产生，引起|beget的现在分词|:v:|
-|stand-alone|独立运行的||:v:|
+|stand-alone|adj.独立运行的 n.独立，单机 :candy: ||:v:|
 |discipline|训导;管教;学科|既是名词又是动词|:v:|
 |disregard|忽视;不理;漠视;不顾|既是名词又是动词|:v:|
 |simultaneously|同时地||:v:|
