@@ -112,3 +112,7 @@
 |cutoff|截断、断绝、切断||:laughing:|
 |parameters|参数、参数设置、性能参数||:laughing:|
 |substitute|替补、替代、取代度||:laughing:|
+|specification|规格，说明书，详述，规范||:candy:|
+|interpretation|n.翻译，说明，解释||:candy:|
+|interpretation|n.翻译，说明，解释||:candy:|
+|interpretation|n.翻译，说明，解释||:candy:|
