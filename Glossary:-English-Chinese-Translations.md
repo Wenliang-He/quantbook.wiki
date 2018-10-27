@@ -116,3 +116,4 @@
 |interpretation|n.翻译，说明，解释||:candy:|
 |multicollinearity|n.共线性||:candy:|
 |correlation|n.关联，相关||:candy:|
+|restrict|v.限制，约束||:candy:|
