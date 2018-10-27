@@ -115,3 +115,4 @@
 |specification|n.规格，说明书，详述，规范||:candy:|
 |interpretation|n.翻译，说明，解释||:candy:|
 |multicollinearity|n.共线性||:candy:|
+|correlation|n.关联，相关||:candy:|
