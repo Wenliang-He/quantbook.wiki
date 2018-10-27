@@ -67,7 +67,7 @@
 |Intercept|截距||:cloud:|
 |precedence|优先||:cloud:|
 |conflict|矛盾; 冲突; 斗争; 有分歧;相互干扰||:v:|
-|calculus|[病理]结石;微积分学|复数calculi或calculuses:candy:|:v:|
+|calculus|[病理]结石;微积分学|复数calculi/calculuses:candy:|:v:|
 |chipped|有缺口的;用碎片组成的|原型:chip|:v:|
 |methodology|方法学，方法论||:v:|
 |hypothesize|假设,假定|既是及物也是不及物动词|:v:|
