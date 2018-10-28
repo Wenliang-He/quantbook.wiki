@@ -49,7 +49,7 @@
 |moderate|vt.使和缓;主持;节制||:high_brightness:|
 |residuals|剩余误差|原型:residual:v:|:high_brightness:|
 |scale|标度|R：有关美学细节|:cloud: :bow:|
-|object|对象|:sunglasses:||
+|object|对象||:sunglasses:|
 |coord|坐标系||:cloud:|
 |formula|n.公式，准则;客套话;方案;婴儿食品||:high_brightness:|
 |linear|adj.直线的，线形的;长度的;<数>一次的，线性的;通过单独的若干阶段来发展||:high_brightness:|
