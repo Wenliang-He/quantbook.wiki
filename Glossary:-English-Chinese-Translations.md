@@ -6,6 +6,7 @@
 |variance|方差|||
 |Coefficients|系数||:sunglasses:|
 |Intercept| 截距||:sunglasses:|
+|notably|尤其; “notable“的派生; 显著地; ||:sunglasses:|
 |standard deviation|标准差|||
 |prerequisite|n.先决条件adj.必须先具备的，必要的:v:||:cherries:|
 |practicum|实习课，实习科目||:cherries:|
