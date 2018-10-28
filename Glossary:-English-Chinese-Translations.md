@@ -8,6 +8,10 @@
 |Intercept| 截距||:sunglasses:|
 |notably|尤其; “notable“的派生; 显著地; ||:sunglasses:|
 |standard deviation|标准差|||
+|implication|含义; 含蓄，含意，言外之意; 卷入，牵连，牵涉，纠缠; [逻辑学] 蕴涵，蕴含; ||:sunglasses:|
+|editorial|adj.编辑的，主笔的; 〈美〉社论的; n.社论（美）; ||:sunglasses:|
+|orientation|方向，定位，取向，排列方向; 任职培训; （外交等的） 方针[态度]的确定; 环境判定; ||:sunglasses:|
+|litigation|诉讼; <律>打官司;||:sunglasses:|
 |prerequisite|n.先决条件adj.必须先具备的，必要的:v:||:cherries:|
 |practicum|实习课，实习科目||:cherries:|
 |internships|实习，见习|`单数`: internship||:cherries:|
