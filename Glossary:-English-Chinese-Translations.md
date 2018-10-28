@@ -4,6 +4,7 @@
 |deterministic|决定性的|||
 |stochastic|随机性的|`同义词`: random||
 |variance|方差|||
+|Intercept| 截距||sunglasses|
 |standard deviation|标准差|||
 |prerequisite|n.先决条件adj.必须先具备的，必要的:v:||:cherries:|
 |practicum|实习课，实习科目||:cherries:|
