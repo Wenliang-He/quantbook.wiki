@@ -127,3 +127,4 @@
 |regions|区域||:four_leaf_clover:|
 |estimator|评价者，估测者||:four_leaf_clover:|
 |scale|规模，比例||:four_leaf_clover:|
+|singularly |非常地; 格外地; 奇怪地; 异常地||:relaxed:|
