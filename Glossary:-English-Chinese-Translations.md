@@ -138,3 +138,4 @@
 |singularly |非常地; 格外地; 奇怪地; 异常地||:relaxed:|
 |integrate |v.整合；结合；取消隔离；求积分;adj.完整的；组合的||:smiling_imp:|
 |individuals |个人|在R里面如果表示的不是人，也用case代替|:smiling_imp:|
+|spreadsheet |电子表格||:smiling_imp:|
