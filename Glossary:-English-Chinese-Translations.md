@@ -63,7 +63,7 @@
 |residence|n.住处，住宅;居住时间，居住;公馆;驻地||:girl:|
 |mapping|v.测绘;映射，绘制…的地图，计划;测图||:cloud:|
 |coefficient|n.系数( coefficient的名词复数 );（测定某种质量或变化过程的）率;程度||:high_brightness:|
-|moderate|vt.使和缓;主持;节制||:high_brightness:|
+|moderate|vt.使和缓;主持;节制 adj.有节制的;温和的;适度的|moderated 使减轻，使缓和 :candy:|:high_brightness:|
 |residuals|剩余误差|原型:residual:v:|:high_brightness:|
 |scale|标度|R：有关美学细节|:cloud: :bow:|
 |object|对象||:sunglasses:|
