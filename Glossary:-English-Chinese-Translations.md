@@ -149,3 +149,4 @@
 |integrate |v.整合；结合；取消隔离；求积分;adj.完整的；组合的||:smiling_imp:|
 |individuals |个人|在R里面如果表示的不是人，也用case代替|:smiling_imp:|
 |spreadsheet |电子表格||:smiling_imp:|
+|component|n.成分;组分;零件 adj.成分的;组成的;合成的||:candy:|
