@@ -4,6 +4,7 @@
 |deterministic|决定性的|||
 |stochastic|随机性的|`同义词`: random||
 |variance|方差|||
+|Strong demand|需求旺盛||:heart_eyes:|
 |certain extent|一定程度||:heart_eyes:|
 |Lagging behind|相对滞后||:heart_eyes:|
 |Coefficients|系数||:sunglasses:|
