@@ -162,3 +162,7 @@
 |infractions|n. 违法;犯规;（对规则、法律等的）违背;违犯||:satisfied:|
 |mandatory|adj.强制的; 命令的; 受委托的;n.受托者;||:satisfied:|
 |ecology|n.生态学; 社会生态学; 个体生态学;||:satisfied:|
+|arena|n.竞技场; 表演场地，舞台; 活动或斗争的场所或场面; 古罗马圆形剧场中央的竞技场||:satisfied:|
+|gladiators|n.<史>斗剑士，格斗士( gladiator的名词复数 )||:satisfied:|
+|supremecy|n. 霸权；至高无上；主权；最高地位||:satisfied:|
+| tournament|n.锦标赛; 锦标赛，联赛; 中世纪的骑士比武;||:satisfied:|
