@@ -158,3 +158,7 @@
 |components|(机器、设备等的） 构成要素，零件，成分; 成分( component的名词复数 ); [物理化学] 组分; [数学] 分量; （混合物的） 组成部分;||:satisfied:|
 |specify|vt.指定; 详述; 提出…的条件; 使具有特性;vi.明确提出，详细说明;||:satisfied:|
 |plagiarism|n.抄袭; 剽窃; 剽窃物; 抄袭物||:satisfied:|
+|deducting|v.扣除，减去( deduct的现在分词 );||:satisfied:|
+|infractions|n. 违法;犯规;（对规则、法律等的）违背;违犯||:satisfied:|
+|mandatory|adj.强制的; 命令的; 受委托的;n.受托者;||:satisfied:|
+|ecology|n.生态学; 社会生态学; 个体生态学;||:satisfied:|
