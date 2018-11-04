@@ -155,3 +155,4 @@
 |interactive prompt|交互式提示||:satisfied:|
 |Arabic numerals|阿拉伯数字||:satisfied:|
 |Glossary|n.词汇表，难词汇编||:satisfied:|
+|components|(机器、设备等的） 构成要素，零件，成分; 成分( component的名词复数 ); [物理化学] 组分; [数学] 分量; （混合物的） 组成部分;||:satisfied:|
