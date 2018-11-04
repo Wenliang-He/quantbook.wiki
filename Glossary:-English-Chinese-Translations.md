@@ -154,3 +154,4 @@
 |Sandbox|仅是发生在google排名中的一种现象||:satisfied:|
 |interactive prompt|交互式提示||:satisfied:|
 |Arabic numerals|阿拉伯数字||:satisfied:|
+|Glossary|n.词汇表，难词汇编||:satisfied:|
