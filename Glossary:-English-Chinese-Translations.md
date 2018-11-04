@@ -157,3 +157,4 @@
 |Glossary|n.词汇表，难词汇编||:satisfied:|
 |components|(机器、设备等的） 构成要素，零件，成分; 成分( component的名词复数 ); [物理化学] 组分; [数学] 分量; （混合物的） 组成部分;||:satisfied:|
 |specify|vt.指定; 详述; 提出…的条件; 使具有特性;vi.明确提出，详细说明;||:satisfied:|
+|plagiarism|n.抄袭; 剽窃; 剽窃物; 抄袭物||:satisfied:|
