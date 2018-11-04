@@ -151,3 +151,4 @@
 |spreadsheet |电子表格||:smiling_imp:|
 |component|n.成分;组分;零件 adj.成分的;组成的;合成的||:candy:|
 |verify|vt.核实；证明；判定||:satisfied:|
+|Sandbox|仅是发生在google排名中的一种现象||:satisfied:|
