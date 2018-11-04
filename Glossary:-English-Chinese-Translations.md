@@ -153,3 +153,4 @@
 |verify|vt.核实；证明；判定||:satisfied:|
 |Sandbox|仅是发生在google排名中的一种现象||:satisfied:|
 |interactive prompt|交互式提示||:satisfied:|
+|Arabic numerals||阿拉伯数字||:satisfied:|
