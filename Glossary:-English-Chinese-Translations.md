@@ -166,3 +166,13 @@
 |gladiators|n.<史>斗剑士，格斗士( gladiator的名词复数 )||:satisfied:|
 |supremecy|n. 霸权；至高无上；主权；最高地位||:satisfied:|
 | tournament|n.锦标赛; 锦标赛，联赛; 中世纪的骑士比武;||:satisfied:|
+|vertical|adj.垂直的||:baby_chick:|
+|horizontal|adj.水平的||:baby_chick:|
+|intercept|adj.在细胞间的|截距|:baby_chick:|
+|aesthetics|adj.美的，美学的||:baby_chick:|
+|repository|n.容器，仓库||:baby_chick:|
+|subset|n.子集||:baby_chick:|
+|synonymous|adj.同一的||:baby_chick:|
+|identical|adj.同一的||:baby_chick:|
+|concatenate|adj.连接||:baby_chick:|
+|syllabus|n.教学大纲||:baby_chick:|
