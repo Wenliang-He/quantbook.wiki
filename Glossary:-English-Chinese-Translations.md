@@ -176,8 +176,9 @@
 |identical|adj.同一的||:baby_chick:|
 |concatenate|adj.连接||:baby_chick:|
 |syllabus|n.教学大纲||:baby_chick:|
-|sampling statistic|n.样本统计量||:scream:|
+|sampling statistic|样本统计量||:scream:|
 |shorthand|n.速记方法||:scream:|
 |concatenate|v.连结||:scream:|
 |interact|v.相互作用||:scream:|
 |trailing|adj.拖尾的||:scream:|
+|algebraic representation|代数表示||:scream:|
