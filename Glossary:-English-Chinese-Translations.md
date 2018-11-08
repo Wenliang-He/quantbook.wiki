@@ -176,3 +176,4 @@
 |identical|adj.同一的||:baby_chick:|
 |concatenate|adj.连接||:baby_chick:|
 |syllabus|n.教学大纲||:baby_chick:|
+|sampling statistic|n.样本统计量||:scream:|
