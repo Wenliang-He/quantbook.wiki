@@ -182,3 +182,4 @@
 |interact|v.相互作用||:scream:|
 |trailing|adj.拖尾的||:scream:|
 |algebraic representation|代数表示||:scream:|
+|subscript|n.下标||:scream:|
