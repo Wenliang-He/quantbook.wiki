@@ -180,3 +180,4 @@
 |shorthand|n.速记方法||:scream:|
 |concatenate|v.连结||:scream:|
 |interact|v.相互作用||:scream:|
+|trailing|adj.拖尾的||:scream:|
