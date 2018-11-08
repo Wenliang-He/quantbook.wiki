@@ -178,4 +178,5 @@
 |syllabus|n.教学大纲||:baby_chick:|
 |sampling statistic|n.样本统计量||:scream:|
 |shorthand|n.速记方法||:scream:|
-| concatenate|v.连结||:scream:|
+|concatenate|v.连结||:scream:|
+|interact|v.相互作用||:scream:|
