@@ -177,3 +177,4 @@
 |concatenate|adj.连接||:baby_chick:|
 |syllabus|n.教学大纲||:baby_chick:|
 |sampling statistic|n.样本统计量||:scream:|
+|shorthand|n.速记方法||:scream:|
