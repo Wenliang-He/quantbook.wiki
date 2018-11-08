@@ -179,7 +179,10 @@
 |sampling statistic|样本统计量||:scream:|
 |shorthand|n.速记方法||:scream:|
 |concatenate|v.连结||:scream:|
-|interact|v.相互作用||:scream:|
+|interact|vt.相互作用||:scream:|
 |trailing|adj.拖尾的||:scream:|
 |algebraic representation|代数表示||:scream:|
 |subscript|n.下标||:scream:|
+|initialize|vt.初始化||:scream:|
+|prerequisite|n.先决条件||:scream:|
+|inference|n.推论||:scream:|
