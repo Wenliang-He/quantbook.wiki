@@ -187,3 +187,4 @@
 |prerequisite|n.先决条件||:scream:|
 |inference|n.推论||:scream:|
 |subsetting|子集选择||:watermelon:|
+|indexing|索引||:watermelon:|
