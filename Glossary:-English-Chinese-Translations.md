@@ -199,3 +199,15 @@
 |assignment|赋值||:watermelon:|
 |entity|实体||:watermelon:|
 |double|加倍的；重复|在R语言中是数据类型;dim()、length()等返回值带有整数特征的函数，其返回值一般都是整数|:wink:|
+|integer|整数；整体|在R语言中是数据类型;ncol(),nrow()函数的返回值是integer型的。|:wink:|
+|count|计数||:wink:|
+|remove|移除||:wink:|
+|variance|变化，变动；不一致；分歧;方差|方差是标准差的平方;（variance)是在概率论和统计方差衡量随机变量或一组数据时离散程度的度量。 |:wink:|
+|covariance|<名>协方差|协方差不同于方差|:wink:|
+|correlation|相互关系；相关性||:wink:|
+|outliers|n. 露宿者; 局外人; <数>离群值; 异常值。||:wink:|
+|intercept|vt. 拦截，拦住; 截球; 截击; 拦阻;n. （数学）截距; 截击，拦截; 截听; 拦截者||:wink:|
+|slope| 斜面; 倾斜; 斜率|在R语言中主要表示直线的斜率||:wink:|
+|variable|adj. 变化的，可变的;n. 可变因素，变量; 易变的东西;||:wink:|
+|Categorical|adj. 绝对的，无条件的; 分类的，按类别的; 断言的; 确信无疑的||:wink:|
+|random|adj.随机的; n. 随意;|Random Forest:随机森林，R的一个包|:wink:|
