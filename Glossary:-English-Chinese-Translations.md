@@ -188,3 +188,4 @@
 |inference|n.推论||:scream:|
 |subsetting|子集选择||:watermelon:|
 |indexing|索引||:watermelon:|
+|aperm|数组转置||:watermelon:|
