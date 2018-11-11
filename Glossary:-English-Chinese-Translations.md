@@ -1,7 +1,6 @@
 
 |English|中文|notes|emoji|
 |---|---|---|---|
-|subsetting|子集选择||:watermelon:|
 |deterministic|决定性的|||
 |stochastic|随机性的|`同义词`: random||
 |variance|方差|||
@@ -187,3 +186,4 @@
 |initialize|vt.初始化||:scream:|
 |prerequisite|n.先决条件||:scream:|
 |inference|n.推论||:scream:|
+|subsetting|子集选择||:watermelon:|
