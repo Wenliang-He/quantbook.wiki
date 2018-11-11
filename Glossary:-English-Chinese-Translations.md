@@ -196,3 +196,5 @@
 |duplicated|复制出的，重复的||:watermelon:|
 |legend|图例||:watermelon:|
 |Scatter Plots|散点图||:watermelon:|
+|assignment|赋值||:watermelon:|
+|entity|实体||:watermelon:|
