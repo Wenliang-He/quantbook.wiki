@@ -189,3 +189,6 @@
 |subsetting|子集选择||:watermelon:|
 |indexing|索引||:watermelon:|
 |aperm|数组转置||:watermelon:|
+|prompt|更改提示符||:watermelon:|
+|setwd|设置工作目录位置||:watermelon:|
+|Generic Function|类函数||:watermelon:|
