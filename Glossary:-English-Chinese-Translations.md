@@ -192,3 +192,7 @@
 |prompt|更改提示符||:watermelon:|
 |setwd|设置工作目录位置||:watermelon:|
 |Generic Function|类函数||:watermelon:|
+|Regular Expression|正则表达式||:watermelon:|
+|duplicated|复制出的，重复的||:watermelon:|
+|legend|图例||:watermelon:|
+|Scatter Plots|散点图||:watermelon:|
