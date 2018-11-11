@@ -198,3 +198,4 @@
 |Scatter Plots|散点图||:watermelon:|
 |assignment|赋值||:watermelon:|
 |entity|实体||:watermelon:|
+|double|加倍的；重复|在R语言中是数据类型|dim()、length()等返回值带有整数特征的函数，其返回值一般都是整数|：wink：|
