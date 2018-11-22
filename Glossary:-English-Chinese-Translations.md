@@ -16,7 +16,7 @@
 |Lagging behind|相对滞后||:heart_eyes:|
 |Coefficients|系数||:sunglasses:|
 |Intercept| 截距||:sunglasses:|
-|notably|尤其; “notable“的派生; 显著地; ||:sunglasses:|
+|notably|尤其; “notable“的派生; 显著地; |例如，for example :star:|:sunglasses:|
 |standard deviation|标准差|||
 |implication|含义; 含蓄，含意，言外之意; 卷入，牵连，牵涉，纠缠; [逻辑学] 蕴涵，蕴含; ||:sunglasses:|
 |editorial|adj.编辑的，主笔的; 〈美〉社论的; n.社论（美）; ||:sunglasses:|
@@ -27,7 +27,7 @@
 |internships|实习，见习|`单数`: internship||:cherries:|
 |exorcism|驱魔，驱邪||:cherries:|
 |hypothesize|假设，假定||:cherries:|
-|predominant|主要的，卓越的||:cherries:|
+|predominant|主要的，卓越的|（数量上）占主要地位的:star:|:cherries:|
 |tabular|扁平的，列成表格的||:cherries:|
 |by convention|按照惯例||:cherries:|
 |seesaw|跷跷板||:cherries:|
@@ -44,10 +44,10 @@
 |hence|因此，今后||:cherries:|
 |semester|学期||:cherries:|
 |theorem|定理，理论||:cherries:|
-|singularly|异常的，非常的，令人无法理解的||:cherries:|
+|singularly|异常的，非常的，令人无法理解的|最重要的，唯一的:star:|:cherries:|
 |perpetual|永久的，不断地||:cherries:|
 |intuitive|直觉的，凭直觉获知的||:cherries:|
-|atomic|原子性的，是指在系统中要么是完全执行，要么就全部不执行||:cat2:|
+|atomic|原子性的，是指在系统中要么是完全执行，要么就全部不执行|主要作“不可分割的”:star:|:cat2:|
 |CamelCase|骆驼拼写法|指在英语中，依靠单词的大小写拼写复合词的做法|:crown:|
 |histogram|直方图||:crown:|
 |philosophy|哲学，哲理，人生观||:candy:|
