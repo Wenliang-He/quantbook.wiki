@@ -218,3 +218,6 @@
 |tutorial|n.教程||:eggplant:|
 |population|n. 人口；[生物] 种群，[生物] 群体；全部数据||:no_mouth:|
 |values|n. 价值观念；价值标准||:no_mouth:|
+
+|values|n. 价值观念；价值标准||:no_mouth:|
+|values|n. 价值观念；价值标准||:no_mouth:|
