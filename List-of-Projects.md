@@ -1,9 +1,16 @@
 
+## Selection Rules
+
+- For shiny tutorials, you can choose only one `shiny` function to do.
+- For shiny tutorials, you can choose up to two `ggplot` functions to do.
+- Each project, except for `Employee Data` can have up to 3 students. 
+
+
 ## Shiny Tutorials
 
 ### shiny
 
-- `checkboxInput()`  
+- `checkboxInput()`  :100: closed! 
 - `checkboxGroupInput()` 
 
 - `textInput()` 
@@ -12,7 +19,7 @@
 - `numericInput()` 
 - `sliderInput()` 
 
-- `selectInput()` 
+- `selectInput()` :100: closed!
 - `radioButtons()` 
 
 - `dateInput()` 
@@ -22,12 +29,6 @@
 - `fileInput()` 
 
 ### ggplot
-
-- aesthetics
-?aes_position
-?aes_colour_fill_alpha
-?aes_linetype_size_shape
-?aes_group_order
 
 - lines
     - `geom_abline()`
@@ -157,7 +158,7 @@
 
 - themes
     - `theme()`
-    - *** `theme_grey()` or `theme_gray()` or `theme_bw()` or `theme_linedraw()` or `theme_light()` or `theme_dark()` or `theme_minimal()` or `theme_classic()` or `theme_void()` or `theme_test()`
+    - `theme_grey()` or `theme_gray()` or `theme_bw()` or `theme_linedraw()` or `theme_light()` or `theme_dark()` or `theme_minimal()` or `theme_classic()` or `theme_void()` or `theme_test()`
 
 
 ### R Colors
@@ -175,7 +176,7 @@
 
 ## Visualizations
 
-- Employee Data
+- Employee Data 
     - visualize employee gender ratio by department over time
 
 - Most Active GitHub Users
