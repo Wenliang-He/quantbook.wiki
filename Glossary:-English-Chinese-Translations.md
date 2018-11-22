@@ -212,3 +212,7 @@
 |Categorical|adj. 绝对的，无条件的; 分类的，按类别的; 断言的; 确信无疑的||:wink:|
 |random|adj.随机的; n. 随意;|Random Forest:随机森林，R的一个包|:wink:|
 |verbatim|adj.字面上的，逐字逐句的||:eggplant:|
+|decimal|十进制||:eggplant:|
+|interval|n.间隔;幕间休息;（数学）区间||:eggplant:|
+|debug|n.排除故障||:eggplant:|
+|tutorial|n.教程||:eggplant:|
