@@ -8,6 +8,9 @@
 
 ## Shiny Tutorials
 
+### shiny for teaching
+Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for your inspiration. 
+
 ### shiny
 
 - `checkboxInput()`  :100: closed! 
