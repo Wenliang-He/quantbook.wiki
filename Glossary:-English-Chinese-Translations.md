@@ -211,3 +211,4 @@
 |variable|adj. 变化的，可变的;n. 可变因素，变量; 易变的东西;||:wink:|
 |Categorical|adj. 绝对的，无条件的; 分类的，按类别的; 断言的; 确信无疑的||:wink:|
 |random|adj.随机的; n. 随意;|Random Forest:随机森林，R的一个包|:wink:|
+|verbatim|adj.字面上的，逐字逐句的|||:eggplant:|
