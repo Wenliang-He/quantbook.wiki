@@ -4,6 +4,17 @@
 |deterministic|决定性的|||
 |stochastic|随机性的|`同义词`: random||
 |variance|方差|||
+|programming|设计，规划；编制程序，[计] 程序编制||:fish_cake:|
+|succinctly|简洁地；简便地||:fish_cake:|
+|synonymous|同义的；同义词的；同义突变的||:fish_cake:|
+|precedence|优先；居先||:fish_cake:|
+|workhorse|n. 做重活的人；驮马；重负荷机器
+adj. 工作重的；吃苦耐劳的||:fish_cake:|
+|concatenate|连结的；连锁的||:fish_cake:|
+|strictly|完全地、确实地||:fish_cake:|
+|interact|互相影响；互相作用||:fish_cake:|
+|imply|意味着；蕴含；暗指||:fish_cake:|
+|strictly|完全地、确实地||:fish_cake:|
 |virtualization|虚拟化||:heart_eyes:|
 |Discriminant|判别分析||:heart_eyes:|
 |Transform|转化||:heart_eyes:|
