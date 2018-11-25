@@ -12,6 +12,7 @@
 |concatenate|连结的；连锁的||:fish_cake:|
 |strictly|完全地、确实地||:fish_cake:|
 |interact|互相影响；互相作用||:fish_cake:|
+|inferential|adj. 推理的；推论的；根据推理的|英 /,ɪnfə'renʃəl/  美 /,ɪnfə'rɛnʃəl/|:fish_cake:|
 |imply|意味着；蕴含；暗指||:fish_cake:|
 |strictly|完全地、确实地||:fish_cake:|
 |virtualization|虚拟化||:heart_eyes:|
