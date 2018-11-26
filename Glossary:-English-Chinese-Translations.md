@@ -1,9 +1,9 @@
 
 |English|中文|notes|emoji|
 |---|---|---|---|
-|deterministic|决定性的|||
-|stochastic|随机性的|`同义词`: random||
-|variance|方差|||
+|deterministic|决定性的||:cherry_blossom:|
+|stochastic|随机性的|`同义词`: random|:cherry_blossom:|
+|variance|方差||:cherry_blossom:|
 |acceptance regions |[数] 接受区域||:cherry_blossom:|
 |hypothesis|n.假设||:cherry_blossom:|
 |intuitive|adj. 直觉的；凭直觉获知的||:cherry_blossom:|
