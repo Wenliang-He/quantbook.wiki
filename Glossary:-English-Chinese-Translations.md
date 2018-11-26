@@ -4,6 +4,16 @@
 |deterministic|决定性的|||
 |stochastic|随机性的|`同义词`: random||
 |variance|方差|||
+|acceptance regions |[数] 接受区域||:cherry_blossom:|
+|hypothesis|n.假设||:cherry_blossom:|
+|intuitive|adj. 直觉的；凭直觉获知的||:cherry_blossom:|
+|scope|n. 范围；余地；视野；眼界；导弹射程  vt. 审视|过去式scoped 过去分词scoped 现在分词scoping|:cherry_blossom:|
+|prerequisites|n. 预备知识，先决条件（prerequisite复数）||:cherry_blossom:|
+|equivalently|adv. 相等地；相当于||:cherry_blossom:|
+|Central Limit Theorem|中心极限定理||:cherry_blossom:|
+|succintly|adv. 简洁地||:cherry_blossom:|
+|empirical|adj. 经验主义的，完全根据经验的||:cherry_blossom:|
+|assumption|n. 假定；设想；担任；采取||:cherry_blossom:|
 |programming|设计，规划；编制程序，[计] 程序编制||:fish_cake:|
 |succinctly|简洁地；简便地||:fish_cake:|
 |synonymous|同义的；同义词的；同义突变的||:fish_cake:|
