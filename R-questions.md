@@ -1,4 +1,6 @@
 
+-----
+
 `contributor`: :100:
 
 `question`: Given `y <- c(1, 2, 3.14, 4, 5)`, what will be returned if you type ` y` ?
@@ -12,3 +14,6 @@ D. 1.000 2.000 3.140 4.000 5.000
 ```
 
 `answer`: C
+
+-----
+
