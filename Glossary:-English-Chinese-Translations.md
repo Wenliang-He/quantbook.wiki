@@ -241,3 +241,11 @@
 |values|n. 价值观念；价值标准||:no_mouth:|
 |visualization(s)|n. 可视化||:smiling_imp:|
 |phonograms|n. 音标|phonogram是虚假的|:smiling_imp:|
+|parameter|n.参数;系数;参量||:cat2:|
+|demo|n. 演示；样本唱片；示威；民主党员||:cat2:|
+|demographics|n.人口统计资料；人口统计学；人口统计；人口统计特征||:cat2:|
+|job title|n.职称||:cat2:|
+|currency|n. 货币；通货||:cat2:|
+|compensation|n. 补偿；报酬；赔偿金||:cat2:|
+|sandbox|n.沙盘；沙盒||:cat2:|
+
