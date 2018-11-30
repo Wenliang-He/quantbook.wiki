@@ -251,3 +251,4 @@
 |stack overflow|[计] 栈溢出；堆叠溢位；堆栈上限溢位||:cat2:|
 |diversity|n. 多样性；差异；多样化；多元化||:cat2:|
 |coordination|n. 协调，调和；对等，同等||:cat2:|
+|advanced statistics|n. 高级统计学||:smiling_imp:|
