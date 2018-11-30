@@ -252,3 +252,4 @@
 |diversity|n. 多样性；差异；多样化；多元化||:cat2:|
 |coordination|n. 协调，调和；对等，同等||:cat2:|
 |advanced statistics|n. 高级统计学||:smiling_imp:|
+|A/B Testing||主要用来检测网站或者APP的两个版本中哪一个更好|:smiling_imp:|
