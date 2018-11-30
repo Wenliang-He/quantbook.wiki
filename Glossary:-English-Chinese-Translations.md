@@ -248,4 +248,6 @@
 |currency|n. 货币；通货||:cat2:|
 |compensation|n. 补偿；报酬；赔偿金||:cat2:|
 |sandbox|n.沙盘；沙盒||:cat2:|
-
+|stack overflow|[计] 栈溢出；堆叠溢位；堆栈上限溢位||:cat2:|
+|diversity|n. 多样性；差异；多样化；多元化||:cat2:|
+|coordination|n. 协调，调和；对等，同等||:cat2:|
