@@ -241,7 +241,6 @@
 |gestation|n.怀孕;怀孕期;（思想、主意等的）构思、酝酿;孕育（过程）||:eggplant:|
 |subsequent|adj.随后的;后来的;作为结果而发生的;附随的||:eggplant:|
 |designate|vt.指派;指明，指出;表明，意味着;把…定名为   adj.指定而尚未上任的;选出而尚未上任的||:eggplant:|
-
 |population|n. 人口；[生物] 种群，[生物] 群体；全部数据||:no_mouth:|
 |values|n. 价值观念；价值标准||:no_mouth:|
 |visualization(s)|n. 可视化||:smiling_imp:|
