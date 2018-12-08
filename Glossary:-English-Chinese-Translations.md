@@ -259,3 +259,5 @@
 |coordination|n. 协调，调和；对等，同等||:cat2:|
 |advanced statistics|n. 高级统计学||:smiling_imp:|
 |A/B Testing||主要用来检测网站或者APP的两个版本中哪一个更好|:smiling_imp:|
+|dummy|n.傀儡；假人；仿制品；笨蛋；哑巴  adj.假的；仿造的  vt.保密||:pig_nose:|
+
