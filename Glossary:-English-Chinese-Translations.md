@@ -241,6 +241,8 @@
 |gestation|n.怀孕;怀孕期;（思想、主意等的）构思、酝酿;孕育（过程）||:eggplant:|
 |subsequent|adj.随后的;后来的;作为结果而发生的;附随的||:eggplant:|
 |designate|vt.指派;指明，指出;表明，意味着;把…定名为   adj.指定而尚未上任的;选出而尚未上任的||:eggplant:|
+|ordinary least squares(OLS)|普通最小二乘法，应用最多的参数估计方法,也是从最小二乘原理出发的其他估计方法的基础|可以参考网址：https://www.aliyun.com/jiaocheng/437479.html|:eggplant:|
+|random variable|随机变量，表示随机试验各种结果的实值单值函数|具有独立性，在不看具体数值是，表示的是一个分布|:eggplant:|
 |population|n. 人口；[生物] 种群，[生物] 群体；全部数据||:no_mouth:|
 |values|n. 价值观念；价值标准||:no_mouth:|
 |visualization(s)|n. 可视化||:smiling_imp:|
