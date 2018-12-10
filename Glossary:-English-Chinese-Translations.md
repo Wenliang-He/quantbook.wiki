@@ -261,5 +261,7 @@
 |A/B Testing||主要用来检测网站或者APP的两个版本中哪一个更好|:smiling_imp:|
 |dummy|n.傀儡；假人；仿制品；笨蛋；哑巴  adj.假的；仿造的  vt.保密||:pig_nose:|
 |category|n. 种类，分类；[数] 范畴||:whale:|
+|demographics| n. 人口统计资料||:whale:|
+
 
 
