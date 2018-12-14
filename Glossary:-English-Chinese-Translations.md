@@ -263,3 +263,5 @@
 |category|n. 种类，分类；[数] 范畴||:whale:|
 |demographics| n. 人口统计资料||:whale:|
 |Logistic Regression| n. logistic回归/logistic回归分析|是一种分析法|:smiling_imp:|
+|standard error|标准误|se=√(标准差的平方/n)|:lollipop:|
+|margin of error|边际误差，置信区间长度的一半|me=z·√(标准差的平方/n)|:lollipop:|
