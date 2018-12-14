@@ -263,5 +263,15 @@
 |category|n. 种类，分类；[数] 范畴||:whale:|
 |demographics| n. 人口统计资料||:whale:|
 |Logistic Regression| n. logistic回归/logistic回归分析|是一种分析法|:smiling_imp:|
-|standard error|标准误|se=√(标准差的平方/n)|:lollipop:|
-|margin of error|边际误差，置信区间长度的一半|me=z·√(标准差的平方/n)|:lollipop:|
+|standard error|标准误|se|:lollipop:|
+|margin of error|边际误差，置信区间长度的一半|me=z·se|:lollipop:|
+|acceptance region|接受域|与置信区间等价|:lollipop:|
+|Confidence interval|置信区间|与接受域等价|:lollipop:|
+|Type Ⅰ error rate|第一类错误|a=0.95，狼来了的错误，false alarm|:lollipop:|
+|Confidence level|置信水平|1-a=0.95|:lollipop:|
+|Type Ⅱ error rate|第二类错误|β，a值越大，β值越小|:lollipop:|
+|degree of freedom|自由度|df|:lollipop:|
+|exploratory data analysis|探索性数据分析||:lollipop:|
+|One-Sample t-text|单一样本T检验|用于比较一个正态总体在方差未知时总体均值与某一已知数是否有显著性差异|:lollipop:|
+|Paired t-text|配对样本T检验|一个sample收两次|:lollipop:|
+|two-sample t-text|双样本检验|两个sample|:lollipop:|
