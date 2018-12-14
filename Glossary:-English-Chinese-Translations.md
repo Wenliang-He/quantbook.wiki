@@ -262,6 +262,4 @@
 |dummy|n.傀儡；假人；仿制品；笨蛋；哑巴  adj.假的；仿造的  vt.保密||:pig_nose:|
 |category|n. 种类，分类；[数] 范畴||:whale:|
 |demographics| n. 人口统计资料||:whale:|
-
-
-
+|Logistic Regression| n. logistic回归/logistic回归分析|是一种分析法|:smiling_imp:|
