@@ -20,7 +20,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
 - `textAreaInput()` 
 
 - `numericInput()` 
-- `sliderInput()` :cherries:
+- `sliderInput()` 
 
 - `selectInput()` :100: closed!
 - `radioButtons()` 
