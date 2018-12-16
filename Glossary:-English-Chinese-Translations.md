@@ -283,7 +283,6 @@
 |rnorm(n)|随机数函数|按正态分布随机产生n个数据|:skull:|
 |denote|vt.代表;指代;预示;意思是||:skull:|
 |covariate|n. 协变量，相关变量 |一个独立变量,不为实验者所操纵|:skull:|
-|特殊数据|NA/NaN/Inf/-Inf/NULL|缺失数据/无意义的数，如 0/0/正无穷大/负无穷大/不存在|:skull:|
 |Bernoulli分布|伯努利分布|一个离散型概率分布，结果只有两个|:skull:|
 
 
