@@ -275,14 +275,14 @@
 |One-Sample t-text|单一样本T检验|用于比较一个正态总体在方差未知时总体均值与某一已知数是否有显著性差异|:lollipop:|
 |Paired t-text|配对样本T检验|一个sample收两次|:lollipop:|
 |two-sample t-text|双样本检验|两个sample|:lollipop:|
-|snake_case|蛇案命名法|复合词或短语中的各个单词之间用下划线（_）分隔并且没有空格。|:skull:|
-|kebab-case|短横线命名法|各个单词之间用短横线（-）分隔并且没有空格|:skull:|
-|norm()|正态分布函数|命令dnorm(0)就可以获得正态分布的密度函数在0处的值(默认为标准正态分布)|:skull:|
-|pnorm()|累计分布函数|pnorm(0)是0.5就是正态分布的累计分布函数在0处的值|:skull:|
-|qnorm()|分位函数|qnorm(0.5)则得到的是0，即标准正态分布在0.5处的分位数是0|:skull:|
-|rnorm(n)|随机数函数|按正态分布随机产生n个数据(默认为标准正态分布)|:skull:|
+|snake_case|蛇案命名法|各个单词之间用下划线（_）分隔|:skull:|
+|kebab-case|短横线命名法|各个单词之间用短横线（-）分隔|:skull:|
+|norm()|正态分布函数|dnorm(0)：正态分布的密度函数在0处的值(默认为标准正态分布)|:skull:|
+|pnorm()|累计分布函数|pnorm(0)：正态分布的累计分布函数在0处的值|:skull:|
+|qnorm()|分位函数|qnorm(0.5)：标准正态分布在0.5处的分位数|:skull:|
+|rnorm(n)|随机数函数|按正态分布随机产生n个数据|:skull:|
 |denote|vt.代表;指代;预示;意思是||:skull:|
-|covariate|n. 协变量，相关变量 |一个独立变量(解释变量),不为实验者所操纵|:skull:|
+|covariate|n. 协变量，相关变量 |一个独立变量,不为实验者所操纵|:skull:|
 |特殊数据|NA/NaN/Inf/-Inf/NULL|缺失数据/无意义的数，如 0/0/正无穷大/负无穷大/不存在|:skull:|
 |Bernoulli分布|伯努利分布|一个离散型概率分布，结果只有两个|:skull:|
 
