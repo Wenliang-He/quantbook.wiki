@@ -281,7 +281,7 @@
 |pnorm()|累计分布函数|pnorm(0)：正态分布的累计分布函数在0处的值|:skull:|
 |qnorm()|分位函数|qnorm(0.5)：标准正态分布在0.5处的分位数|:skull:|
 |rnorm(n)|随机数函数|按正态分布随机产生n个数据|:skull:|
-|denote|vt.代表;指代;预示;意思是||:skull:|
+|iid|独立同分布的随机变量 |Independent and identically distributed random variables|:skull:|
 |covariate|n. 协变量，相关变量 |一个独立变量,不为实验者所操纵|:skull:|
 |Bernoulli分布|伯努利分布|一个离散型概率分布，结果只有两个|:skull:|
 
