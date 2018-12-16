@@ -34,3 +34,18 @@ D. rep(1:5,rep(5,5)),rep(0:4,5)
 `answer`: A
 
 -----
+
+`contributor`: :satisfied:
+
+`question`: path="D:/Mix/R"
+            下列哪一种读取数据的方式是错误的？
+```
+A. datafile = paste0(path,"/data/demo_data.csv");xdat=read.csv(datafile,stringAsFactors=F)
+B. datafile = paste(path,"data","demo_data.csv",seq="/");xdat=read.csv(datafile,stringAsFactors=F)
+C. datafile = file.path(path,"data","demo_data.csv");xdat=read.csv(datafile,stringAsFactors=F)
+D. datafile = file.path(path,"/data","/demo_data.csv");xdat=read.csv(datafile,stringAsFactors=F)
+```
+
+`answer`: D
+
+-----
