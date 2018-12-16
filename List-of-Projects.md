@@ -20,7 +20,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
 - `textAreaInput()` 
 
 - `numericInput()` 
-- `sliderInput()` 
+- `sliderInput()` :satisfied:
 
 - `selectInput()` :100: closed!
 - `radioButtons()` 
@@ -54,7 +54,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - `geom_spoke()`
 
 - points & shapes
-    - `geom_point()`
+    - `geom_point()`:satisfied:
     - `geom_smooth()`
     - `stat_ellipse()`
         
@@ -92,7 +92,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - `geom_qq_line()`
 
 - annotations
-    - `geom_text()`
+    - `geom_text()`:satisfied:
     - `annotate()`
 
 - guides
