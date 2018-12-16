@@ -275,7 +275,7 @@
 |One-Sample t-text|单一样本T检验|用于比较一个正态总体在方差未知时总体均值与某一已知数是否有显著性差异|:lollipop:|
 |Paired t-text|配对样本T检验|一个sample收两次|:lollipop:|
 |two-sample t-text|双样本检验|两个sample|:lollipop:|
-|snake_case|蛇案命名法|复合词或短语中的各个单词之间用下划线（_）分隔并且没有空格。复合词的第一个字母既可以是大写的又可以是小写的，不过复合词中的每一个单词的首字母通常都是小写的，例如：“foot_bar”和“Hello_world”|:skull:|
+|snake_case|蛇案命名法|复合词或短语中的各个单词之间用下划线（_）分隔并且没有空格。例如：“foot_bar”和“Hello_world”|:skull:|
 |kebab-case|短横线命名法|复合词或短语中的各个单词之间用短横线（-）分隔并且没有空格|:skull:|
 |norm()|正态分布函数|命令dnorm(0)就可以获得正态分布的密度函数在0处的值(0.3989)(默认为标准正态分布)|:skull:|
 |pnorm()|累计分布函数|pnorm(0)是0.5就是正态分布的累计分布函数在0处的值(默认为标准正态分布)|:skull:|
@@ -283,8 +283,8 @@
 |rnorm(n)|随机数函数|按正态分布随机产生n个数据(默认为标准正态分布)|:skull:|
 |denote|vt.代表;指代;预示;意思是||:skull:|
 |covariate|n. 协变量，相关变量 |协变量:在实验的设计中,协变量是一个独立变量(解释变量),不为实验者所操纵,但仍影响响应|:skull:|
-|特殊数据|NA：缺失数据;NaN：无意义的数，比如sqrt(-2)， 0/0;Inf：正无穷大;-Inf：负无穷大;NULL：不存在||:skull:|
-|bernoulli分布、dichotomous分布|伯努利分布（the Bernoulli distribution，又名两点分布或者0-1分布，是一个离散型概率分布，结果只有两个；二项分布就是重复n次独立的伯努利试验||:skull:|
+|特殊数据|NA/NaN/Inf/-Inf/NULL|缺失数据/无意义的数，如 0/0/正无穷大/负无穷大/不存在|:skull:|
+|Bernoulli分布|伯努利分布,又名两点分布或者0-1分布，是一个离散型概率分布，结果只有两个|dichotomous分布：二项分布，就是重复n次独立的伯努利试验|:skull:|
 
 
 
