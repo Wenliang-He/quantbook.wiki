@@ -275,3 +275,6 @@
 |One-Sample t-text|单一样本T检验|用于比较一个正态总体在方差未知时总体均值与某一已知数是否有显著性差异|:lollipop:|
 |Paired t-text|配对样本T检验|一个sample收两次|:lollipop:|
 |two-sample t-text|双样本检验|两个sample|:lollipop:|
+|snake_case|蛇案命名法|复合词或短语中的各个单词之间用下划线（_）分隔并且没有空格。复合词中的每一个单词的首字母通常都是小写的，并且复合词的第一个字母既可以是大写的又可以是小写的，例如：“foot_bar”和“Hello_world”|:skull:|
+|kebab-case|短横线命名法|props组件中使用camelCased（驼峰式）命名时，在html中应改为kebab-case（短横线）命名方式|:skull:|
+
