@@ -76,7 +76,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - `geom_tile()`
 
 - statistics 
-    - `geom_bar()`
+    - `geom_bar()`:cherries:
     - `coord_polar()`
     
     - `geom_histogram()`
@@ -92,7 +92,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - `geom_qq_line()`
 
 - annotations
-    - `geom_text()`:satisfied:
+    - `geom_text()`:satisfied::cherries:
     - `annotate()`
 
 - guides
