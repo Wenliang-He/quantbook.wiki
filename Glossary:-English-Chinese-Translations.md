@@ -288,6 +288,10 @@
 |iid|独立同分布的随机变量 |Independent and identically distributed random variables|:skull:|
 |covariate|n. 协变量，相关变量 |一个独立变量,不为实验者所操纵|:skull:|
 |Bernoulli分布|伯努利分布|一个离散型概率分布，结果只有两个|:skull:|
+|chi-squared|卡方|统计样本的实际观测值与理论推断值之间的偏离程度|:kissing_heart:|
+|logistic regression|逻辑回归|因变量如果是二项分布，就是逻辑回归|:kissing_heart:|
+|relative risks|相对风险度|RR值越大，表明暴露的效应越大，暴露与结局的关联的强度越大|:kissing_heart:|
+
 
 
 
