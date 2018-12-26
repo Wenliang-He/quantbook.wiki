@@ -291,7 +291,12 @@
 |chi-squared|卡方|统计样本的实际观测值与理论推断值之间的偏离程度|:kissing_heart:|
 |logistic regression|逻辑回归|因变量如果是二项分布，就是逻辑回归|:kissing_heart:|
 |relative risks|相对风险度|RR值越大，表明暴露的效应越大，暴露与结局的关联的强度越大|:kissing_heart:|
-
-
+|straitforward|adj.易懂的，容易的||:kissing_heart:|
+|intuitive|adj.直觉的||:kissing_heart:|
+|standard deviation|标准差||:kissing_heart:|
+|rearrange|重新安排||:kissing_heart:|
+|cosmetic|adj.美感的||:kissing_heart:|
+|pivotal quantity|关键数量||:kissing_heart:|
+|scenario|n.场景||:kissing_heart:|
 
 
