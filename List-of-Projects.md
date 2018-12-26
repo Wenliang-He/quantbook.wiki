@@ -23,7 +23,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
 - `sliderInput()` :satisfied: :cherries:  
 
 - `selectInput()` :100: closed!
-- `radioButtons()` 
+- `radioButtons()` :lollipop
 
 - `dateInput()` 
 - `dateRangeInput()` 
