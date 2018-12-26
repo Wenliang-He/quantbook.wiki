@@ -71,6 +71,9 @@
 |atomic|原子性的，是指在系统中要么是完全执行，要么就全部不执行|主要作“不可分割的”:star:|:cat2:|
 |CamelCase|骆驼拼写法|指在英语中，依靠单词的大小写拼写复合词的做法|:crown:|
 |histogram|直方图||:crown:|
+|elective|选修的;选任的;有选举权的;||:crown:|
+|non-linear|非线性的||:crown:|
+|quadratic|二次的，二元方程||:crown:|
 |philosophy|哲学，哲理，人生观||:candy:|
 |straightforward|adj.直截了当的; 坦率的; 明确的|adj!|:girl:|
 |statistician|n.统计学家，统计员|n!|:girl:|
