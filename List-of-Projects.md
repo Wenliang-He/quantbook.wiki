@@ -209,7 +209,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - use R Markdown to produce a resume template
     - integrate bibliography
     - [27.3.1 Exercises 1](http://r4ds.had.co.nz/r-markdown.html)
-- R Markdown to Slides
+- R Markdown to Slides:lollipop:
     - use R Markdown to generate slides
 
 ### Apps
