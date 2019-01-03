@@ -240,6 +240,7 @@
 |interval|n.间隔;幕间休息;（数学）区间||:eggplant:|
 |debug|n.排除故障||:eggplant:|
 |tutorial|n.教程||:eggplant:|
+|residual|adj.	残留的; 残余的; n.	剩余; 残渣;||:eggplant:|
 |asymmetry|n.不对称   adj.不对称的，不对等的||:eggplant:|
 |gestation|n.怀孕;怀孕期;（思想、主意等的）构思、酝酿;孕育（过程）||:eggplant:|
 |subsequent|adj.随后的;后来的;作为结果而发生的;附随的||:eggplant:|
