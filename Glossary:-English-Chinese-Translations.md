@@ -305,7 +305,18 @@
 |numeric|浮点型||:see_no_evil:|
 |integer|正整数||:see_no_evil:|
 |logical|逻辑型||:see_no_evil:|
-|SS|平方和|sum of squared total的缩写|:princess:|
-|SS|平方和|sum of squared total的缩写|:princess:|
-|SS|平方和|sum of squared total的缩写|:princess:|
-|SS|平方和|sum of squared total的缩写|:princess:|
+|SS|平方和|sum of squared 的缩写|:princess:|
+|DF|自由度|degree of freedom 的缩写|:princess:|
+|MS|平方的平均之和|mean squared 的缩写，相当于方差|:princess:|
+|variation|差异|variation = model + error|:princess:|
+|SSM|组间差异|sum of squared Model 的缩写|:princess:|
+|SSR|组内差异|sum of squared Residual 的缩写|:princess:|
+|ANOVA|差异分析|ANalysis Of VAriance 的缩写|:princess:|
+|IV|自变量|independent variable 的缩写|:princess:|
+|DV|因变量|dependent variable 的缩写|:princess:|
+|sd|标准差|standard deviation 的缩写|:princess:|
+|se|标准误差|standard error 的缩写|:princess:|
+|me|边际误差|margin of error 的缩写|:princess:|
+
+
+
