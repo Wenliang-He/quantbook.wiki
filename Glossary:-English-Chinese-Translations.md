@@ -299,5 +299,11 @@
 |cosmetic|adj.美感的||:kissing_heart:|
 |pivotal quantity|关键数量||:kissing_heart:|
 |scenario|n.场景||:kissing_heart:|
+|exact search|精确查找||:see_no_evil:|
+|partial search|部分查找||:see_no_evil:|
+|atomic|不可分割的||:see_no_evil:|
+|numeric|浮点型||:see_no_evil:|
+|integer|正整数||:see_no_evil:|
+|logical|逻辑型||:see_no_evil:|
 
 
