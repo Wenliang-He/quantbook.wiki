@@ -180,7 +180,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
 ## Visualizations
 
 - Employee Data 
-    - visualize employee gender ratio by department over time :fish_cake:
+    - visualize employee gender ratio by department over time :fish_cake::satisfied:
 
 - Most Active GitHub Users
     - visualize users by country, city etc.
