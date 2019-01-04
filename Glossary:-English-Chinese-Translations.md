@@ -305,5 +305,5 @@
 |numeric|浮点型||:see_no_evil:|
 |integer|正整数||:see_no_evil:|
 |logical|逻辑型||:see_no_evil:|
-
+|SS|平方和|sum of squared total的缩写|:princess:|
 
