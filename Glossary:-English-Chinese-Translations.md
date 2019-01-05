@@ -319,7 +319,6 @@
 |sd|标准差|standard deviation 的缩写|:princess:|
 |se|标准误差|standard error 的缩写|:princess:|
 |me|边际误差|margin of error 的缩写|:princess:|
-
-
+|advanced statistics|高级统计学||:smiling_imp:|
 
 
