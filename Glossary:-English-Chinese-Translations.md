@@ -301,10 +301,12 @@
 |scenario|n.场景||:kissing_heart:|
 |exact search|精确查找||:see_no_evil:|
 |partial search|部分查找||:see_no_evil:|
-|atomic|不可分割的||:see_no_evil:|
+|atomic|原子|不可分割的||:see_no_evil:|
+|vector|矢量|可以分割的||:see_no_evil:|
 |numeric|浮点型||:see_no_evil:|
 |integer|正整数||:see_no_evil:|
 |logical|逻辑型||:see_no_evil:|
+|c|连接|combine的缩写||:see_no_evil:|
 |SS|平方和|sum of squared 的缩写|:princess:|
 |DF|自由度|degree of freedom 的缩写|:princess:|
 |MS|平方的平均之和|mean squared 的缩写，相当于方差|:princess:|
@@ -317,6 +319,7 @@
 |sd|标准差|standard deviation 的缩写|:princess:|
 |se|标准误差|standard error 的缩写|:princess:|
 |me|边际误差|margin of error 的缩写|:princess:|
+
 
 
 
