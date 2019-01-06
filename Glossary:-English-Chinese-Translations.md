@@ -335,4 +335,4 @@
 |matrix|矩阵||:whale:|
 |bounce rate|蹦失率|用户只浏览第一页即离开的比例|:whale:|
 |traffic|流量||:whale:|
-|analytical||分析||:smirk:|
+|analytical|分析||:smirk:|
