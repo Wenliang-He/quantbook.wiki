@@ -338,10 +338,11 @@
 |analytical|分析||:smirk:|
 |horizontal|水平的||:smirk:|
 |perpendicular|垂直的||:smirk:|
-|invalid license|无效的许可|:smirk:| 
+|invalid license|无效的许可||:smirk:| 
 |statistics|统计表||:smirk:|
 |normal distribution| 正态分布||:smirk:|
 |poisson distribution|泊松分布||:smirk:|
 |independent|独立的||:smirk:|
 |distribution|分布||:smirk:|
 |Data analyst|数据分析师||:smirk:|
+|parameters|参数、参数设置、性能参数||:smirk:|
