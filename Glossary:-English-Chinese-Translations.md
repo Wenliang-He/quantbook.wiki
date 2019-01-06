@@ -345,4 +345,10 @@
 |independent|独立的||:smirk:|
 |distribution|分布||:smirk:|
 |Data analyst|数据分析师||:smirk:|
-|parameters|参数、参数设置、性能参数||:smirk:|
+|parameters|参数、参数设置||:smirk:|
+|intercept|（数学）截距||:feet:|
+|slope|斜面、 斜率||:feet:|
+|variable| 可变因素，变量||:feet:|
+|Categorical|无条件的,分类的||:feet:|
+|random|随机的;Random Forest:随机森林||:feet:|
+|verbatim|字面上的||:feet:|	
