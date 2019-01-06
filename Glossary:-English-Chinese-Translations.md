@@ -376,3 +376,4 @@
 |deviations|背离，偏离||:relaxed:|
 |estimators|估价员||:relaxed:|
 |elasticity |弹性，灵活性，伸缩性，||:relaxed:|
+|coordinate |同等物|在ggplot里面，coord就是坐标的意思|:smiling_imp:|
