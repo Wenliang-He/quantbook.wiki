@@ -355,4 +355,14 @@
 |scale|标度||:feet:|
 |theme_bw|背景颜色为白色||:feet:|
 |Coordinate|坐标系统||:feet:|
-|vector|矢量，向量||:feet:|		
+|vector|矢量，向量||:feet:|
+|estimand|被估量||:blush:|
+|acceptance region|接受域||:blush:|
+|confidence interal|置信区间||:blush:|
+|degree of freedom|自由度||:blush:|
+|margin of error|边际误差||:blush:|
+|null hypothesis|无效假说||:blush:|
+|confidence level|犯错概率||:blush:|
+|standardization|标准化||:blush:|
+|kurtosis|峰度||:blush:|
+|variance|方差||:blush:|
