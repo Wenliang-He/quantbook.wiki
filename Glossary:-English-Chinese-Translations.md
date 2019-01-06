@@ -71,6 +71,7 @@
 |atomic|原子性的，是指在系统中要么是完全执行，要么就全部不执行|主要作“不可分割的”:star:|:cat2:|
 |CamelCase|骆驼拼写法|指在英语中，依靠单词的大小写拼写复合词的做法|:crown:|
 |histogram|直方图||:crown:|
+|dimension|[物] 量纲; [数] 次元，度，维;|（看量）|:crown:|
 |aesthetics|美学||:crown:|
 |theology|神学||:crown:|
 |polygon|多边形、多角形||:crown:|
@@ -323,4 +324,3 @@
 |se|标准误差|standard error 的缩写|:princess:|
 |me|边际误差|margin of error 的缩写|:princess:|
 |advanced statistics|高级统计学||:smiling_imp:|
-
