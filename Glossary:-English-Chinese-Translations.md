@@ -366,3 +366,13 @@
 |standardization|标准化||:blush:|
 |kurtosis|峰度||:blush:|
 |variance|方差||:blush:|
+|tallying|计算||:relaxed:|
+|equivalent|相等的，等效的，等积的||:relaxed:|
+|dispersion|分散||:relaxed:|
+|dimension|维，维度||:relaxed:|
+|coefficients|系数，率，程度||:relaxed:|
+|unbiased|不偏不倚的，公正的||:relaxed:|
+|derivative|导数，衍生的，派生的||:relaxed:|
+|deviations|背离，偏离||:relaxed:|
+|estimators|估价员||:relaxed:|
+|elasticity |弹性，灵活性，伸缩性，||:relaxed:|
