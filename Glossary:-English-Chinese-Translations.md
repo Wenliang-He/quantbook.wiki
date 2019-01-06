@@ -351,4 +351,8 @@
 |variable| 可变因素，变量||:feet:|
 |Categorical|无条件的,分类的||:feet:|
 |random|随机的;Random Forest:随机森林||:feet:|
-|verbatim|字面上的||:feet:|	
+|verbatim|字面上的||:feet:|
+|scale|标度||:feet:|
+|theme_bw|背景颜色为白色||:feet:|
+|Coordinate|坐标系统||:feet:|
+|vector|矢量，向量||:feet:|		
