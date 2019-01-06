@@ -336,3 +336,6 @@
 |bounce rate|蹦失率|用户只浏览第一页即离开的比例|:whale:|
 |traffic|流量||:whale:|
 |analytical|分析||:smirk:|
+|horizontal|水平的||:smirk:|
+|perpendicular|垂直的||:smirk:|
+|invalid license||无效的许可|:smirk:| 
