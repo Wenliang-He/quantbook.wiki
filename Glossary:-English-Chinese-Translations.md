@@ -378,4 +378,4 @@
 |elasticity |弹性，灵活性，伸缩性，||:relaxed:|
 |coordinate |同等物|在ggplot里面，coord就是坐标的意思|:smiling_imp:|
 |coord_cartesian |直角坐标系|在ggplot里面|:smiling_imp:|
-|aesthetics|美学||:smiling_imp:|
+|aesthetics|美学|在ggplot里面为mapping = aes()|:smiling_imp:|
