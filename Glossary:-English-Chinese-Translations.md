@@ -76,6 +76,7 @@
 |theology|神学||:crown:|
 |polygon|多边形、多角形||:crown:|
 |elective|选修的;选任的;有选举权的;||:crown:|
+|variable|可变的、变量|adj/n|:crown:|
 |non-linear|非线性的||:crown:|
 |quadratic|二次的，二元方程||:crown:|
 |philosophy|哲学，哲理，人生观||:candy:|
