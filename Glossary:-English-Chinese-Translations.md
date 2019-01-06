@@ -325,3 +325,13 @@
 |se|标准误差|standard error 的缩写|:princess:|
 |me|边际误差|margin of error 的缩写|:princess:|
 |advanced statistics|高级统计学||:smiling_imp:|
+|fluid page|自适应性窗口||:whale:|
+|title panel|标题面板||:whale:|
+|verbatim|逐字的||:whale:|
+|render|渲染||:whale:|
+|histogram|柱状图||:whale:|
+|visualization|可视化||:whale:|
+|peak|峰值||:whale:|
+|matrix|矩阵||:whale:|
+|bounce rate|蹦失率|用户只浏览第一页即离开的比例|:whale:|
+|traffic|流量||:whale:|
