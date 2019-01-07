@@ -380,3 +380,11 @@
 |coord_cartesian |直角坐标系|在ggplot里面|:smiling_imp:|
 |aesthetics|美学|在ggplot里面为mapping = aes()|:smiling_imp:|
 |eruption|n.爆发；喷发；出疹；长牙||:pig_nose:|
+|theorem|定理；原理||:pig_nose:|
+|pivotal|n.枢；中心；旋转 adj.在枢轴上转动的；关键的 vt.装枢轴于；以 ... 为中心 vi.在枢轴上转动||:pig_nose:|
+|hypothesis|假设||:pig_nose:|
+|proportions|n.尺寸大小||:pig_nose:|
+|residual|adj. 残余的;残留的 n. 剩余;残渣||:pig_nose:|
+|likelihood|n.可能性||:pig_nose:|
+|coefficient|n. 男女同校，男女同校制||:pig_nose:|
+|algebraic|adj.代数的；代数学的||:pig_nose:|
