@@ -379,4 +379,4 @@
 |coordinate |同等物|在ggplot里面，coord就是坐标的意思|:smiling_imp:|
 |coord_cartesian |直角坐标系|在ggplot里面|:smiling_imp:|
 |aesthetics|美学|在ggplot里面为mapping = aes()|:smiling_imp:|
-|eruption|n.爆发；喷发；出疹；长牙|:pig_nose:|
+|eruption|n.爆发；喷发；出疹；长牙||:pig_nose:|
