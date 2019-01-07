@@ -388,3 +388,4 @@
 |likelihood|n.可能性||:pig_nose:|
 |coefficient|n. 男女同校，男女同校制||:pig_nose:|
 |algebraic|adj.代数的；代数学的||:pig_nose:|
+|paired|成对的||:pig_nose:|
