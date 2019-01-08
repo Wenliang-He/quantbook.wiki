@@ -390,3 +390,4 @@
 |algebraic|adj.代数的；代数学的||:pig_nose:|
 |paired|成对的||:pig_nose:|
 |intercept|截距||:dash:|
+|residuals|残差||:dash:|
