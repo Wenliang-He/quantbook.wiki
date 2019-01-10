@@ -391,3 +391,4 @@
 |paired|成对的||:pig_nose:|
 |intercept|截距||:dash:|
 |residuals|残差||:dash:|
+|estimand|估计函数，被估量的||:star2:|
