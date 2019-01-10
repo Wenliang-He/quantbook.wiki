@@ -396,3 +396,7 @@
 |contingency|应急||:star2:|
 |coefficient|系数||:star2:|
 |variance|方差||:star2:|
+|distinguish|vi. 区别，区分；辨别;vt. 区分；辨别；使杰出，使表现突出||:star2:|
+|restricted-range problem|有限范围问题||:star2:|
+|Lurking variables|隐藏变量||:star2:|
+|Residual Variance|剩余方差||:star2:|
