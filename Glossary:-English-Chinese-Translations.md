@@ -365,7 +365,6 @@
 |confidence level|犯错概率||:blush:|
 |standardization|标准化||:blush:|
 |kurtosis|峰度||:blush:|
-|variance|方差||:blush:|
 |tallying|计算||:relaxed:|
 |equivalent|相等的，等效的，等积的||:relaxed:|
 |dispersion|分散||:relaxed:|
@@ -395,3 +394,5 @@
 |estimator|估计量||:star2:|
 |sensitivity|灵敏度||:star2:|
 |contingency|应急||:star2:|
+|coefficient|系数||:star2:|
+|variance|方差||:star2:|
