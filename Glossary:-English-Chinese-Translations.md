@@ -400,3 +400,13 @@
 |restricted-range problem|有限范围问题||:star2:|
 |Lurking variables|隐藏变量||:star2:|
 |Residual Variance|剩余方差||:star2:|
+|cell|单元||:dash:|
+|central value|中心值||:dash:|
+|chance error|随机误差||:dash:|
+|conjoint|联合分析||:dash:|
+|invariance|不变性||:dash:|
+|linear correlation|直线相关||:dash:|
+|linear equation|线性方程||:dash:|
+|individual|个体||:dash:|
+|intercept|截距||:dash:|
+|parameter|参数||:dash:|
