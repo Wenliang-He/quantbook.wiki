@@ -392,3 +392,6 @@
 |intercept|截距||:dash:|
 |residuals|残差||:dash:|
 |estimand|估计函数，被估量的||:star2:|
+|estimator|估计量||:star2:|
+|sensitivity|灵敏度||:star2:|
+|contingency|应急||:star2:|
