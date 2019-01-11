@@ -410,3 +410,13 @@
 |individual|个体||:dash:|
 |intercept|截距||:dash:|
 |parameter|参数||:dash:|
+|degree of freedom|自由度|df|:no_mouth:|
+|straitforward|adj.易懂的，容易的||:no_mouth:|
+|vector|矢量|可以分割的|:no_mouth:|
+|quadratic|二次的，二元方程||:no_mouth:|
+|philosophy|哲学，哲理，人生观||:no_mouth:|
+|apt|恰当的，有...倾向的，灵敏的||:no_mouth:|
+|infinite|adj.无限的n.无限; [数] 无穷大;神; 无限的事物:v:||:no_mouth:|
+|residence|n.住处，住宅;居住时间，居住;公馆;驻地||:no_mouth:|
+|mapping|v.测绘;映射，绘制…的地图，计划;测图||:no_mouth:|
+|critically|adv.批判性地;苛求地;危急地;严重地||:no_mouth:|
