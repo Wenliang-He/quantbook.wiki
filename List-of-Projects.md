@@ -39,7 +39,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - `geom_vline()`
     
     - `geom_path()`
-    - `geom_line()` :fish_cake:
+    - `geom_line()` 
     - `geom_step()`
     
     - `geom_segment()`
@@ -54,7 +54,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - `geom_spoke()`
 
 - points & shapes
-    - `geom_point()`:satisfied:
+    - `geom_point()`
     - `geom_smooth()`
     - `stat_ellipse()`
         
@@ -84,7 +84,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     
     - `geom_dotplot()`
     
-    - `geom_boxplot()` :fish_cake:
+    - `geom_boxplot()` 
     
     - `geom_violin()`
     
@@ -102,7 +102,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
 
 - facets
     - `facet_wrap()`
-    - `facet_grid()`  :fish_cake:
+    - `facet_grid()`  
     - `labeller()`
     - `label_value()`
     - `label_bquote()`
