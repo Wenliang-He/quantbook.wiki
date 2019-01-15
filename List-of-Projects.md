@@ -76,7 +76,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - `geom_tile()`
 
 - statistics 
-    - `geom_bar()`:cherries:
+    - `geom_bar()`
     - `coord_polar()`
     
     - `geom_histogram()`
@@ -92,7 +92,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - `geom_qq_line()`
 
 - annotations
-    - `geom_text()`:satisfied::cherries:  :fish_cake:
+    - `geom_text()`:satisfied: :fish_cake:
     - `annotate()`
 
 - guides
@@ -180,7 +180,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
 ## Visualizations
 
 - Employee Data 
-    - visualize employee gender ratio by department over time :fish_cake::satisfied:
+    - visualize employee gender ratio by department over time :fish_cake::satisfied::cherries:
 
 - Most Active GitHub Users
     - visualize users by country, city etc.
