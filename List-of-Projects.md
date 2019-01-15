@@ -20,7 +20,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
 - `textAreaInput()` 
 
 - `numericInput()` 
-- `sliderInput()` :satisfied: :cherries:  
+- `sliderInput()` :satisfied: :cherries:  :fish_cake:
 
 - `selectInput()` :100: closed!
 - `radioButtons()` :lollipop:
@@ -92,7 +92,7 @@ Some [examples](https://www.rstudio.com/products/shiny/shiny-user-showcase/) for
     - `geom_qq_line()`
 
 - annotations
-    - `geom_text()`:satisfied: :fish_cake:
+    - `geom_text()`:satisfied: 
     - `annotate()`
 
 - guides
