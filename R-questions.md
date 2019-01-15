@@ -67,3 +67,21 @@ D. logical<integer<numeric<character
 `answer`: D
 
 -----
+
+-----
+
+`contributor`: :cherry_blossom:
+
+`question`:通过sample(6:10)创建一向量xvec=c(10,7,8,9,6),order(xvec)的输出结果是
+
+```
+A. 10 7 8 9 6
+B. 5 2 3 4 1
+C. 5 3 2 1 4
+D. 6 7 8 9 10
+
+```
+
+`answer`: B
+
+-----
