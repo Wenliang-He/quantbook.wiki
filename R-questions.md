@@ -85,3 +85,19 @@ D. 6 7 8 9 10
 `answer`: B
 
 -----
+-----
+
+`contributor`: :cherries:
+
+`question`:class(1.0:4)，class(1.1:4)输出结果分别是
+
+```
+A. "integer" "numeric"
+B. "numeric" "numeric"
+C. "character" "numeric"
+
+```
+
+`answer`: A
+
+-----
