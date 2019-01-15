@@ -145,3 +145,18 @@ D.  "2"  "2"
 `answer`: D
 
 -----
+
+-----
+
+`contributor`: :cherries:
+
+`question`:创建向量var1=c(2,3,4),var2=c("b","d","d"),dat=data.frame(var1,var2),class(cbind(dat,c(1:3)))的结果是
+
+```
+A. "data.frame"
+B. "matrix"
+C. "list"
+D. "factor"
+```
+
+`answer`:A
