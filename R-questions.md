@@ -101,3 +101,24 @@ C. "character" "numeric"
 `answer`: A
 
 -----
+
+-----
+
+`contributor`: :cherries:
+
+`question`:创建一向量a=c("abcd","ab cd"),nchar(a);length(a)的结果是
+
+```
+A. [1] 2 
+   [1] 4 5
+B. [1] 4 5
+   [1] 2
+C. [1] 4 4
+   [1] 2
+C. [1] 2 
+   [1] 4 4
+```
+
+`answer`: B
+
+-----
