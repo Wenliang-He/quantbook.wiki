@@ -70,7 +70,7 @@ D. logical<integer<numeric<character
 
 -----
 
-`contributor`: :cherry_blossom:
+`contributor`: :cherries:
 
 `question`:通过sample(6:10)创建一向量xvec=c(10,7,8,9,6),order(xvec)的输出结果是
 
